@@ -1,0 +1,29 @@
+name: mesinmind
+description: "MesinMind - aplikasi belajar offline untuk mahasiswa Teknik Mesin (flashcard SM-2, kuis, latihan hitungan, lembar rumus, Feynman, progres)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Penyimpanan file lokal (database JSON) - offline first
+  path_provider: ^2.1.3
+  # Notifikasi pengingat belajar harian (lokal, tanpa server)
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.4
+  # Import/export backup JSON
+  file_picker: ^8.0.0
+  share_plus: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/

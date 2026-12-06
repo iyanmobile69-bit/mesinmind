@@ -1,0 +1,90 @@
+{
+  "id": "kontrol",
+  "name": "Sistem Kontrol",
+  "code": "KTR",
+  "description": "Pemodelan sistem, fungsi alih, respons waktu, PID, kestabilan, Bode, dan komponen kontrol.",
+  "cards": [
+    {"id":"kt-c01","front":"Apa beda sistem kontrol loop terbuka dan tertutup?","back":"Loop terbuka tidak mengukur keluaran (mis. motor tanpa sensor). Loop tertutup (feedback) mengukur keluaran, membandingkan dengan setpoint, dan memakai error untuk koreksi sehingga tahan gangguan dan perubahan parameter.","tags":["konsep"]},
+    {"id":"kt-c02","front":"Apa itu fungsi alih (transfer function)?","back":"$G(s) = \\dfrac{Y(s)}{U(s)}$ dengan syarat awal nol. Menghubungkan masukan dan keluaran dalam domain Laplace; akar penyebut (pole) menentukan sifat dinamis dan kestabilan.","tags":["konsep"]},
+    {"id":"kt-c03","front":"Apa keuntungan transformasi Laplace dalam kontrol?","back":"Mengubah persamaan diferensial menjadi persamaan aljabar dalam s, sehingga respons sistem bisa dianalisis lewat pole-zero tanpa menyelesaikan persamaan diferensial langsung.","tags":["konsep"]},
+    {"id":"kt-c04","front":"Sebutkan komponen dasar sistem kontrol.","back":"Plant (proses yang dikendalikan), sensor/transduser (mengukur keluaran), aktuator (menggerakkan plant), kontroller (menghitung sinyal kendali), dan setpoint (nilai acuan).","tags":["konsep"]},
+    {"id":"kt-c05","front":"Sebutkan sinyal uji standar pada analisis kontrol.","back":"Step (undak), ramp, impulse, dan sinusoidal. Step dipakai mengukur kecepatan respons, ramp mengukur error kecepatan, sinusoidal mengukur respons frekuensi.","tags":["konsep"]},
+    {"id":"kt-c06","front":"Apa ciri respons sistem orde satu dan arti konstanta waktu τ?","back":"$G(s) = \\dfrac{K}{\\tau s + 1}$. Respons step mencapai 63,2% nilai akhir pada t = τ, 95% pada 3τ, 98% pada 4τ. Tidak ada overshoot.","tags":["rumus"]},
+    {"id":"kt-c07","front":"Berapa overshoot maksimum sistem orde dua?","back":"$M_p = \\exp\\left(-\\dfrac{\\pi \\zeta}{\\sqrt{1-\\zeta^2}}\\right) \\times 100\\%$ untuk masukan step. Bergantung hanya pada rasio redaman.","tags":["rumus"]},
+    {"id":"kt-c08","front":"Bagaimana menaksir waktu tunak (settling time)?","back":"Untuk kriteria 2%: $t_s \\approx \\dfrac{4}{\\zeta \\omega_n}$; kriteria 5%: $t_s \\approx \\dfrac{3}{\\zeta \\omega_n}$. Waktu puncak $t_p = \\dfrac{\\pi}{\\omega_d}$.","tags":["rumus"]},
+    {"id":"kt-c09","front":"Apa arti tipe sistem dan apa pengaruhnya pada error tunak?","back":"Tipe = jumlah pole di titik asal pada G(s)H(s). Tipe 0: error step terbatas. Tipe 1: error step nol, error ramp terbatas. Tipe 2: error ramp nol, error parabola terbatas.","tags":["konsep"]},
+    {"id":"kt-c10","front":"Tuliskan bentuk umum kendali PID.","back":"$u(t) = K_p e(t) + K_i \\int e\\,dt + K_d \\dfrac{de}{dt}$, atau $G_c(s) = K_p\\left(1 + \\dfrac{1}{T_i s} + T_d s\\right)$ dengan $T_i = K_p/K_i$ dan $T_d = K_d/K_p$.","tags":["rumus"]},
+    {"id":"kt-c11","front":"Apa efek masing-masing aksi P, I, dan D?","back":"P: mempercepat respons, mengurangi error tetapi menyisakan offset dan bisa menimbulkan osilasi. I: menghilangkan offset tunak, tetapi menambah overshoot dan memperlambat (risiko windup). D: meredam overshoot dan mempercepat, tetapi peka terhadap noise.","tags":["konsep"]},
+    {"id":"kt-c12","front":"Bagaimana aturan tuning Ziegler-Nichols metode osilasi?","back":"Naikkan Kp sampai sistem berosilasi terus (Kp = Ku) dengan periode Pu. Lalu PID: Kp = 0,6Ku, Ti = Pu/2 (Ki = 1,2Ku/Pu), Td = Pu/8 (Kd = 0,075KuPu).","tags":["metode"]},
+    {"id":"kt-c13","front":"Apa kriteria kestabilan Routh-Hurwitz?","back":"Sistem stabil bila semua akar persamaan karakteristik berada di kiri bidang s. Uji Routh: jumlah perubahan tanda pada kolom pertama tabel Routh = jumlah akar di kanan bidang s. Sistem stabil bila tidak ada perubahan tanda.","tags":["metode"]},
+    {"id":"kt-c14","front":"Bagaimana membaca diagram Bode untuk kestabilan?","back":"Gain margin (GM) = berapa dB penguatan boleh naik sebelum mencapai 0 dB pada frekuensi fase -180°. Phase margin (PM) = selisih fase terhadap -180° pada frekuensi gain 0 dB. Tipikal desain: GM > 6 dB, PM 30-60°.","tags":["konsep"]},
+    {"id":"kt-c15","front":"Apa isi kriteria Nyquist?","back":"Sistem loop tertutup stabil bila kurva Nyquist $G(j\\omega)H(j\\omega)$ mengelilingi titik (-1, j0) sebanyak $N = -P$ kali (P = jumlah pole loop terbuka di kanan bidang s). Untuk sistem loop terbuka stabil, kurva tidak boleh melingkupi -1.","tags":["konsep"]},
+    {"id":"kt-c16","front":"Apa itu root locus?","back":"Jejak posisi pole loop tertutup saat satu parameter (biasanya gain K) berubah dari 0 sampai tak hingga. Dipakai untuk melihat bagaimana penambahan gain mempengaruhi kestabilan dan bentuk respons.","tags":["konsep"]},
+    {"id":"kt-c17","front":"Bagaimana letak pole menentukan respons?","back":"Pole di kiri bidang s = stabil. Semakin jauh ke kiri, respons semakin cepat. Bagian imajiner menimbulkan osilasi. Pole di sumbu imajiner = osilasi terus (margin stabil). Pole di kanan = tidak stabil.","tags":["konsep"]},
+    {"id":"kt-c18","front":"Mengapa umpan balik menurunkan sensitivitas terhadap perubahan parameter?","back":"$\\dfrac{dT/T}{dG/G} = \\dfrac{1}{1 + GH}$, dengan $T$ fungsi alih loop tertutup. Selama |1+GH| besar, perubahan plant G tidak banyak mempengaruhi keluaran.","tags":["rumus"]},
+    {"id":"kt-c19","front":"Bagaimana sistem loop tertutup menolak gangguan (disturbance)?","back":"Gangguan yang masuk ke plant diredam oleh faktor $\\dfrac{1}{1+GH}$ pada frekuensi rendah. Semakin besar penguatan loop pada frekuensi gangguan, semakin kecil pengaruhnya (tetapi kestabilan bisa memburuk).","tags":["konsep"]},
+    {"id":"kt-c20","front":"Apa itu anti-windup pada PID?","back":"Integrator terus menumpuk error saat aktuator jenuh (saturasi), menyebabkan overshoot besar ketika keluar dari saturasi. Anti-windup membatasi atau menghentikan integrasi selama saturasi.","tags":["konsep"]},
+    {"id":"kt-c21","front":"Sebutkan sensor umum pada sistem kontrol mesin.","back":"Encoder (posisi/kecepatan putar), resolver, LVDT (perpindahan linear), tachometer, thermocouple/RTD (suhu), pressure transducer, flow meter, load cell (gaya).","tags":["data"]},
+    {"id":"kt-c22","front":"Sebutkan aktuator umum di bidang teknik mesin.","back":"Motor DC/AC, servo motor, stepper motor, motor hidraulik, silinder pneumatik, dan servo valve. Pemilihan bergantung torsi, kecepatan, presisi, dan media daya.","tags":["data"]},
+    {"id":"kt-c23","front":"Apa yang dimaksud sampel dan aliasing pada kontrol digital?","back":"Sinyal kontinu diubah menjadi diskret tiap $T_s$. Menurut Nyquist, frekuensi sampel minimal 2 kali frekuensi tertinggi sinyal; jika kurang terjadi aliasing (sinyal frekuensi tinggi tampak sebagai frekuensi rendah).","tags":["konsep"]},
+    {"id":"kt-c24","front":"Apa itu kontrol on-off (bang-bang) dan hysteresis?","back":"Aktuator hanya punya dua keadaan (hidup/mati). Hysteresis (banda mati) ditambahkan agar aktuator tidak berkedip terus di sekitar setpoint. Sederhana dan murah, tetapi menghasilkan osilasi terus-menerus.","tags":["konsep"]},
+    {"id":"kt-c25","front":"Apa perbedaan servo motor dan stepper motor?","back":"Stepper bergerak per langkah diskret, tanpa umpan balik, murah, torsi turun cepat pada kecepatan tinggi. Servo memakai umpan balik (encoder) sehingga presisi dan torsi lebih baik pada rentang kecepatan lebar, tetapi lebih mahal.","tags":["konsep"]},
+    {"id":"kt-c26","front":"Apa itu feedforward control?","back":"Memberikan aksi kendali berdasarkan model proses sebelum error terjadi (tanpa menunggu umpan balik), sehingga respons cepat terhadap gangguan yang terukur. Sering digabung dengan feedback untuk akurasi.","tags":["konsep"]}
+  ],
+  "quizzes": [
+    {"id":"kt-q01","type":"short","chapter":"Respons orde dua","question":"Sistem orde dua dengan ζ = 0,5 mengalami overshoot berapa persen? (gunakan Mp = exp(-πζ/√(1-ζ²)))","answerText":"16.3","accept":["16,3","16"],"explanation":"$M_p = e^{-\\pi(0{,}5)/0{,}866} = e^{-1{,}814} \\approx 0{,}163$ yaitu 16,3%."},
+    {"id":"kt-q02","type":"mc","chapter":"Respons orde dua","question":"Waktu tunak (kriteria 2%) untuk ζ = 0,5 dan ωn = 10 rad/s adalah...","options":["0,8 s","0,2 s","1,6 s","8 s"],"answer":0,"explanation":"$t_s \\approx \\dfrac{4}{\\zeta\\omega_n} = \\dfrac{4}{0{,}5 \\times 10} = 0{,}8$ s."},
+    {"id":"kt-q03","type":"mc","chapter":"PID","question":"Aksi integral pada PID berfungsi untuk...","options":["menghilangkan error tunak","mempercepat respons sementara","meredam noise","menaikkan gain loop"],"answer":0,"explanation":"Integral mengakumulasi error sehingga offset pada kondisi tunak hilang."},
+    {"id":"kt-q04","type":"short","chapter":"Error tunak","question":"Sistem tipe 0 dengan penguatan loop K = 9 dan umpan balik unity. Berapa error tunak untuk masukan step satuan?","answerText":"0.1","accept":["0,1"],"explanation":"$e_{ss} = \\dfrac{1}{1+K} = \\dfrac{1}{1+9} = 0{,}1$."},
+    {"id":"kt-q05","type":"mc","chapter":"Kestabilan","question":"Sistem kontinu stabil bila semua pole berada di...","options":["sebelah kiri sumbu imajiner bidang s","sebelah kanan sumbu imajiner","sumbu imajiner saja","titik asal"],"answer":0,"explanation":"Bagian nyata negatif berarti respons meredam seiring waktu."},
+    {"id":"kt-q06","type":"mc","chapter":"Bode","question":"Phase margin positif menunjukkan sistem...","options":["stabil dengan margin tertentu","tidak stabil","margin stabil","tidak dapat ditentukan"],"answer":0,"explanation":"Semakin besar PM, semakin jauh dari ketidakstabilan; PM negatif berarti tidak stabil."},
+    {"id":"kt-q07","type":"short","chapter":"Orde satu","question":"Sistem orde satu dengan τ = 2 s. Setelah berapa detik respons mencapai ±63% nilai akhir?","answerText":"2","accept":["2 s","2.0"],"explanation":"Satu konstanta waktu (t = τ = 2 s) mencapai 63,2% nilai akhir."},
+    {"id":"kt-q08","type":"mc","chapter":"Umpan balik","question":"Umpan balik negatif pada sistem kontrol berfungsi untuk...","options":["mengurangi sensitivitas dan error","menaikkan penguatan tanpa batas","menghilangkan sensor","membuat sistem berosilasi"],"answer":0,"explanation":"Feedback membandingkan keluaran dengan acuan sehingga error dikoreksi."},
+    {"id":"kt-q09","type":"short","chapter":"Sampling","question":"Sinyal tertinggi 100 Hz, berapa frekuensi sampel minimum (Hz) menurut Nyquist?","answerText":"200","accept":["200 Hz"],"explanation":"Frekuensi sampel minimal 2 kali frekuensi tertinggi = 200 Hz."},
+    {"id":"kt-q10","type":"mc","chapter":"Aktuator","question":"Motor yang bergerak per langkah tanpa umpan balik adalah...","options":["stepper motor","servo motor","motor induksi","motor DC shunt"],"answer":0,"explanation":"Stepper bergerak diskret per pulsa; tanpa encoder posisinya bisa hilang bila beban berlebih."}
+  ],
+  "formulas": [
+    {"id":"kt-f01","name":"Fungsi alih loop tertutup","latex":"T(s) = \\frac{G(s)}{1 + G(s)H(s)}","description":"Umpan balik negatif unity: T = G/(1+G).","units":"-"},
+    {"id":"kt-f02","name":"Sistem orde satu","latex":"G(s) = \\frac{K}{\\tau s + 1}","description":"63,2% nilai akhir pada t = τ.","units":"-"},
+    {"id":"kt-f03","name":"Overshoot orde dua","latex":"M_p = \\exp\\left(-\\frac{\\pi\\zeta}{\\sqrt{1-\\zeta^2}}\\right)","description":"Untuk masukan step, tanpa zero.","units":"-"},
+    {"id":"kt-f04","name":"Waktu tunak & waktu puncak","latex":"t_s \\approx \\frac{4}{\\zeta\\omega_n}, \\quad t_p = \\frac{\\pi}{\\omega_d}","description":"ts untuk kriteria 2%.","units":"s"},
+    {"id":"kt-f05","name":"Kendali PID","latex":"u(t) = K_p e + K_i \\int e\\,dt + K_d \\frac{de}{dt}","description":"Bentuk paralel; hati-hati satuan Ki dan Kd.","units":"-"},
+    {"id":"kt-f06","name":"Error tunak","latex":"e_{ss} = \\frac{1}{1 + K_p}","description":"Masukan step, sistem tipe 0.","units":"-"},
+    {"id":"kt-f07","name":"Sensitivitas","latex":"S = \\frac{1}{1 + GH}","description":"Makin besar GH, makin kecil pengaruh perubahan plant.","units":"-"},
+    {"id":"kt-f08","name":"Ziegler-Nichols (osilasi)","latex":"K_p = 0{,}6K_u,\\quad T_i = \\frac{P_u}{2},\\quad T_d = \\frac{P_u}{8}","description":"Untuk kendali PID.","units":"-"},
+    {"id":"kt-f09","name":"Frekuensi natural teredam","latex":"\\omega_d = \\omega_n\\sqrt{1-\\zeta^2}","description":"Frekuensi osilasi respons.","units":"rad/s"},
+    {"id":"kt-f10","name":"Kriteria Nyquist","latex":"N = Z - P","description":"N jumlah enklimen titik -1, Z pole kanan loop tertutup, P pole kanan loop terbuka.","units":"-"},
+    {"id":"kt-f11","name":"Gain margin & phase margin","latex":"GM = -20\\log_{10}|G(j\\omega_{pc})|, \\quad PM = 180^\\circ + \\angle G(j\\omega_{gc})","description":"Evaluasi pada frekuensi fase -180° dan gain 0 dB.","units":"dB, derajat"}
+  ],
+  "units": [
+    {"quantity":"Waktu","symbol":"t","unit":"s"},
+    {"quantity":"Konstanta waktu","symbol":"τ","unit":"s"},
+    {"quantity":"Frekuensi sudut","symbol":"ω","unit":"rad/s"},
+    {"quantity":"Rasio redaman","symbol":"ζ","unit":"tanpa satuan"},
+    {"quantity":"Penguatan","symbol":"K","unit":"tanpa satuan atau %"},
+    {"quantity":"Penguatan (desibel)","symbol":"dB","unit":"dB","note":"20 log10(|G|)"},
+    {"quantity":"Fase","symbol":"φ","unit":"derajat"},
+    {"quantity":"Periode sampling","symbol":"T_s","unit":"s","note":"fs >= 2 f_max"},
+    {"quantity":"Error","symbol":"e","unit":"satuan besaran yang dikontrol"}
+  ],
+  "feynman": [
+    {"id":"kt-fe01","concept":"Mengapa aksi integral menghilangkan error tunak tetapi bisa membuat sistem tidak stabil?","reference":"Integral terus mengumpulkan error sepanjang waktu, sehingga error sekecil apa pun akan menghasilkan aksi kendali yang cukup besar pada akhirnya; inilah sebabnya offset pada kondisi tunak hilang. Namun integrator juga menambah fasa -90° pada penguatan loop. Penambahan fasa negatif mengurangi phase margin sehingga sistem lebih mudah berosilasi atau bahkan tidak stabil, terutama bila penguatan integral terlalu besar. Karena itu tuning integral harus seimbang antara kecepatan menghilangkan offset dan kestabilan."},
+    {"id":"kt-fe02","concept":"Jelaskan arti gain margin dan phase margin dengan kata sendiri.","reference":"Gain margin menyatakan berapa kali penguatan loop masih boleh dinaikkan sebelum sistem menjadi tidak stabil: diukur pada frekuensi ketika fasa sudah -180°, selisih antara 0 dB dan penguatan saat itu. Phase margin menyatakan berapa derajat lagi fasa boleh bertambah sebelum mencapai -180° pada frekuensi penguatan 0 dB. Keduanya adalah 'jarak aman' dari ketidakstabilan: GM 6-10 dB dan PM 30-60° memberi respons cukup cepat dengan overshoot wajar serta tahan terhadap perubahan komponen."}
+  ],
+  "workedProblems": [
+    {"id":"kt-w01","title":"Karakteristik respons orde dua","problem":"Sistem orde dua dengan ωn = 10 rad/s dan ζ = 0,5. Hitung overshoot maksimum, waktu puncak, dan waktu tunak (kriteria 2%).","steps":[
+      {"label":"Diketahui","text":"$\\omega_n = 10$ rad/s, $\\zeta = 0{,}5$."},
+      {"label":"Ditanya","text":"$M_p$, $t_p$, $t_s$."},
+      {"label":"Rumus","text":"$M_p = \\exp\\left(\\dfrac{-\\pi\\zeta}{\\sqrt{1-\\zeta^2}}\\right)$; $\\omega_d = \\omega_n\\sqrt{1-\\zeta^2}$; $t_p = \\dfrac{\\pi}{\\omega_d}$; $t_s = \\dfrac{4}{\\zeta\\omega_n}$."},
+      {"label":"Substitusi","text":"$\\sqrt{1-0{,}25} = 0{,}866$, $\\omega_d = 8{,}66$ rad/s. $M_p = e^{-1{,}814} = 0{,}163$. $t_p = 3{,}14/8{,}66 = 0{,}363$ s. $t_s = 4/(0{,}5 \\times 10) = 0{,}8$ s."},
+      {"label":"Jawaban","text":"Overshoot 16,3%, waktu puncak 0,36 s, waktu tunak 0,8 s."}],
+      "note":"Mp hanya bergantung pada ζ, sedangkan kecepatan respons bergantung pada ζωn."},
+    {"id":"kt-w02","title":"Error tunak sistem loop tertutup","problem":"Sistem kontrol dengan plant K = 9 (tipe 0) dan umpan balik unity diberi masukan step satuan. Hitung error tunak dan nilai keluaran tunak.","steps":[
+      {"label":"Diketahui","text":"$G(s) = \\dfrac{9}{s+1}$ (tipe 0), $H(s) = 1$, masukan step 1."},
+      {"label":"Ditanya","text":"$e_{ss}$ dan $y_{ss}$."},
+      {"label":"Rumus","text":"$e_{ss} = \\dfrac{1}{1 + K_p}$ dengan $K_p = \\lim_{s\\to0} G(s)$; $y_{ss} = 1 - e_{ss}$."},
+      {"label":"Substitusi","text":"$K_p = 9$ sehingga $e_{ss} = \\dfrac{1}{1+9} = 0{,}1$. $y_{ss} = 1 - 0{,}1 = 0{,}9$."},
+      {"label":"Jawaban","text":"Error tunak 0,1 (10%) dan keluaran tunak 0,9 untuk setpoint 1."}],
+      "note":"Untuk menghilangkan error tunak, tambahkan aksi integral (menjadi sistem tipe 1) atau naikkan penguatan."}
+  ]
+}

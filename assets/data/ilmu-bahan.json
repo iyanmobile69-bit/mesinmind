@@ -1,0 +1,78 @@
+{
+  "id": "ilmu-bahan",
+  "name": "Ilmu Bahan / Metalurgi",
+  "code": "IB",
+  "description": "Struktur logam, diagram Fe-C, perlakuan panas, baja paduan, polimer, komposit, uji bahan, korosi.",
+  "cards": [
+    {"id":"ib-c01","front":"Apa beda baja karbon dan baja paduan?","back":"Baja karbon hanya bergantung kadar C (rendah < 0,3%, sedang 0,3-0,6%, tinggi > 0,6%). Baja paduan ditambah unsur seperti Cr, Ni, Mo, V untuk meningkatkan kekuatan, ketahanan aus, atau tahan karat. Contoh: AISI 1045 (karbon sedang), AISI 4140 (Cr-Mo).","tags":["konsep"]},
+    {"id":"ib-c02","front":"Sebutkan fasa utama pada diagram Fe-C.","back":"Ferrite ($\\alpha$, BCC, lunak), austenite ($\\gamma$, FCC, mampu larut C hingga 2,1%), cementite ($Fe_3C$, keras-getas), pearlite (lamela ferrite + cementite), ledeburite.","tags":["konsep"]},
+    {"id":"ib-c03","front":"Berapa kadar karbon dan suhu titik eutektoid pada baja?","back":"0,76% C pada 727 °C; austenite berubah menjadi pearlite (ferrite + cementite bergantian).","tags":["data"]},
+    {"id":"ib-c04","front":"Bagaimana martensite terbentuk dan apa sifatnya?","back":"Pendinginan sangat cepat (quenching) mencegah difusi karbon, sehingga austenite berubah menjadi martensite BCT yang sangat keras tetapi getas, lalu ditemper (tempering) untuk menaikkan ketangguhan.","tags":["konsep"]},
+    {"id":"ib-c05","front":"Apa itu bainite?","back":"Struktur hasil transformasi austenite pada suhu di atas Ms (pendinginan antara/isotermal), berupa ferrite halus dengan karbida. Lebih tangguh daripada martensite dengan kekerasan sedang.","tags":["konsep"]},
+    {"id":"ib-c06","front":"Sebutkan empat perlakuan panas utama baja.","back":"Annealing (pelunakan, menghilangkan tegangan), normalizing (butir seragam, lebih kuat dari annealing), quenching (mengeraskan), tempering (menyeimbangkan kekerasan-tanggung setelah quench).","tags":["konsep"]},
+    {"id":"ib-c07","front":"Apa itu hardenability dan bagaimana diuji?","back":"Kemampuan baja mengeras sampai kedalaman tertentu saat di-quench; diuji dengan Jominy end-quench test (kurva kekerasan vs jarak dari ujung). Dipengaruhi kadar karbon dan unsur paduan (Cr, Mo, Mn).","tags":["konsep"]},
+    {"id":"ib-c08","front":"Apa arti kode baja AISI/SAE 1045 dan 4140?","back":"1045: baja karbon sederhana, ±0,45% C. 4140: baja Cr-Mo dengan ±0,40% C (40 = 0,40% C, 41 = Cr-Mo).","tags":["data"]},
+    {"id":"ib-c09","front":"Sebutkan tiga kelompok baja tahan karat dan contohnya.","back":"Austenitik (AISI 304, 316) - tidak magnetik, las mudah, tangguh; Ferritik (430) - magnetik, murah, tahan oksidasi; Martensitik (410, 420) - bisa dikeraskan, kurang tahan karat.","tags":["data"]},
+    {"id":"ib-c10","front":"Apa itu sensitasi pada stainless austenitik?","back":"Pemanasan 425-870 °C membuat karbida Cr terbentuk di batas butir, mengurangi Cr setempat sehingga terjadi korosi intergranular. Solusi: baja low-carbon (304L) atau stabilized (321, 347).","tags":["konsep"]},
+    {"id":"ib-c11","front":"Sebutkan jenis besi cor (cast iron).","back":"Grey (grafit lamela, redam getaran, machinable), ductile/nodular (grafit bulat, kuat-tangguh), white (cementite, sangat keras-aus), malleable (hasil anneal besi putih).","tags":["data"]},
+    {"id":"ib-c12","front":"Bagaimana aluminium dipadukan dan dikuatkan?","back":"Paduan utama: 2024 (Al-Cu, kuat, fatik baik), 6061 (Al-Mg-Si, mudah las), 7075 (Al-Zn, kekuatan tertinggi). Penguatan dengan precipitation hardening (aging) setelah solution treatment.","tags":["konsep"]},
+    {"id":"ib-c13","front":"Apa itu kuningan dan perunggu?","back":"Kuningan = Cu + Zn (machinability baik, tahan karat). Perunggu = Cu + Sn (tahan aus, bantalan, ketahanan laut).","tags":["data"]},
+    {"id":"ib-c14","front":"Apa beda termoplastik dan termoset?","back":"Termoplastik melunak saat dipanaskan dan dapat didaur ulang (PE, PP, PVC, ABS, nylon, POM). Termoset mengeras permanen karena ikatan silang (epoxy, polyester, phenolic) dan tidak dapat dicetak ulang.","tags":["konsep"]},
+    {"id":"ib-c15","front":"Apa keunggulan komposit serat?","back":"Kekuatan dan kekakuan tinggi per satuan massa (specific strength/modulus besar), tahan korosi, dapat diarahkan sesuai beban (anisotropik). Contoh: CFRP, GFRP. Kelemahan: getas, sulit didaur ulang, biaya tinggi.","tags":["konsep"]},
+    {"id":"ib-c16","front":"Sebutkan besaran penting dari uji tarik.","back":"Tegangan luluh ($\\sigma_y$), kekuatan tarik maksimum ($\\sigma_u$), regangan patah, modulus elastisitas E (kemiringan daerah elastis), dan reduksi penampang.","tags":["konsep"]},
+    {"id":"ib-c17","front":"Apa beda uji kekerasan Brinell, Vickers, dan Rockwell?","back":"Brinell: bola baja/karbida, cocok untuk logam kasar, hasil dalam HB. Vickers: piramida intan, skala luas, HB/HV untuk semua bahan. Rockwell: berdasarkan kedalaman penetrasi, cepat, dipakai di industri (HRC untuk baja keras).","tags":["konsep"]},
+    {"id":"ib-c18","front":"Bagaimana hubungan kekerasan dan kekuatan tarik baja?","back":"Perkiraan kasar: $S_u$ (MPa) $\\approx 3{,}45 \\times HB$ atau $S_u$ (ksi) $\\approx 0{,}5 \\times HB$. Kekerasan tinggi biasanya berarti kekuatan tinggi tetapi keuletan turun.","tags":["rumus"]},
+    {"id":"ib-c19","front":"Berapa modulus elastisitas beberapa logam (perkiraan)?","back":"Baja ±200 GPa, besi cor ±100-170 GPa, aluminium ±70 GPa, tembaga ±110 GPa, titanium ±110 GPa, magnesium ±45 GPa.","tags":["data"]},
+    {"id":"ib-c20","front":"Apa bunyi persamaan Hall-Petch?","back":"$\\sigma_y = \\sigma_0 + k d^{-1/2}$, butir lebih kecil menaikkan kekuatan luluh karena batas butir menghalangi pergerakan dislokasi.","tags":["rumus"]},
+    {"id":"ib-c21","front":"Apa pengaruh cold working (pengerjaan dingin)?","back":"Dislokasi bertambah sehingga kekuatan dan kekerasan naik tetapi keuletan menurun (work hardening). Bisa dipulihkan dengan annealing/recrystallization (biasanya di atas 0,4 Tm).","tags":["konsep"]},
+    {"id":"ib-c22","front":"Apa itu korosi galvanik dan cara mencegahnya?","back":"Dua logam berbeda potensial dalam elektrolit membentuk sel, logam yang lebih anodik terkorosi. Dicegah dengan memilih logam berdekatan potensial, isolasi antarmuka, pelapisan, atau proteksi katodik (anode korban).","tags":["konsep"]},
+    {"id":"ib-c23","front":"Apa itu korosi sumuran (pitting)?","back":"Korosi lokal yang menembus dalam pada titik tertentu, sering pada stainless di lingkungan klorida. Lebih berbahaya daripada korosi merata karena cepat menembus dinding.","tags":["konsep"]},
+    {"id":"ib-c24","front":"Apa itu creep dan kapan penting?","back":"Deformasi lambat akibat beban tetap pada suhu tinggi ($T > 0{,}4 T_m$). Penting pada turbin, boiler, dan pipa uap. Ditandai tiga tahap: primer, sekunder (laju minimum), dan tersier menuju patah.","tags":["konsep"]},
+    {"id":"ib-c25","front":"Berapa massa jenis baja, aluminium, dan titanium?","back":"Baja ±7,85 g/cm³ (7850 kg/m³), aluminium ±2,70, titanium ±4,51, kuningan ±8,5, magnesium ±1,74.","tags":["data"]},
+    {"id":"ib-c26","front":"Apa arti machinability dan weldability?","back":"Machinability = kemudahan dipotong (baja 1045 baik, stainless cenderung macet). Weldability = kemudahan dilas tanpa retak; baja karbon rendah paling mudah, baja karbon tinggi dan paduan tinggi lebih sulit (perlu preheat).","tags":["konsep"]}
+  ],
+  "quizzes": [
+    {"id":"ib-q01","type":"short","chapter":"Diagram Fe-C","question":"Berapa kadar karbon eutektoid pada baja (dalam %)?","answerText":"0.76","accept":["0,76","0.8"],"explanation":"Titik eutektoid terjadi pada 0,76% C dan 727 °C, membentuk pearlite."},
+    {"id":"ib-q02","type":"mc","chapter":"Perlakuan panas","question":"Tujuan utama tempering setelah quenching adalah...","options":["mengurangi kerapuhan dan menyesuaikan kekerasan","menaikkan kadar karbon","menghilangkan unsur paduan","membuat baja menjadi austenit"],"answer":0,"explanation":"Tempering melepaskan tegangan dan menaikkan ketangguhan martensite."},
+    {"id":"ib-q03","type":"mc","chapter":"Struktur","question":"Martensite terbentuk karena...","options":["pendinginan cepat sehingga karbon tidak sempat berdifusi","pendinginan sangat lambat","pemanasan berulang","penambahan karbon berlebih"],"answer":0,"explanation":"Transformasi tanpa difusi menghasilkan struktur BCT yang sangat keras."},
+    {"id":"ib-q04","type":"short","chapter":"Uji kekerasan","question":"Baja dengan kekerasan 200 HB, berapa perkiraan kekuatan tariknya dalam MPa (pakai Su ≈ 3,45 HB)?","answerText":"690","accept":["690 MPa","690.0"],"explanation":"$S_u \\approx 3{,}45 \\times 200 = 690$ MPa (nilai perkiraan)."},
+    {"id":"ib-q05","type":"mc","chapter":"Baja tahan karat","question":"Baja AISI 304 termasuk kelompok...","options":["austenitik","ferritik","martensitik","duplex"],"answer":0,"explanation":"304 austenitik (Fe-Cr-Ni), tidak magnetik dan las-nya mudah."},
+    {"id":"ib-q06","type":"mc","chapter":"Besi cor","question":"Besi cor yang paling ulet adalah...","options":["besi cor nodular (ductile)","besi cor kelabu","besi cor putih","besi cor malleable"],"answer":0,"explanation":"Grafit berbentuk bulat pada besi nodular tidak menjadi konsentrator tegangan seperti lamela."},
+    {"id":"ib-q07","type":"short","chapter":"Massa jenis","question":"Berapa massa jenis baja karbon dalam kg/m³ (nilai umum)?","answerText":"7850","accept":["7850 kg/m3","7800","7.85"],"explanation":"Baja ±7850 kg/m³ atau 7,85 g/cm³."},
+    {"id":"ib-q08","type":"mc","chapter":"Aluminium","question":"Paduan aluminium yang paling mudah dilas dan banyak dipakai untuk profil adalah...","options":["6061 (Al-Mg-Si)","2024 (Al-Cu)","7075 (Al-Zn)","5052 (Al-Mg)"],"answer":0,"explanation":"6061 memiliki weldability baik; 2024 dan 7075 lebih kuat tetapi sulit dilas."},
+    {"id":"ib-q09","type":"mc","chapter":"Korosi","question":"Korosi galvanik terjadi karena...","options":["dua logam berbeda potensial kontak dalam elektrolit","logam dipanaskan tinggi","beban berulang","kekurangan oksigen"],"answer":0,"explanation":"Logam anodik (kurang mulia) terkorosi lebih cepat dalam sel galvanik."},
+    {"id":"ib-q10","type":"mc","chapter":"Polimer","question":"Polimer yang tidak dapat dilunakkan kembali setelah dicetak adalah...","options":["termoset","termoplastik","elastomer termoplastik","semua polimer"],"answer":0,"explanation":"Termoset memiliki ikatan silang permanen (epoxy, phenolic)."}
+  ],
+  "formulas": [
+    {"id":"ib-f01","name":"Densitas","latex":"\\rho = \\frac{m}{V}","description":"Baja ±7850 kg/m³, aluminium ±2700 kg/m³.","units":"kg/m^3"},
+    {"id":"ib-f02","name":"Hall-Petch","latex":"\\sigma_y = \\sigma_0 + k d^{-1/2}","description":"Butir lebih kecil = kekuatan lebih tinggi.","units":"MPa"},
+    {"id":"ib-f03","name":"Kekuatan tarik dari kekerasan","latex":"S_u \\approx 3{,}45 \\times HB","description":"Perkiraan untuk baja (MPa).","units":"MPa"},
+    {"id":"ib-f04","name":"Kekuatan spesifik","latex":"\\frac{\\sigma}{\\rho}","description":"Utama untuk aplikasi ringan (aerospace).","units":"kN·m/kg"},
+    {"id":"ib-f05","name":"Regangan teknik","latex":"\\varepsilon = \\frac{L - L_0}{L_0}","description":"Dari uji tarik.","units":"-"},
+    {"id":"ib-f06","name":"Reduksi penampang","latex":"RA = \\frac{A_0 - A_f}{A_0} \\times 100\\%","description":"Ukuran keuletan.","units":"%"},
+    {"id":"ib-f07","name":"Suhu homolog","latex":"T_{homolog} = \\frac{T}{T_m}","description":"Creep penting bila > 0,4; rekristalisasi di atas ±0,4 Tm (kelvin).","units":"-"},
+    {"id":"ib-f08","name":"Modulus spesifik","latex":"\\frac{E}{\\rho}","description":"Kekakuan per satuan massa.","units":"MJ/kg"}
+  ],
+  "units": [
+    {"quantity":"Massa jenis","symbol":"ρ","unit":"kg/m^3","note":"baja ±7850"},
+    {"quantity":"Kekuatan luluh / tarik","symbol":"σ_y, σ_u","unit":"MPa"},
+    {"quantity":"Kekerasan","symbol":"HB, HV, HRC","unit":"tanpa satuan","note":"skala berbeda, tidak bisa dikonversi langsung"},
+    {"quantity":"Regangan","symbol":"ε","unit":"% atau tanpa satuan"},
+    {"quantity":"Modulus elastisitas","symbol":"E","unit":"GPa"},
+    {"quantity":"Suhu","symbol":"T","unit":"°C atau K"},
+    {"quantity":"Laju korosi","symbol":"-","unit":"mm/tahun","note":"mpy = 0,0254 mm/tahun"}
+  ],
+  "feynman": [
+    {"id":"ib-fe01","concept":"Mengapa baja yang sangat keras bisa menjadi getas, dan bagaimana mengatasinya?","reference":"Kekerasan tinggi diperoleh dengan membentuk martensite melalui quenching. Martensite memiliki karbon terlarang berlebih dalam kisi tetragonal sehingga terjadi distorsi kisi dan tegangan internal besar; dislokasi sukar bergerak sehingga bahan keras tetapi tidak mampu menyerap energi sebelum patah (getas). Tempering memanaskan ulang pada 150-650 °C agar karbon dapat membentuk karbida halus, mengurangi tegangan internal dan memulihkan ketangguhan dengan sedikit penurunan kekerasan. Jadi kombinasi quench + temper yang mengatur keseimbangan kekerasan dan ketangguhan."},
+    {"id":"ib-fe02","concept":"Jelaskan dengan kata sendiri mengapa mengecilkan ukuran butir meningkatkan kekuatan logam.","reference":"Batas butir adalah bidang tempat kisi kristal dua butir tidak sejajar. Dislokasi (cacat garis) yang bergerak saat logam berdeformasi harus berhenti atau berbelok di batas butir, sehingga batas butir menjadi penghalang gerak dislokasi. Semakin kecil butir, semakin luas total batas butir per satuan volume, sehingga semakin banyak penghalang. Inilah sebabnya kekuatan luluh naik mengikuti Hall-Petch, $\\sigma_y = \\sigma_0 + k d^{-1/2}$, sementara keuletan umumnya juga lebih baik."}
+  ],
+  "workedProblems": [
+    {"id":"ib-w01","title":"Memilih bahan berdasarkan kekuatan spesifik","problem":"Batang tarik harus menahan gaya 50 kN dengan tegangan izin 150 MPa. Bandingkan massa batang sepanjang 1 m jika memakai baja ($\\rho = 7850$ kg/m³) atau aluminium ($\\rho = 2700$ kg/m³, tegangan izin 150 MPa).","steps":[
+      {"label":"Diketahui","text":"$F = 50\\,000$ N, $\\sigma_{izin} = 150$ MPa, $L = 1$ m, $\\rho_{baja} = 7850$, $\\rho_{Al} = 2700$ kg/m³."},
+      {"label":"Ditanya","text":"Luas penampang minimum dan massa batang untuk kedua bahan."},
+      {"label":"Rumus","text":"$A = \\dfrac{F}{\\sigma_{izin}}$; massa $m = \\rho A L$."},
+      {"label":"Substitusi","text":"$A = \\dfrac{50\\,000}{150\\,000\\,000} = 3{,}33 \\times 10^{-4}$ m² (333 mm²). $m_{baja} = 7850 \\times 3{,}33\\times10^{-4} \\times 1 = 2{,}62$ kg; $m_{Al} = 2700 \\times 3{,}33\\times10^{-4} \\times 1 = 0{,}90$ kg."},
+      {"label":"Jawaban","text":"Baja 2,62 kg vs aluminium 0,90 kg untuk kekuatan yang sama, sehingga aluminium ±2,9 kali lebih ringan."}],
+      "note":"Perbandingan ini hanya berlaku bila kekuatan menjadi batasan. Jika kekakuan (defleksi) yang menentukan, modulus E yang berperan dan aluminium kehilangan keunggulannya."}
+  ]
+}

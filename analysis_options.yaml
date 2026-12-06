@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Aturan ketat yang tidak perlu menggagalkan build aplikasi belajar ini.
+    use_build_context_synchronously: ignore
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - "**/*.g.dart"
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_final_fields: true
+    avoid_print: true
+    unnecessary_const: true

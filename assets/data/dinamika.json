@@ -1,0 +1,90 @@
+{
+  "id": "dinamika",
+  "name": "Dinamika",
+  "code": "DIN",
+  "description": "Kinematika dan kinetika partikel serta benda kaku: gaya, energi, momentum, rotasi.",
+  "cards": [
+    {"id":"dn-c01","front":"Apa isi Hukum I Newton?","back":"Benda tetap diam atau bergerak lurus dengan kecepatan konstan bila resultan gaya yang bekerja nol ($\\sum F = 0$). Sifat ini disebut inersia (kelembaman).","tags":["konsep"]},
+    {"id":"dn-c02","front":"Tuliskan Hukum II Newton dan satuannya.","back":"$\\sum F = m a$ (N = kg·m/s²). Bentuk umum: $\\sum F = \\dfrac{d(mv)}{dt}$, dipakai bila massa berubah (roket).","tags":["rumus"]},
+    {"id":"dn-c03","front":"Apa isi Hukum III Newton?","back":"Setiap aksi menimbulkan reaksi yang sama besar dan berlawanan arah, bekerja pada dua benda berbeda: $F_{12} = -F_{21}$.","tags":["konsep"]},
+    {"id":"dn-c04","front":"Tuliskan tiga persamaan gerak lurus berubah beraturan (GLBB).","back":"$v = v_0 + a t$; $s = v_0 t + \\tfrac{1}{2} a t^2$; $v^2 = v_0^2 + 2 a s$.","tags":["rumus"]},
+    {"id":"dn-c05","front":"Berapa waktu terbang dan jangkauan gerak peluru pada bidang datar?","back":"Waktu terbang $t = \\dfrac{2 v_0 \\sin\\theta}{g}$; jangkauan $R = \\dfrac{v_0^2 \\sin 2\\theta}{g}$ (maksimum saat $\\theta = 45^\\circ$).","tags":["rumus"]},
+    {"id":"dn-c06","front":"Apa hubungan kecepatan linear dan kecepatan sudut?","back":"$v = \\omega r$, dengan $\\omega$ dalam rad/s. Percepatan normal (sentripetal) $a_n = \\dfrac{v^2}{r} = \\omega^2 r$ mengarah ke pusat lingkaran.","tags":["rumus"]},
+    {"id":"dn-c07","front":"Apa percepatan tangensial pada gerak melingkar berubah?","back":"$a_t = \\alpha r$ (mengubah besar kecepatan) dan $a_n = \\omega^2 r$ (mengubah arah). Percepatan total $a = \\sqrt{a_t^2 + a_n^2}$.","tags":["rumus"]},
+    {"id":"dn-c08","front":"Sebutkan padanan besaran translasi dan rotasi.","back":"$x \\leftrightarrow \\theta$, $v \\leftrightarrow \\omega$, $a \\leftrightarrow \\alpha$, $m \\leftrightarrow I$, $F \\leftrightarrow M$.","tags":["konsep"]},
+    {"id":"dn-c09","front":"Apa definisi momentum linear dan impuls?","back":"Momentum $p = m v$ (kg·m/s); impuls $J = \\int F\\,dt = \\Delta p = F_{rata} \\Delta t$.","tags":["rumus"]},
+    {"id":"dn-c10","front":"Kapan momentum sistem kekal?","back":"Bila resultan gaya luar pada sistem nol: $m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'$.","tags":["konsep"]},
+    {"id":"dn-c11","front":"Apa rumus koefisien restitusi dan artinya?","back":"$e = -\\dfrac{v_2' - v_1'}{v_2 - v_1}$. $e = 1$ lenting sempurna, $0 < e < 1$ lenting sebagian, $e = 0$ tidak lenting sama sekali.","tags":["rumus"]},
+    {"id":"dn-c12","front":"Berapa kecepatan bersama pada tumbukan tidak lenting sama sekali?","back":"$v' = \\dfrac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$. Sebagian energi kinetik berubah menjadi panas/deformasi.","tags":["rumus"]},
+    {"id":"dn-c13","front":"Apa rumus usaha oleh gaya konstan?","back":"$W = F s \\cos\\theta$ (joule). Usaha nol bila gaya tegak lurus perpindahan ($\\theta = 90^\\circ$).","tags":["rumus"]},
+    {"id":"dn-c14","front":"Apa rumus energi kinetik dan teorema kerja-energi?","back":"$E_k = \\tfrac{1}{2} m v^2$ dan $W_{total} = \\Delta E_k = \\tfrac{1}{2} m v_2^2 - \\tfrac{1}{2} m v_1^2$.","tags":["rumus"]},
+    {"id":"dn-c15","front":"Kapan energi mekanik kekal?","back":"Bila hanya gaya konservatif (gravitasi, pegas) yang bekerja: $\\tfrac{1}{2} m v_1^2 + m g h_1 = \\tfrac{1}{2} m v_2^2 + m g h_2$. Bila ada gesekan, energinya hilang menjadi panas.","tags":["konsep"]},
+    {"id":"dn-c16","front":"Apa rumus daya mekanik?","back":"$P = \\dfrac{W}{t} = F \\cdot v$ (watt). Untuk rotasi: $P = M \\omega$.","tags":["rumus"]},
+    {"id":"dn-c17","front":"Tuliskan Hukum II Newton untuk rotasi.","back":"$\\sum M_O = I_O \\alpha$, dengan $I$ momen inersia terhadap sumbu putar dan $\\alpha$ percepatan sudut.","tags":["rumus"]},
+    {"id":"dn-c18","front":"Apa rumus energi kinetik rotasi?","back":"$E_{k,rot} = \\tfrac{1}{2} I \\omega^2$. Benda menggelinding: $E_k = \\tfrac{1}{2} m v^2 + \\tfrac{1}{2} I \\omega^2$.","tags":["rumus"]},
+    {"id":"dn-c19","front":"Apa itu momentum sudut dan kapan kekal?","back":"$L = I \\omega$ (kg·m²/s). Kekal bila momen gaya luar nol: $I_1 \\omega_1 = I_2 \\omega_2$ (contoh: penari es merapatkan tangan).","tags":["konsep"]},
+    {"id":"dn-c20","front":"Berapa gaya sentripetal yang diperlukan benda bermassa m pada lintasan radius r?","back":"$F_s = \\dfrac{m v^2}{r} = m \\omega^2 r$, selalu mengarah ke pusat lintasan.","tags":["rumus"]},
+    {"id":"dn-c21","front":"Apa perbedaan gaya sentripetal dan gaya sentrifugal?","back":"Sentripetal adalah gaya nyata berarah ke pusat (tegangan tali, gesekan, gravitasi). Sentrifugal hanyalah gaya semu yang muncul bila diamati dari kerangka berputar.","tags":["konsep"]},
+    {"id":"dn-c22","front":"Bagaimana gerak pada bidang miring tanpa gesekan?","back":"$a = g \\sin\\theta$ menuruni bidang; gaya normal $N = m g \\cos\\theta$. Dengan gesekan kinetis: $a = g(\\sin\\theta - \\mu_k \\cos\\theta)$.","tags":["rumus"]},
+    {"id":"dn-c23","front":"Apa rumus gaya pegas dan energi elastisnya?","back":"$F = -k x$ (Hukum Hooke) dan $E_p = \\tfrac{1}{2} k x^2$, dengan k dalam N/m.","tags":["rumus"]},
+    {"id":"dn-c24","front":"Bagaimana gerak sistem partikel dianalisis?","back":"Pusat massa $x_{cm} = \\dfrac{\\sum m_i x_i}{\\sum m_i}$; geraknya mengikuti $\\sum F_{ext} = M a_{cm}$, seolah semua massa terkumpul di pusat massa.","tags":["konsep"]},
+    {"id":"dn-c25","front":"Bagaimana pengaruh gaya gesek pada analisis dinamika?","back":"Gaya gesek selalu melawan arah gerak relatif: $f_k = \\mu_k N$ (saat bergerak) atau $f_s \\le \\mu_s N$ (saat diam), sehingga mengurangi percepatan dan menghilangkan energi mekanik.","tags":["konsep"]},
+    {"id":"dn-c26","front":"Momen inersia silinder pejal dan bola pejal terhadap sumbu pusatnya?","back":"Silinder pejal: $I = \\tfrac{1}{2} m r^2$; bola pejal: $I = \\tfrac{2}{5} m r^2$; batang pusat: $I = \\tfrac{1}{12} m L^2$.","tags":["rumus"]}
+  ],
+  "quizzes": [
+    {"id":"dn-q01","type":"short","chapter":"Hukum Newton","question":"Benda bermassa 5 kg didorong gaya 20 N pada bidang tanpa gesekan. Berapa percepatannya (m/s²)?","answerText":"4","accept":["4 m/s2","4 m/s^2"],"explanation":"$a = F/m = 20/5 = 4$ m/s²."},
+    {"id":"dn-q02","type":"mc","chapter":"Kinematika","question":"Persamaan yang tepat untuk GLBB tanpa waktu adalah...","options":["$v^2 = v_0^2 + 2as$","$v = v_0 + at$","$s = v_0 t + \\tfrac{1}{2}at^2$","$v = s/t$"],"answer":0,"explanation":"$v^2 = v_0^2 + 2as$ dipakai bila waktu tidak diketahui."},
+    {"id":"dn-q03","type":"short","chapter":"Kinematika","question":"Benda dijatuhkan dari keadaan diam, $g = 10$ m/s². Berapa jauh benda jatuh setelah 2 s (m)?","answerText":"20","accept":["20 m"],"explanation":"$s = \\tfrac{1}{2} g t^2 = \\tfrac{1}{2}(10)(2)^2 = 20$ m."},
+    {"id":"dn-q04","type":"mc","chapter":"Momentum","question":"Koefisien restitusi e = 1 menunjukkan tumbukan...","options":["lenting sempurna","lenting sebagian","tidak lenting sama sekali","tidak terjadi tumbukan"],"answer":0,"explanation":"e = 1 berarti energi kinetik total kekal (lenting sempurna), misalnya bola karet ideal."},
+    {"id":"dn-q05","type":"mc","chapter":"Gerak melingkar","question":"Arah percepatan sentripetal pada gerak melingkar beraturan adalah...","options":["menuju pusat lingkaran","menyinggung lingkaran","searah kecepatan","berlawanan kecepatan"],"answer":0,"explanation":"Percepatan sentripetal selalu menuju pusat; besarnya $v^2/r$."},
+    {"id":"dn-q06","type":"short","chapter":"Momentum","question":"Berapa momentum benda 2 kg yang bergerak 3 m/s (kg·m/s)?","answerText":"6","accept":["6 kg m/s","6 kgms"],"explanation":"$p = mv = 2 \\times 3 = 6$ kg·m/s."},
+    {"id":"dn-q07","type":"mc","chapter":"Usaha energi","question":"Usaha yang dilakukan gaya tegak lurus perpindahan adalah...","options":["0","maksimum","negatif","sama dengan gaya"],"answer":0,"explanation":"$W = Fs\\cos 90^\\circ = 0$, contohnya gaya normal pada benda yang bergerak horizontal."},
+    {"id":"dn-q08","type":"mc","chapter":"Rotasi","question":"Hukum II Newton untuk rotasi ditulis sebagai...","options":["$\\sum M = I\\alpha$","$\\sum F = ma$","$\\sum M = F r$","$\\sum F = I\\omega$"],"answer":0,"explanation":"Momen gaya total menghasilkan percepatan sudut sebanding momen inersia."},
+    {"id":"dn-q09","type":"short","chapter":"Daya","question":"Gaya 100 N menggerakkan benda dengan kecepatan tetap 2 m/s. Berapa daya (W)?","answerText":"200","accept":["200 W"],"explanation":"$P = F v = 100 \\times 2 = 200$ W."},
+    {"id":"dn-q10","type":"mc","chapter":"Usaha energi","question":"Energi mekanik sistem kekal bila...","options":["hanya gaya konservatif yang bekerja","ada gesekan","ada gaya dorong luar","benda selalu diam"],"answer":0,"explanation":"Gaya non-konservatif seperti gesekan mengubah energi mekanik menjadi panas."}
+  ],
+  "formulas": [
+    {"id":"dn-f01","name":"Hukum II Newton","latex":"\\sum F = m a","description":"Resultan gaya menyebabkan percepatan searah gaya.","units":"N"},
+    {"id":"dn-f02","name":"Kecepatan GLBB","latex":"v = v_0 + a t","description":"Berlaku untuk percepatan konstan.","units":"m/s"},
+    {"id":"dn-f03","name":"Tanpa waktu (GLBB)","latex":"v^2 = v_0^2 + 2 a s","description":"Dipakai bila waktu tidak diketahui.","units":"m/s"},
+    {"id":"dn-f04","name":"Jangkauan gerak peluru","latex":"R = \\frac{v_0^2 \\sin 2\\theta}{g}","description":"Bidang datar, tanpa hambatan udara; maksimum pada 45°.","units":"m"},
+    {"id":"dn-f05","name":"Percepatan sentripetal","latex":"a_n = \\frac{v^2}{r} = \\omega^2 r","description":"Selalu menuju pusat lintasan melingkar.","units":"m/s^2"},
+    {"id":"dn-f06","name":"Hukum II Newton rotasi","latex":"\\sum M_O = I_O \\alpha","description":"Padanan rotasi dari ΣF = ma.","units":"N·m"},
+    {"id":"dn-f07","name":"Momentum dan impuls","latex":"p = m v, \\quad J = \\Delta p = F \\Delta t","description":"Impuls sama dengan perubahan momentum.","units":"kg·m/s"},
+    {"id":"dn-f08","name":"Koefisien restitusi","latex":"e = -\\frac{v_2' - v_1'}{v_2 - v_1}","description":"e = 1 lenting sempurna, e = 0 tidak lenting.","units":"tanpa satuan"},
+    {"id":"dn-f09","name":"Usaha dan daya","latex":"W = F s \\cos\\theta, \\quad P = F v","description":"Daya sesaat untuk gaya konstan.","units":"J, W"},
+    {"id":"dn-f10","name":"Energi kinetik translasi & rotasi","latex":"E_k = \\frac{1}{2}m v^2, \\quad E_{k,rot} = \\frac{1}{2} I \\omega^2","description":"Benda menggelinding memakai jumlah keduanya.","units":"J"}
+  ],
+  "units": [
+    {"quantity":"Posisi/perpindahan","symbol":"s, x","unit":"m"},
+    {"quantity":"Kecepatan","symbol":"v","unit":"m/s"},
+    {"quantity":"Percepatan","symbol":"a","unit":"m/s^2"},
+    {"quantity":"Kecepatan sudut","symbol":"ω","unit":"rad/s","note":"1 rpm = 0,1047 rad/s"},
+    {"quantity":"Percepatan sudut","symbol":"α","unit":"rad/s^2"},
+    {"quantity":"Gaya","symbol":"F","unit":"N"},
+    {"quantity":"Energi / usaha","symbol":"E, W","unit":"J (joule)"},
+    {"quantity":"Daya","symbol":"P","unit":"W (watt)","note":"1 W = 1 J/s"},
+    {"quantity":"Momentum","symbol":"p","unit":"kg·m/s"},
+    {"quantity":"Momen inersia massa","symbol":"I","unit":"kg·m^2"}
+  ],
+  "feynman": [
+    {"id":"dn-fe01","concept":"Mengapa momentum kekal tetapi energi kinetik belum tentu kekal pada tumbukan?","reference":"Momentum adalah besaran vektor; pada tumbukan, gaya interaksi antara dua benda sama besar dan berlawanan arah (Hukum III Newton), sehingga jumlah vektor momentum sebelum dan sesudah sama bila gaya luar diabaikan. Energi kinetik bergantung pada kuadrat kecepatan ($\\tfrac{1}{2}mv^2$), bukan vektor. Pada tumbukan tidak lenting, sebagian energi kinetik berubah menjadi panas, bunyi, dan deformasi permanen, sehingga jumlahnya berkurang walaupun momentum tetap."},
+    {"id":"dn-fe02","concept":"Jelaskan dengan kata sendiri mengapa benda di dalam mobil terdorong ke depan saat mobil mengerem.","reference":"Benda (dan penumpang) cenderung mempertahankan keadaan geraknya karena inersia (Hukum I Newton). Saat mobil mengerem, lantai mobil memberi gaya gesek ke belakang pada tubuh, tetapi bagian tubuh atas tidak langsung mendapat gaya itu sehingga tampak terdorong ke depan relatif terhadap mobil. Sabuk keselamatan memberi gaya tambahan untuk memperlambat tubuh bersamaan dengan mobil, memperpanjang waktu kontak sehingga gaya yang dirasakan tubuh lebih kecil (impuls tetap, gaya diperkecil)."}
+  ],
+  "workedProblems": [
+    {"id":"dn-w01","title":"Gerak pada bidang miring dengan gesekan","problem":"Balok 10 kg meluncur menuruni bidang miring 30° dengan koefisien gesek kinetis 0,2. Hitung percepatan balok ($g = 9{,}81$ m/s²).","steps":[
+      {"label":"Diketahui","text":"$m = 10$ kg, $\\theta = 30^\\circ$, $\\mu_k = 0{,}2$, $g = 9{,}81$ m/s²."},
+      {"label":"Ditanya","text":"Percepatan balok $a$ menuruni bidang."},
+      {"label":"Rumus","text":"$\\sum F = m a$ sejajar bidang: $m g \\sin\\theta - \\mu_k m g \\cos\\theta = m a$, sehingga $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$."},
+      {"label":"Substitusi","text":"$a = 9{,}81 (0{,}5 - 0{,}2 \\times 0{,}8660) = 9{,}81(0{,}5 - 0{,}1732) = 9{,}81 \\times 0{,}3268$."},
+      {"label":"Jawaban","text":"$a \\approx 3{,}21$ m/s² menuruni bidang."}],
+      "note":"Massa tidak mempengaruhi hasil pada bidang miring tanpa gaya lain; yang menentukan hanya sudut dan koefisien gesek."},
+    {"id":"dn-w02","title":"Gaya dan jarak dari data kecepatan","problem":"Mobil 1000 kg dipercepat dari keadaan diam sampai 20 m/s dalam 10 s. Hitung percepatan, gaya dorong rata-rata, dan jarak tempuh.","steps":[
+      {"label":"Diketahui","text":"$m = 1000$ kg, $v_0 = 0$, $v = 20$ m/s, $t = 10$ s."},
+      {"label":"Ditanya","text":"$a$, $F$, dan $s$."},
+      {"label":"Rumus","text":"$a = \\dfrac{v - v_0}{t}$; $F = m a$; $s = \\dfrac{v_0 + v}{2} t$."},
+      {"label":"Substitusi","text":"$a = 20/10 = 2$ m/s²; $F = 1000 \\times 2 = 2000$ N; $s = \\dfrac{0 + 20}{2} \\times 10 = 100$ m."},
+      {"label":"Jawaban","text":"$a = 2$ m/s², $F = 2000$ N (2 kN), $s = 100$ m."}],
+      "note":"Percepatan konstan dianggap tetap; pada kenyataan gaya dorong mesin dan hambatan udara berubah."}
+  ]
+}

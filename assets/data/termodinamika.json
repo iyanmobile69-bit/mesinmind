@@ -1,0 +1,91 @@
+{
+  "id": "termodinamika",
+  "name": "Termodinamika",
+  "code": "TERMO",
+  "description": "Hukum I dan II, gas ideal, proses termodinamika, siklus daya, entropi.",
+  "cards": [
+    {"id":"td-c01","front":"Apa beda sistem terbuka, tertutup, dan terisolasi?","back":"Terbuka: massa dan energi dapat keluar-masuk (mis. turbin). Tertutup: hanya energi yang boleh lewat, massa tetap (silinder terpiston). Terisolasi: tidak ada perpindahan massa maupun energi (Q = 0, W = 0).","tags":["konsep"]},
+    {"id":"td-c02","front":"Apa beda sifat intensif dan ekstensif?","back":"Intensif tidak bergantung jumlah zat (p, T, ρ, v spesifik). Ekstensif bergantung jumlah zat (V, U, H, S, massa); bila dibagi massa menjadi sifat spesifik (v, u, h, s).","tags":["konsep"]},
+    {"id":"td-c03","front":"Tuliskan Hukum I Termodinamika untuk sistem tertutup.","back":"$Q - W = \\Delta U$ (energi masuk sebagai kalor dikurangi kerja keluar = kenaikan energi dalam). Untuk proses siklik $\\oint Q = \\oint W$ sehingga $\\Delta U = 0$.","tags":["rumus"]},
+    {"id":"td-c04","front":"Apa rumus kerja ekspansi gas?","back":"$W = \\int p\\,dV$. Isobarik: $W = p\\Delta V$. Isokhorik: $W = 0$. Isotermal gas ideal: $W = nRT\\ln\\dfrac{V_2}{V_1}$.","tags":["rumus"]},
+    {"id":"td-c05","front":"Apa isi Hukum II Termodinamika?","back":"Kalor mengalir spontan dari benda panas ke dingin; tidak mungkin membuat mesin yang mengubah seluruh kalor menjadi kerja dalam siklus (efisiensi selalu < 100%). Entropi semesta selalu bertambah.","tags":["konsep"]},
+    {"id":"td-c06","front":"Tuliskan persamaan gas ideal.","back":"$pV = nRT$ atau $pV = mRT$ (R spesifik). $R_{universal} = 8{,}314$ J/(mol·K); udara $R = 287$ J/(kg·K).","tags":["rumus"]},
+    {"id":"td-c07","front":"Apa ciri empat proses dasar gas ideal?","back":"Isokhorik: V tetap, $W=0$. Isobarik: p tetap, $W=p\\Delta V$. Isotermal: T tetap, $\\Delta U=0$, $Q=W$. Adiabatik: Q=0, $pV^k=C$, $Q=0 \\Rightarrow \\Delta U = -W$.","tags":["konsep"]},
+    {"id":"td-c08","front":"Tuliskan hubungan T dan V pada proses adiabatik.","back":"$\\dfrac{T_2}{T_1} = \\left(\\dfrac{V_1}{V_2}\\right)^{k-1}$ dengan $k = c_p/c_v$ (udara $k \\approx 1{,}4$).","tags":["rumus"]},
+    {"id":"td-c09","front":"Apa hubungan $c_p$, $c_v$, dan R untuk gas ideal?","back":"$c_p - c_v = R$ dan $k = \\dfrac{c_p}{c_v}$. Udara: $c_p \\approx 1{,}005$ kJ/(kg·K), $c_v \\approx 0{,}718$ kJ/(kg·K).","tags":["rumus"]},
+    {"id":"td-c10","front":"Bagaimana menghitung perubahan energi dalam dan entalpi gas ideal?","back":"$\\Delta u = c_v \\Delta T$ dan $\\Delta h = c_p \\Delta T$ (per satuan massa). Entalpi $h = u + pv$; untuk gas ideal hanya bergantung suhu.","tags":["rumus"]},
+    {"id":"td-c11","front":"Tuliskan efisiensi siklus Carnot.","back":"$\\eta_{Carnot} = 1 - \\dfrac{T_C}{T_H}$ dengan suhu dalam kelvin. Ini efisiensi maksimum untuk siklus antara dua reservoir.","tags":["rumus"]},
+    {"id":"td-c12","front":"Apa rumus efisiensi termal siklus daya?","back":"$\\eta_{th} = \\dfrac{W_{net}}{Q_{in}} = 1 - \\dfrac{Q_{out}}{Q_{in}}$.","tags":["rumus"]},
+    {"id":"td-c13","front":"Apa itu COP pada mesin pendingin dan pompa kalor?","back":"$COP_R = \\dfrac{Q_L}{W_{in}}$ dan $COP_{HP} = \\dfrac{Q_H}{W_{in}} = COP_R + 1$.","tags":["rumus"]},
+    {"id":"td-c14","front":"Sebutkan empat proses pada siklus Rankine (PLTU).","back":"1) Pompa menaikkan tekanan air, 2) Boiler memanaskan sampai uap panas lanjut, 3) Turbin mengekspansi uap menghasilkan kerja, 4) Kondensor mengembunkan uap menjadi air.","tags":["siklus"]},
+    {"id":"td-c15","front":"Bagaimana efisiensi siklus Otto (bensin) dihitung?","back":"$\\eta_{Otto} = 1 - \\dfrac{1}{r^{k-1}}$, dengan $r$ rasio kompresi dan $k = c_p/c_v$. Menaikkan r menaikkan efisiensi.","tags":["siklus"]},
+    {"id":"td-c16","front":"Bagaimana efisiensi siklus Brayton (turbin gas) ideal?","back":"$\\eta = 1 - \\dfrac{1}{r_p^{(k-1)/k}}$, dengan $r_p$ rasio tekanan kompresor.","tags":["siklus"]},
+    {"id":"td-c17","front":"Apa beda siklus Otto dan Diesel?","back":"Otto: pembakaran pada volume konstan (busi, bensin). Diesel: pembakaran pada tekanan konstan (penyalaan kompresi), efisiensi idealnya $\\eta = 1 - \\dfrac{1}{r^{k-1}}\\dfrac{r_c^k - 1}{k(r_c - 1)}$ dengan $r_c$ rasio cut-off.","tags":["siklus"]},
+    {"id":"td-c18","front":"Apa rumus perubahan entropi untuk proses reversibel?","back":"$\\Delta S = \\int \\dfrac{\\delta Q_{rev}}{T}$. Untuk reservoir suhu tetap: $\\Delta S = \\dfrac{Q}{T}$. Satuan J/K.","tags":["rumus"]},
+    {"id":"td-c19","front":"Apa bunyi neraca energi aliran tunak (steady flow)?","back":"$\\dot{Q} - \\dot{W} = \\dot{m}\\left[(h_2 - h_1) + \\dfrac{V_2^2 - V_1^2}{2} + g(z_2 - z_1)\\right]$; per satuan massa: $q - w = \\Delta h + \\Delta ke + \\Delta pe$.","tags":["rumus"]},
+    {"id":"td-c20","front":"Bagaimana entalpi uap basah dihitung dengan kualitas uap x?","back":"$h = h_f + x\\,h_{fg}$, dengan $x$ = fraksi massa uap (0 = air jenuh, 1 = uap jenuh). Sama untuk $u$ dan $s$.","tags":["rumus"]},
+    {"id":"td-c21","front":"Apa perbedaan uap jenuh dan uap panas lanjut (superheated)?","back":"Uap jenuh berada tepat pada suhu jenuh untuk tekanannya (mudah mengembun). Uap panas lanjut memiliki suhu di atas suhu jenuh; dipakai di turbin agar tidak ada tetesan air yang merusak sudu.","tags":["konsep"]},
+    {"id":"td-c22","front":"Apa yang dimaksud proses reversibel dan ireversibel?","back":"Reversibel: dapat dibalik tanpa mengubah lingkungan (tanpa gesekan, tanpa gradien suhu/tekanan). Ireversibel: ada gesekan, perpindahan panas bersuhu beda, ekspansi bebas; selalu menaikkan entropi total.","tags":["konsep"]},
+    {"id":"td-c23","front":"Mengapa entalpi lebih praktis untuk sistem terbuka (aliran)?","back":"Karena kerja aliran $pv$ sudah termasuk di dalamnya: $h = u + pv$, sehingga neraca energi alat aliran cukup memakai selisih entalpi, tanpa menghitung kerja dorong secara terpisah.","tags":["konsep"]},
+    {"id":"td-c24","front":"Apa itu titik kritis dan apa artinya?","back":"Keadaan di mana fase cair dan gas tidak dapat dibedakan (mis. air: 374 °C, 22,06 MPa). Di atas titik kritis tidak ada penguapan/embun; disebut fluida superkritis.","tags":["data"]},
+    {"id":"td-c25","front":"Berapa nilai kalor jenis air cair dan kalor laten penguapannya?","back":"$c_p \\approx 4{,}18$ kJ/(kg·K) pada 25 °C; kalor laten penguapan pada 100 °C $\\approx 2257$ kJ/kg.","tags":["data"]},
+    {"id":"td-c26","front":"Apa arti tanda positif/negatif pada Q dan W?","back":"Kesepakatan: Q positif bila kalor masuk ke sistem; W positif bila kerja dilakukan oleh sistem (keluar). Tanda harus konsisten dengan $Q - W = \\Delta U$.","tags":["konsep"]}
+  ],
+  "quizzes": [
+    {"id":"td-q01","type":"short","chapter":"Gas ideal","question":"1 kg udara ($R = 287$ J/kg·K) pada 300 K menempati volume 1 m³. Berapa tekanannya (kPa)?","answerText":"86.1","accept":["86,1","86"],"explanation":"$p = \\dfrac{mRT}{V} = \\dfrac{1 \\times 287 \\times 300}{1} = 86\\,100$ Pa $\\approx 86{,}1$ kPa."},
+    {"id":"td-q02","type":"mc","chapter":"Hukum I","question":"Hukum I Termodinamika untuk sistem tertutup ditulis...","options":["$Q - W = \\Delta U$","$Q + W = \\Delta U$","$W - Q = \\Delta U$","$Q = W$"],"answer":0,"explanation":"Kalor masuk dikurangi kerja keluar sama dengan kenaikan energi dalam."},
+    {"id":"td-q03","type":"short","chapter":"Siklus Carnot","question":"Mesin Carnot bekerja antara 600 K dan 300 K. Berapa efisiensinya (%)?","answerText":"50","accept":["50%"],"explanation":"$\\eta = 1 - 300/600 = 0{,}5$ atau 50%."},
+    {"id":"td-q04","type":"mc","chapter":"Proses","question":"Pada proses adiabatik berlaku...","options":["Q = 0","W = 0","ΔU = 0","T tetap"],"answer":0,"explanation":"Adiabatik berarti tidak ada perpindahan kalor; $\\Delta U = -W$."},
+    {"id":"td-q05","type":"mc","chapter":"Gas ideal","question":"Hubungan kalor jenis gas ideal yang benar adalah...","options":["$c_p - c_v = R$","$c_p + c_v = R$","$c_p = c_v$","$c_v - c_p = R$"],"answer":0,"explanation":"Untuk gas ideal, $c_p - c_v = R$ (R spesifik gas)."},
+    {"id":"td-q06","type":"short","chapter":"Energi dalam","question":"2 kg gas dengan $c_v = 0{,}718$ kJ/kg·K dipanaskan 10 K pada volume tetap. Berapa perubahan energi dalamnya (kJ)?","answerText":"14.36","accept":["14,36","14.4"],"explanation":"$\\Delta U = m c_v \\Delta T = 2 \\times 0{,}718 \\times 10 = 14{,}36$ kJ."},
+    {"id":"td-q07","type":"mc","chapter":"Proses","question":"Pada proses isokhorik, kerja yang dilakukan gas adalah...","options":["0","$p\\Delta V$","$nRT\\ln(V_2/V_1)$","$-\\Delta U$"],"answer":0,"explanation":"Volume tetap sehingga $W = \\int p\\,dV = 0$."},
+    {"id":"td-q08","type":"mc","chapter":"Pendingin","question":"COP pompa kalor sama dengan...","options":["$COP_R + 1$","$COP_R$","$1/COP_R$","$\\eta_{Carnot}$"],"answer":0,"explanation":"$COP_{HP} = Q_H/W = (Q_L + W)/W = COP_R + 1$."},
+    {"id":"td-q09","type":"short","chapter":"Efisiensi","question":"Siklus daya menerima kalor 100 kW dan menghasilkan kerja neto 35 kW. Berapa efisiensi termalnya (%)?","answerText":"35","accept":["35%"],"explanation":"$\\eta = W/Q_{in} = 35/100 = 35\\%$."},
+    {"id":"td-q10","type":"mc","chapter":"Entropi","question":"Pada proses ireversibel dalam sistem terisolasi, entropi total...","options":["selalu bertambah","selalu berkurang","tetap","bisa berkurang bila ada gesekan"],"answer":0,"explanation":"Hukum II: entropi semesta bertambah pada proses nyata (ireversibel)."}
+  ],
+  "formulas": [
+    {"id":"td-f01","name":"Hukum I (sistem tertutup)","latex":"Q - W = \\Delta U","description":"Tanda: Q masuk positif, W keluar positif.","units":"J"},
+    {"id":"td-f02","name":"Gas ideal","latex":"p V = m R T = n R_u T","description":"R_u = 8,314 J/(mol·K); udara R = 287 J/(kg·K).","units":"Pa·m³ = J"},
+    {"id":"td-f03","name":"Kerja ekspansi","latex":"W = \\int p\\,dV","description":"Isobarik: W = pΔV; isotermal: W = nRT ln(V2/V1).","units":"J"},
+    {"id":"td-f04","name":"Proses adiabatik","latex":"p V^k = C, \\quad \\frac{T_2}{T_1} = \\left(\\frac{V_1}{V_2}\\right)^{k-1}","description":"k = cp/cv (udara 1,4).","units":"-"},
+    {"id":"td-f05","name":"Efisiensi Carnot","latex":"\\eta = 1 - \\frac{T_C}{T_H}","description":"Suhu dalam kelvin; batas maksimum efisiensi.","units":"-"},
+    {"id":"td-f06","name":"Efisiensi siklus","latex":"\\eta_{th} = \\frac{W_{net}}{Q_{in}} = 1 - \\frac{Q_{out}}{Q_{in}}","description":"Berlaku untuk semua siklus daya.","units":"-"},
+    {"id":"td-f07","name":"COP pendingin & pompa kalor","latex":"COP_R = \\frac{Q_L}{W}, \\quad COP_{HP} = \\frac{Q_H}{W}","description":"COP_HP = COP_R + 1.","units":"-"},
+    {"id":"td-f08","name":"Perubahan entropi","latex":"\\Delta S = \\int \\frac{\\delta Q_{rev}}{T}","description":"Untuk reservoir tetap: ΔS = Q/T.","units":"J/K"},
+    {"id":"td-f09","name":"Efisiensi Otto","latex":"\\eta = 1 - \\frac{1}{r^{k-1}}","description":"r = rasio kompresi.","units":"-"},
+    {"id":"td-f10","name":"Neraca energi aliran tunak","latex":"q - w = (h_2 - h_1) + \\frac{V_2^2 - V_1^2}{2} + g(z_2 - z_1)","description":"Per satuan massa untuk sistem terbuka.","units":"J/kg"},
+    {"id":"td-f11","name":"Kualitas uap","latex":"h = h_f + x\\,h_{fg}","description":"x = 0 air jenuh, x = 1 uap jenuh.","units":"kJ/kg"}
+  ],
+  "units": [
+    {"quantity":"Tekanan","symbol":"p","unit":"Pa = N/m²","note":"1 bar = 100 kPa; 1 atm = 101,325 kPa"},
+    {"quantity":"Suhu","symbol":"T","unit":"K","note":"T(K) = T(°C) + 273,15"},
+    {"quantity":"Volume","symbol":"V","unit":"m^3","note":"1 L = 0,001 m³"},
+    {"quantity":"Volume spesifik","symbol":"v","unit":"m^3/kg"},
+    {"quantity":"Energi / kerja / kalor","symbol":"U, W, Q","unit":"J atau kJ"},
+    {"quantity":"Entalpi spesifik","symbol":"h","unit":"kJ/kg"},
+    {"quantity":"Entropi spesifik","symbol":"s","unit":"kJ/(kg·K)"},
+    {"quantity":"Kalor jenis","symbol":"cp, cv","unit":"kJ/(kg·K)","note":"udara cp ≈ 1,005"},
+    {"quantity":"Laju aliran massa","symbol":"ṁ","unit":"kg/s"},
+    {"quantity":"Daya","symbol":"P, Ẇ","unit":"kW"}
+  ],
+  "feynman": [
+    {"id":"td-fe01","concept":"Mengapa efisiensi mesin kalor tidak mungkin 100%?","reference":"Hukum II Termodinamika menyatakan kalor tidak dapat seluruhnya diubah menjadi kerja dalam sebuah siklus; sebagian harus dibuang ke reservoir bersuhu lebih rendah. Efisiensi maksimum adalah efisiensi Carnot $1 - T_C/T_H$, yang bernilai kurang dari 1 selama suhu rendah bukan nol Kelvin. Secara mikroskopis, kerja memerlukan keteraturan energi, sedangkan kalor adalah energi gerak acak molekul; mengubah acak menjadi teratur selalu menyisakan entropi yang harus dibuang."},
+    {"id":"td-fe02","concept":"Jelaskan mengapa entalpi dipakai untuk turbin dan kompresor, bukan energi dalam.","reference":"Pada alat aliran seperti turbin dan kompresor, fluida masuk dan keluar membawa energi internal sekaligus kerja aliran $pv$ untuk mendorongnya melewati alat. Kombinasi keduanya adalah entalpi $h = u + pv$. Dengan memakai entalpi, neraca energi alat aliran cukup menuliskan $q - w = \\Delta h + \\Delta ke + \\Delta pe$, sehingga kerja spesifik turbin dapat dihitung langsung dari selisih entalpi masuk dan keluar tanpa menghitung kerja dorong secara terpisah."}
+  ],
+  "workedProblems": [
+    {"id":"td-w01","title":"Pemanasan isobarik gas ideal","problem":"2 kg udara ($R = 287$ J/kg·K, $c_p = 1{,}005$ kJ/kg·K, $c_v = 0{,}718$ kJ/kg·K) pada 100 kPa dan 300 K dipanaskan pada tekanan tetap hingga 400 K. Hitung kerja, perubahan energi dalam, dan kalor yang masuk.","steps":[
+      {"label":"Diketahui","text":"$m = 2$ kg, $p = 100$ kPa, $T_1 = 300$ K, $T_2 = 400$ K, isobarik."},
+      {"label":"Ditanya","text":"$W$, $\\Delta U$, dan $Q$."},
+      {"label":"Rumus","text":"$V = \\dfrac{mRT}{p}$; $W = p(V_2 - V_1)$; $\\Delta U = m c_v \\Delta T$; $Q = \\Delta U + W$."},
+      {"label":"Substitusi","text":"$V_1 = \\dfrac{2 \\times 287 \\times 300}{100\\,000} = 1{,}72$ m³; $V_2 = \\dfrac{2 \\times 287 \\times 400}{100\\,000} = 2{,}30$ m³. $W = 100\\,000 \\times 0{,}58 = 57{,}5$ kJ. $\\Delta U = 2 \\times 0{,}718 \\times 100 = 143{,}6$ kJ."},
+      {"label":"Jawaban","text":"$W \\approx 57{,}5$ kJ, $\\Delta U \\approx 143{,}6$ kJ, $Q = \\Delta U + W \\approx 201{,}1$ kJ."}],
+      "note":"Alternatif lebih cepat: $Q = m c_p \\Delta T = 2 \\times 1{,}005 \\times 100 = 201$ kJ (sama)."},
+    {"id":"td-w02","title":"Mesin Carnot","problem":"Mesin kalor Carnot bekerja antara reservoir 800 K dan 300 K dengan kalor masuk 500 kW. Hitung efisiensi, kerja neto, dan kalor yang dibuang.","steps":[
+      {"label":"Diketahui","text":"$T_H = 800$ K, $T_C = 300$ K, $\\dot{Q}_{in} = 500$ kW."},
+      {"label":"Ditanya","text":"$\\eta$, $\\dot{W}_{net}$, $\\dot{Q}_{out}$."},
+      {"label":"Rumus","text":"$\\eta = 1 - \\dfrac{T_C}{T_H}$; $\\dot{W} = \\eta \\dot{Q}_{in}$; $\\dot{Q}_{out} = \\dot{Q}_{in} - \\dot{W}$."},
+      {"label":"Substitusi","text":"$\\eta = 1 - \\dfrac{300}{800} = 0{,}625$. $\\dot{W} = 0{,}625 \\times 500 = 312{,}5$ kW. $\\dot{Q}_{out} = 187{,}5$ kW."},
+      {"label":"Jawaban","text":"$\\eta = 62{,}5\\%$, $\\dot{W}_{net} = 312{,}5$ kW, $\\dot{Q}_{out} = 187{,}5$ kW."}],
+      "note":"Efisiensi nyata selalu lebih rendah karena gesekan, kebocoran, dan perpindahan panas tak reversibel."}
+  ]
+}

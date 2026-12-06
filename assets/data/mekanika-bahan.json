@@ -1,0 +1,93 @@
+{
+  "id": "mekanika-bahan",
+  "name": "Mekanika Kekuatan Bahan",
+  "code": "MKB",
+  "description": "Tegangan, regangan, lentur, geser, puntir, defleksi, tekuk, dan teori kegagalan.",
+  "cards": [
+    {"id":"mb-c01","front":"Apa rumus tegangan normal dan satuannya?","back":"$\\sigma = \\dfrac{F}{A}$ (N/m² = Pa). Tarik positif, tekan negatif. Satuan praktis: MPa ($10^6$ Pa) = N/mm².","tags":["rumus"]},
+    {"id":"mb-c02","front":"Apa rumus regangan normal?","back":"$\\varepsilon = \\dfrac{\\Delta L}{L_0}$ (tanpa satuan, sering dinyatakan dalam persen atau mikrostrain).","tags":["rumus"]},
+    {"id":"mb-c03","front":"Tuliskan Hukum Hooke untuk bahan linear elastis.","back":"$\\sigma = E \\varepsilon$, dengan $E$ = modulus elastisitas (modulus Young) dalam Pa. Berlaku sampai batas proporsional.","tags":["rumus"]},
+    {"id":"mb-c04","front":"Berapa nilai modulus Young baja, aluminium, dan tembaga (perkiraan)?","back":"Baja $\\approx 200$ GPa, aluminium $\\approx 70$ GPa, tembaga $\\approx 110$ GPa. Nilai ini menentukan kekakuan, bukan kekuatan.","tags":["data"]},
+    {"id":"mb-c05","front":"Apa itu rasio Poisson?","back":"$\\nu = -\\dfrac{\\varepsilon_{lateral}}{\\varepsilon_{longitudinal}}$. Baja $\\nu \\approx 0{,}3$; aluminium $\\approx 0{,}33$; gabus $\\approx 0$; karet $\\approx 0{,}5$.","tags":["rumus"]},
+    {"id":"mb-c06","front":"Bagaimana hubungan modulus geser G dengan E dan ν?","back":"$G = \\dfrac{E}{2(1+\\nu)}$. Untuk baja: $G \\approx 77$ GPa bila $E = 200$ GPa dan $\\nu = 0{,}3$.","tags":["rumus"]},
+    {"id":"mb-c07","front":"Apa rumus tegangan geser akibat gaya lintang pada penampang?","back":"$\\tau = \\dfrac{V Q}{I t}$, dengan $Q$ momen pertama luas di atas titik tinjau, $I$ momen inersia penampang, dan $t$ lebar penampang di titik itu.","tags":["rumus"]},
+    {"id":"mb-c08","front":"Apa rumus tegangan lentur (bending stress)?","back":"$\\sigma = \\dfrac{M y}{I}$; tegangan maksimum di serat terluar $\\sigma_{max} = \\dfrac{M c}{I} = \\dfrac{M}{S}$ dengan $S = I/c$ (section modulus).","tags":["rumus"]},
+    {"id":"mb-c09","front":"Berapa defleksi maksimum balok sederhana dengan beban titik di tengah?","back":"$\\delta = \\dfrac{P L^3}{48 E I}$ di tengah bentang.","tags":["rumus"]},
+    {"id":"mb-c10","front":"Berapa defleksi ujung kantilever dengan beban titik di ujungnya?","back":"$\\delta = \\dfrac{P L^3}{3 E I}$ dan sudut kemiringan $\\theta = \\dfrac{P L^2}{2 E I}$.","tags":["rumus"]},
+    {"id":"mb-c11","front":"Apa rumus tegangan utama untuk keadaan tegangan bidang?","back":"$\\sigma_{1,2} = \\dfrac{\\sigma_x + \\sigma_y}{2} \\pm \\sqrt{\\left(\\dfrac{\\sigma_x - \\sigma_y}{2}\\right)^2 + \\tau_{xy}^2}$.","tags":["rumus"]},
+    {"id":"mb-c12","front":"Apa rumus tegangan geser maksimum pada keadaan tegangan bidang?","back":"$\\tau_{max} = \\sqrt{\\left(\\dfrac{\\sigma_x - \\sigma_y}{2}\\right)^2 + \\tau_{xy}^2} = \\dfrac{\\sigma_1 - \\sigma_2}{2}$.","tags":["rumus"]},
+    {"id":"mb-c13","front":"Apa rumus tegangan geser dan sudut puntir pada poros bulat?","back":"$\\tau = \\dfrac{T r}{J}$ dengan $J = \\dfrac{\\pi d^4}{32}$ untuk poros pejal; sudut puntir $\\theta = \\dfrac{T L}{G J}$ (rad).","tags":["rumus"]},
+    {"id":"mb-c14","front":"Apa beda teori kegagalan Tresca dan von Mises untuk bahan ulet?","back":"Tresca (tegangan geser maksimum): gagal bila $\\sigma_1 - \\sigma_3 \\ge S_y$. Von Mises (energi distorsi): gagal bila $\\sigma_{vM} = \\sqrt{\\tfrac{1}{2}[(\\sigma_1-\\sigma_2)^2+(\\sigma_2-\\sigma_3)^2+(\\sigma_3-\\sigma_1)^2]} \\ge S_y$. Von Mises lebih akurat untuk baja.","tags":["teori"]},
+    {"id":"mb-c15","front":"Apa rumus beban tekuk Euler untuk kolom?","back":"$P_{cr} = \\dfrac{\\pi^2 E I}{(K L)^2}$, dengan $K$ faktor panjang efektif ($K=1$ engsel-engsel, $K=0{,}5$ jepit-jepit, $K=2$ kantilever).","tags":["rumus"]},
+    {"id":"mb-c16","front":"Kapan rumus tekuk Euler tidak boleh dipakai?","back":"Bila tegangan tekuk melebihi batas proporsional, yaitu untuk kolom pendek dengan kelangsingan $L_e/k$ kecil. Untuk baja structur, batas praktis sekitar $L_e/k < 100$; kolom pendek memakai rumus empiris (mis. Johnson).","tags":["konsep"]},
+    {"id":"mb-c17","front":"Apa itu faktor keamanan (safety factor)?","back":"$SF = \\dfrac{\\text{kekuatan bahan}}{\\text{tegangan kerja}}$. Nilai tipikal 2-4 untuk komponen mesin statis, lebih tinggi untuk beban dinamis atau keselamatan jiwa.","tags":["konsep"]},
+    {"id":"mb-c18","front":"Sebutkan titik penting pada kurva tegangan-regangan baja lunak.","back":"Batas proporsional, titik luluh (yield, $\\approx 250$ MPa untuk baja lunak), regangan plastis, kekuatan tarik maksimum (UTS $\\approx 400$ MPa), lalu patah.","tags":["data"]},
+    {"id":"mb-c19","front":"Apa beda kekuatan luluh (yield strength) dan kekuatan tarik (ultimate strength)?","back":"Kekuatan luluh: tegangan saat mulai terjadi deformasi permanen. Kekuatan tarik: tegangan maksimum sebelum patah. Desain statis biasanya dibatasi oleh kekuatan luluh.","tags":["konsep"]},
+    {"id":"mb-c20","front":"Berapa tegangan yang timbul bila pemuaian termal tertahan total?","back":"$\\sigma = E \\alpha \\Delta T$, dengan $\\alpha$ koefisien muai panjang (baja $\\approx 12\\times10^{-6}$ /°C). Tertahan total berarti regangannya nol.","tags":["rumus"]},
+    {"id":"mb-c21","front":"Apa itu konsentrasi tegangan dan bagaimana perhitungannya?","back":"Peningkatan tegangan lokal di sekitar lubang, takikan, atau perubahan penampang: $\\sigma_{max} = K_t \\sigma_{nom}$, dengan $K_t$ dari grafik (naik bila radius takikan kecil).","tags":["konsep"]},
+    {"id":"mb-c22","front":"Apa itu modulus resilience dan modulus toughness?","back":"Modulus resilience = energi regangan saat mencapai batas luluh, $u_y \\approx \\dfrac{S_y^2}{2E}$ (J/m³). Toughness = luas total kurva sampai patah (energi per volume sebelum patah).","tags":["konsep"]},
+    {"id":"mb-c23","front":"Apa yang dimaksud sumbu netral pada lentur?","back":"Garis pada penampang yang tidak mengalami perubahan panjang (regangan nol). Untuk bahan homogen, sumbu netral melewati titik berat penampang.","tags":["konsep"]},
+    {"id":"mb-c24","front":"Apa rumus tegangan keliling (hoop stress) pada silinder tipis bertekanan?","back":"$\\sigma_{\\theta} = \\dfrac{p r}{t}$ (tegangan keliling) dan $\\sigma_{long} = \\dfrac{p r}{2t}$ (tegangan longitudinal). Berlaku bila $r/t \\ge 10$.","tags":["rumus"]},
+    {"id":"mb-c25","front":"Apa itu kekakuan aksial batang dan bagaimana defleksinya?","back":"Kekakuan $k = \\dfrac{A E}{L}$ (N/m); perpanjangan $\\delta = \\dfrac{F L}{A E}$. Batang yang lebih panjang atau penampang kecil akan lebih lentur.","tags":["rumus"]},
+    {"id":"mb-c26","front":"Bagaimana menghitung faktor keamanan terhadap tegangan geser?","back":"$SF = \\dfrac{S_{sy}}{\\tau_{max}}$ dengan $S_{sy}\\approx 0{,}577 S_y$ (von Mises) atau $0{,}5 S_y$ (Tresca).","tags":["rumus"]}
+  ],
+  "quizzes": [
+    {"id":"mb-q01","type":"short","chapter":"Tegangan normal","question":"Batang bulat diameter 20 mm menahan gaya tarik 31,4 kN. Berapa tegangan normalnya (MPa)?","answerText":"100","accept":["100 MPa","99.9"],"explanation":"$A = \\pi d^2/4 = 314$ mm²; $\\sigma = F/A = 31400/314 = 100$ MPa."},
+    {"id":"mb-q02","type":"mc","chapter":"Elastisitas","question":"Hukum Hooke untuk bahan linear elastis dinyatakan sebagai...","options":["$\\sigma = E\\varepsilon$","$\\sigma = F/A$","$\\varepsilon = \\Delta L/L$","$\\tau = G\\gamma$"],"answer":0,"explanation":"Hukum Hooke menghubungkan tegangan dan regangan melalui modulus elastisitas E."},
+    {"id":"mb-q03","type":"short","chapter":"Regangan","question":"Batang panjang 2 m bertambah panjang 1 mm. Berapa regangannya?","answerText":"0.0005","accept":["0,0005","5e-4","0.05%"],"explanation":"$\\varepsilon = \\Delta L/L = 1/2000 = 0{,}0005$ (500 mikrostrain)."},
+    {"id":"mb-q04","type":"mc","chapter":"Lentur","question":"Tegangan lentur maksimum pada penampang dihitung dengan...","options":["$\\sigma = Mc/I$","$\\sigma = F/A$","$\\sigma = Tr/J$","$\\sigma = VQ/It$"],"answer":0,"explanation":"Serat terluar berjarak c dari sumbu netral mendapat tegangan terbesar $Mc/I$."},
+    {"id":"mb-q05","type":"mc","chapter":"Defleksi","question":"Defleksi maksimum balok sederhana dengan beban titik P di tengah adalah...","options":["$PL^3/(48EI)$","$PL^3/(3EI)$","$PL^2/(16EI)$","$5wL^4/(384EI)$"],"answer":0,"explanation":"$\\delta = PL^3/(48EI)$ untuk beban titik di tengah bentang."},
+    {"id":"mb-q06","type":"short","chapter":"Lentur","question":"Momen lentur 10 kN·m bekerja pada penampang dengan section modulus 100.000 mm³. Berapa tegangan lentur maksimum (MPa)?","answerText":"100","accept":["100 MPa"],"explanation":"$\\sigma = M/S = (10 \\times 10^6 \\text{ N·mm})/(10^5 \\text{ mm}^3) = 100$ MPa."},
+    {"id":"mb-q07","type":"mc","chapter":"Tekuk","question":"Nilai faktor panjang efektif K untuk kolom kantilever (jepit-bebas) adalah...","options":["2,0","1,0","0,5","0,7"],"answer":0,"explanation":"Kantilever setara dengan kolom engsel-engsel dengan panjang 2L, sehingga K = 2."},
+    {"id":"mb-q08","type":"mc","chapter":"Teori kegagalan","question":"Teori kegagalan yang paling sesuai untuk bahan ulet seperti baja adalah...","options":["von Mises (energi distorsi)","Mohr (bahan getas)","Rankine (tegangan utama maksimum)","Tidak ada teori untuk baja"],"answer":0,"explanation":"Baja gagal karena tegangan geser/distorsi, sehingga von Mises paling akurat."},
+    {"id":"mb-q09","type":"short","chapter":"Puntir","question":"Poros pejal diameter 40 mm memikul torsi 500 N·m. Berapa tegangan geser maksimumnya (MPa)?","answerText":"39.8","accept":["39,8","40","39.79"],"explanation":"$\\tau = \\dfrac{16T}{\\pi d^3} = \\dfrac{16 \\times 500 \\times 10^3}{\\pi \\times 40^3} \\approx 39{,}8$ MPa."},
+    {"id":"mb-q10","type":"mc","chapter":"Desain","question":"Faktor keamanan (safety factor) didefinisikan sebagai...","options":["kekuatan bahan dibagi tegangan kerja","tegangan kerja dibagi kekuatan bahan","beban dibagi luas","modulus elastisitas dibagi tegangan"],"answer":0,"explanation":"SF = kekuatan / tegangan kerja; nilainya harus lebih dari 1 (umumnya 2-4)."}
+  ],
+  "formulas": [
+    {"id":"mb-f01","name":"Tegangan normal","latex":"\\sigma = \\frac{F}{A}","description":"Tarik positif, tekan negatif.","units":"Pa (N/m²)"},
+    {"id":"mb-f02","name":"Regangan normal","latex":"\\varepsilon = \\frac{\\Delta L}{L_0}","description":"Tidak berdimensi.","units":"-"},
+    {"id":"mb-f03","name":"Hukum Hooke","latex":"\\sigma = E \\varepsilon","description":"Berlaku sampai batas proporsional.","units":"Pa"},
+    {"id":"mb-f04","name":"Tegangan lentur","latex":"\\sigma = \\frac{M y}{I}, \\quad \\sigma_{max} = \\frac{M c}{I}","description":"y = jarak dari sumbu netral, c = jarak serat terluar.","units":"Pa"},
+    {"id":"mb-f05","name":"Section modulus","latex":"S = \\frac{I}{c}, \\quad \\sigma_{max} = \\frac{M}{S}","description":"S mempermudah perhitungan tegangan lentur maksimum.","units":"m^3"},
+    {"id":"mb-f06","name":"Tegangan geser akibat gaya lintang","latex":"\\tau = \\frac{V Q}{I t}","description":"Maksimum di sumbu netral untuk penampang persegi.","units":"Pa"},
+    {"id":"mb-f07","name":"Puntir poros bulat","latex":"\\tau = \\frac{T r}{J}, \\quad J = \\frac{\\pi d^4}{32}","description":"Tegangan geser maksimum di permukaan.","units":"Pa"},
+    {"id":"mb-f08","name":"Sudut puntir","latex":"\\theta = \\frac{T L}{G J}","description":"Dalam radian; G modulus geser.","units":"rad"},
+    {"id":"mb-f09","name":"Defleksi balok sederhana (beban tengah)","latex":"\\delta = \\frac{P L^3}{48 E I}","description":"Defleksi maksimum di tengah bentang.","units":"m"},
+    {"id":"mb-f10","name":"Defleksi kantilever (ujung)","latex":"\\delta = \\frac{P L^3}{3 E I}","description":"Beban titik di ujung bebas.","units":"m"},
+    {"id":"mb-f11","name":"Tekuk Euler","latex":"P_{cr} = \\frac{\\pi^2 E I}{(K L)^2}","description":"Berlaku untuk kolom langsing, elastis.","units":"N"},
+    {"id":"mb-f12","name":"Tegangan utama bidang","latex":"\\sigma_{1,2} = \\frac{\\sigma_x + \\sigma_y}{2} \\pm \\sqrt{\\left(\\frac{\\sigma_x - \\sigma_y}{2}\\right)^2 + \\tau_{xy}^2}","description":"Dipakai bersama lingkaran Mohr.","units":"Pa"},
+    {"id":"mb-f13","name":"Tegangan keliling silinder tipis","latex":"\\sigma_{\\theta} = \\frac{p r}{t}","description":"Silinder bertekanan internal dengan r/t >= 10.","units":"Pa"}
+  ],
+  "units": [
+    {"quantity":"Tegangan","symbol":"σ, τ","unit":"Pa = N/m²","note":"1 MPa = 1 N/mm²"},
+    {"quantity":"Regangan","symbol":"ε","unit":"tanpa satuan","note":"sering dalam %"},
+    {"quantity":"Modulus elastisitas","symbol":"E","unit":"GPa (baja ±200)"},
+    {"quantity":"Modulus geser","symbol":"G","unit":"GPa (baja ±77)"},
+    {"quantity":"Momen lentur","symbol":"M","unit":"N·m atau N·mm"},
+    {"quantity":"Momen inersia penampang","symbol":"I","unit":"m^4 atau mm^4"},
+    {"quantity":"Section modulus","symbol":"S","unit":"m^3 atau mm^3"},
+    {"quantity":"Torsi","symbol":"T","unit":"N·m"},
+    {"quantity":"Defleksi","symbol":"δ","unit":"m atau mm"},
+    {"quantity":"Koefisien muai panjang","symbol":"α","unit":"1/°C","note":"baja ±12×10⁻⁶"}
+  ],
+  "feynman": [
+    {"id":"mb-fe01","concept":"Mengapa balok dengan penampang lebih tinggi (h besar) jauh lebih kuat menahan lentur daripada yang lebih lebar?","reference":"Tegangan lentur $\\sigma = Mc/I$ dan $I = bh^3/12$. Momen inersia bergantung pada pangkat tiga tinggi, sehingga menambah h dari 50 mm ke 100 mm menaikkan I delapan kali, sedangkan menambah lebar hanya menaikkan sebanding (linear). Karena itu balok kayu atau baja dipasang tegak (h vertikal) agar mendapat I besar dengan material sedikit. Ini menjelaskan mengapa profil I (WF) berbentuk seperti huruf H: material dikonsentrasikan jauh dari sumbu netral."},
+    {"id":"mb-fe02","concept":"Jelaskan perbedaan kekakuan, kekuatan, dan ketangguhan dengan kata sendiri.","reference":"Kekakuan adalah kemampuan menahan deformasi, diukur dari modulus elastisitas E dan geometri (misalnya EI untuk lentur): makin kaku, makin kecil defleksi pada beban sama. Kekuatan adalah besar tegangan maksimum yang bisa dipikul sebelum luluh atau patah (Sy dan Su). Ketangguhan adalah energi yang bisa diserap sebelum patah, yaitu luas di bawah kurva tegangan-regangan. Baja kaku dan kuat sekaligus tangguh; kaca kuat tetapi getas (tidak tangguh) karena langsung patah tanpa deformasi plastis."}
+  ],
+  "workedProblems": [
+    {"id":"mb-w01","title":"Batang tarik: tegangan dan perpanjangan","problem":"Batang baja bulat panjang 1,5 m diameter 16 mm menahan gaya tarik 20 kN. $E = 200$ GPa. Hitung tegangan normal dan perpanjangannya.","steps":[
+      {"label":"Diketahui","text":"$L = 1500$ mm, $d = 16$ mm, $F = 20\\,000$ N, $E = 200\\,000$ MPa."},
+      {"label":"Ditanya","text":"Tegangan $\\sigma$ dan perpanjangan $\\delta$."},
+      {"label":"Rumus","text":"$A = \\dfrac{\\pi d^2}{4}$; $\\sigma = \\dfrac{F}{A}$; $\\delta = \\dfrac{F L}{A E}$."},
+      {"label":"Substitusi","text":"$A = \\dfrac{\\pi (16)^2}{4} = 201{,}1$ mm². $\\sigma = \\dfrac{20\\,000}{201{,}1} = 99{,}5$ MPa. $\\delta = \\dfrac{20\\,000 \\times 1500}{201{,}1 \\times 200\\,000} = 0{,}746$ mm."},
+      {"label":"Jawaban","text":"$\\sigma \\approx 99{,}5$ MPa dan $\\delta \\approx 0{,}75$ mm."}],
+      "note":"99,5 MPa masih jauh di bawah tegangan luluh baja struktural (±250 MPa), sehingga batang aman (SF ≈ 2,5)."},
+    {"id":"mb-w02","title":"Tegangan lentur balok persegi","problem":"Balok kayu penampang 50 mm × 100 mm, bentang 3 m, menahan beban titik 6 kN di tengah. Hitung tegangan lentur maksimum (penampang dipasang tegak, tinggi 100 mm).","steps":[
+      {"label":"Diketahui","text":"$b = 50$ mm, $h = 100$ mm, $L = 3000$ mm, $P = 6000$ N."},
+      {"label":"Ditanya","text":"Tegangan lentur maksimum $\\sigma_{max}$."},
+      {"label":"Rumus","text":"$M_{max} = \\dfrac{P L}{4}$; $I = \\dfrac{b h^3}{12}$; $c = h/2$; $\\sigma_{max} = \\dfrac{M c}{I}$."},
+      {"label":"Substitusi","text":"$M = \\dfrac{6000 \\times 3000}{4} = 4{,}5 \\times 10^6$ N·mm. $I = \\dfrac{50 \\times 100^3}{12} = 4{,}167 \\times 10^6$ mm⁴. $\\sigma_{max} = \\dfrac{4{,}5 \\times 10^6 \\times 50}{4{,}167 \\times 10^6} = 54$ MPa."},
+      {"label":"Jawaban","text":"$\\sigma_{max} \\approx 54$ MPa pada serat teratas dan terbawah penampang."}],
+      "note":"Bila balok dipasang mendatar (b = 100, h = 50), I menjadi 4 kali lebih kecil dan tegangannya menjadi ±216 MPa, menunjukkan pentingnya orientasi penampang."}
+  ]
+}

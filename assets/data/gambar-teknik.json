@@ -1,0 +1,76 @@
+{
+  "id": "gambar-teknik",
+  "name": "Gambar Teknik / CAD",
+  "code": "GT",
+  "description": "Proyeksi, standar garis dan dimensi, toleransi, simbol, pemodelan CAD, dan format file.",
+  "cards": [
+    {"id":"gm-c01","front":"Apa beda proyeksi sudut pertama dan sudut ketiga?","back":"Sudut pertama (ISO/Eropa): pandangan diletakkan di sisi berlawanan objek (pandangan atas di bawah). Sudut ketiga (ASME/Amerika): pandangan diletakkan di sisi objek (pandangan atas di atas). Simbol proyeksi dicantumkan pada title block.","tags":["konsep"]},
+    {"id":"gm-c02","front":"Apa arti skala 1:2 dan 2:1 pada gambar teknik?","back":"1:2 berarti gambar setengah ukuran benda asli (untuk benda besar). 2:1 berarti gambar dua kali ukuran asli (untuk benda kecil/detail). Skala 1:1 berarti ukuran sebenarnya.","tags":["konsep"]},
+    {"id":"gm-c03","front":"Sebutkan jenis garis utama dan fungsinya.","back":"Garis tebal menerus: garis benda/tepi terlihat. Garis tipis menerus: garis ukur dan bantu. Garis putus-putus: tepi tersembunyi. Garis titik-garis (chain): sumbu simetri dan garis potong. Garis bergelombang: batas potongan sebagian.","tags":["konsep"]},
+    {"id":"gm-c04","front":"Apa tiga pandangan utama (three views) dan bagaimana susunannya?","back":"Pandangan depan (front), atas (top), dan samping kanan (right side). Pada sudut ketiga: depan di tengah, atas di atasnya, samping kanan di kanannya. Pandangan depan dipilih yang paling banyak menunjukkan bentuk.","tags":["konsep"]},
+    {"id":"gm-c05","front":"Mengapa pandangan potong (section) dibuat?","back":"Untuk memperlihatkan bagian dalam yang tersembunyi (rongga, lubang, saluran) sehingga tidak perlu banyak garis putus-putus. Bidang potong ditandai garis potong pada pandangan lain, dan bagian yang terpotong diberi arsiran.","tags":["konsep"]},
+    {"id":"gm-c06","front":"Sebutkan jenis pandangan potong.","back":"Potongan penuh, setengah (untuk benda simetris), offset/bertingkat (bila fitur tidak segaris), lokal/broken-out, dan potongan diputar (aligned section).","tags":["konsep"]},
+    {"id":"gm-c07","front":"Apa arti kerapatan arsiran (hatching) pada potongan?","back":"Menandakan daerah yang terpotong. Sudut biasanya 45°, jarak seragam. Bagian berbeda pada perakitan diarsir dengan arah/jarak berbeda. Bagian tipis (paking, poros utuh) kadang tidak diarsir.","tags":["konsep"]},
+    {"id":"gm-c08","front":"Sebutkan elemen pemberian dimensi yang benar.","back":"Garis ukur dengan panah di ujung, garis bantu dari objek, angka ukur di atas garis ukur, dan satuan mm tanpa ditulis (default ISO). Hindari duplikasi dimensi dan dimensi pada garis tersembunyi.","tags":["konsep"]},
+    {"id":"gm-c09","front":"Apa itu toleransi linier dan suaian?","back":"Toleransi = selisih ukuran maksimum dan minimum yang diizinkan (mis. 20 ±0,1). Suaian menyatakan hubungan lubang-poros: longgar (clearance), paksa (interference), transisi. Ditulis dengan huruf dan angka ISO seperti H7/g6.","tags":["konsep"]},
+    {"id":"gm-c10","front":"Sebutkan simbol toleransi geometris (GD&T) yang umum.","back":"Flatness (kerataan), straightness, circularity, cylindricity, perpendicularity, parallelism, angularity, position, concentricity, runout. Ditulis dalam kotak fitur dengan datum acuan.","tags":["data"]},
+    {"id":"gm-c11","front":"Apa arti simbol kekasaran permukaan Ra 3,2?","back":"Nilai kekasaran rata-rata maksimum 3,2 µm. Semakin kecil angka, semakin halus permukaan dan semakin mahal prosesnya (Ra 0,4 perlu gerinda/honing).","tags":["data"]},
+    {"id":"gm-c12","front":"Bagaimana simbol las dibaca?","back":"Panah menunjuk sambungan; garis dasar horizontal memuat simbol jenis las (fillet, butt, dll). Angka di kiri garis = ukuran las di sisi panah, di kanan = sisi lain; ekor menyimpan catatan proses (mis. 111 untuk SMAW).","tags":["konsep"]},
+    {"id":"gm-c13","front":"Bagaimana penunjukan ulir metrik M10 × 1,5 dibaca?","back":"Ulir metrik dengan diameter nominal 10 mm dan jarak bagi (pitch) 1,5 mm. Tanpa angka pitch berarti pitch kasar (coarse, M10 = 1,5 mm). Arah kiri ditandai LH (misal M10 × 1,5 LH).","tags":["konsep"]},
+    {"id":"gm-c14","front":"Data apa yang dicantumkan pada gambar roda gigi?","back":"Modul (m), jumlah gigi (z), sudut tekanan (mis. 20°), diameter pitch, lebar gigi, material, dan kelas presisi. Diameter luar = m(z+2) untuk gigi standar.","tags":["data"]},
+    {"id":"gm-c15","front":"Apa beda detail drawing dan assembly drawing?","back":"Detail drawing menggambar satu komponen lengkap untuk pembuatan (dimensi, toleransi, material). Assembly drawing menunjukkan hubungan antar komponen, nomor bagian (balloon), dan daftar komponen (BOM).","tags":["konsep"]},
+    {"id":"gm-c16","front":"Apa itu BOM (bill of materials)?","back":"Tabel daftar komponen pada gambar rakitan: nomor item, nama bagian, jumlah, material, dan nomor gambar. Menjadi dasar pengadaan dan perakitan.","tags":["konsep"]},
+    {"id":"gm-c17","front":"Apa itu WCS dan UCS dalam CAD?","back":"WCS (World Coordinate System) adalah sistem koordinat global tetap. UCS adalah sistem koordinat yang dapat dipindah/diputar untuk memudahkan menggambar pada bidang miring.","tags":["konsep"]},
+    {"id":"gm-c18","front":"Sebutkan langkah dasar pemodelan 3D parametrik.","back":"1) Sketch 2D pada bidang, 2) beri constraint dan dimensi, 3) extrude/revolve/sweep, 4) tambah fitur (fillet, chamfer, hole), 5) perakitan (mate/constraint), 6) buat gambar 2D dari model.","tags":["konsep"]},
+    {"id":"gm-c19","front":"Apa keuntungan pemodelan parametrik?","back":"Ukuran dikendalikan parameter/variabel sehingga perubahan dimensi otomatis memperbarui seluruh model, gambar, dan rakitan (associative). Memudahkan pembuatan varian produk dan revisi.","tags":["konsep"]},
+    {"id":"gm-c20","front":"Apa fungsi operasi boolean pada CAD?","back":"Union (menggabung), subtract (mengurangi), intersect (irisan) antar solid. Dipakai membentuk geometri kompleks dari beberapa bentuk dasar.","tags":["konsep"]},
+    {"id":"gm-c21","front":"Apa beda fillet dan chamfer?","back":"Fillet membulatkan sudut dengan radius (mengurangi konsentrasi tegangan), chamfer memotong sudut dengan bidang miring (lebih mudah dibuat, menghilangkan tajaman).","tags":["konsep"]},
+    {"id":"gm-c22","front":"Sebutkan format file CAD dan kegunaannya.","back":"DWG (native AutoCAD), DXF (pertukaran 2D/3D), STEP/IGES (pertukaran 3D antar CAD), STL (mesh untuk 3D printing), Parasolid, JT.","tags":["data"]},
+    {"id":"gm-c23","front":"Apa ukuran kertas standar ISO A4 dan A3?","back":"A4 = 210 × 297 mm; A3 = 297 × 420 mm (dua kali A4); A2 = 420 × 594 mm. Setiap ukuran berikutnya dua kali luas sebelumnya.","tags":["data"]},
+    {"id":"gm-c24","front":"Apa isi title block (kepala gambar)?","back":"Nama gambar, nomor gambar, perusahaan/instansi, skala, satuan, tanggal, nama penggambar/pemeriksa, material, jumlah, dan simbol proyeksi.","tags":["konsep"]},
+    {"id":"gm-c25","front":"Bagaimana baut dan mur digambar secara sederhana?","back":"Baut digambar dengan dua pandangan (tampak samping dan ujung), ulir luar ditandai garis tebal (mayor) dan garis tipis (minor). Untuk gambar rakitan sering dipakai representasi sederhana tanpa detail ulir.","tags":["konsep"]},
+    {"id":"gm-c26","front":"Apa itu gambar isometrik dan kapan dipakai?","back":"Proyeksi aksonometrik dengan ketiga sumbu membentuk sudut 120° (sumbu vertikal), tidak ada distorsi. Dipakai untuk gambar penjelas, manual perakitan, dan sketsa cepat karena mudah dipahami tanpa perlu beberapa pandangan.","tags":["konsep"]}
+  ],
+  "quizzes": [
+    {"id":"gm-q01","type":"mc","chapter":"Proyeksi","question":"Pada proyeksi sudut pertama (ISO), pandangan atas diletakkan...","options":["di bawah pandangan depan","di atas pandangan depan","di kanan pandangan depan","di kiri pandangan depan"],"answer":0,"explanation":"Sudut pertama: benda di antara pengamat dan bidang gambar, sehingga pandangan atas berada di bawah."},
+    {"id":"gm-q02","type":"mc","chapter":"Garis","question":"Garis putus-putus pada gambar teknik menyatakan...","options":["tepi tersembunyi","garis ukur","sumbu simetri","garis potong"],"answer":0,"explanation":"Tepi yang tidak terlihat digambar dengan garis putus-putus."},
+    {"id":"gm-q03","type":"short","chapter":"Skala","question":"Benda panjang 400 mm digambar dengan skala 1:4. Berapa panjang pada gambar (mm)?","answerText":"100","accept":["100 mm"],"explanation":"Panjang gambar = 400/4 = 100 mm."},
+    {"id":"gm-q04","type":"mc","chapter":"Toleransi","question":"Suaian H7/g6 menghasilkan...","options":["suaian longgar","suaian paksa","suaian transisi","tanpa toleransi"],"answer":0,"explanation":"Poros g6 lebih kecil dari lubang H7 sehingga ada celah (clearance)."},
+    {"id":"gm-q05","type":"mc","chapter":"Simbol","question":"Ra 0,8 µm menunjukkan permukaan yang...","options":["sangat halus (perlu proses halus)","kasar","tidak diproses","hasil las"],"answer":0,"explanation":"Semakin kecil Ra semakin halus; 0,8 µm biasanya perlu gerinda atau honing."},
+    {"id":"gm-q06","type":"short","chapter":"Ulir","question":"Berapa jarak bagi (pitch) ulir kasar M12 menurut standar ISO?","answerText":"1.75","accept":["1,75","1.75 mm"],"explanation":"Pitch kasar M12 = 1,75 mm (M10 = 1,5; M16 = 2)."},
+    {"id":"gm-q07","type":"mc","chapter":"Potongan","question":"Pandangan potong setengah (half section) biasanya dipakai untuk benda...","options":["simetris","berongga tertutup","sangat kecil","hasil las"],"answer":0,"explanation":"Setengah benda dipotong untuk memperlihatkan bagian dalam tanpa menghilangkan bentuk luar."},
+    {"id":"gm-q08","type":"mc","chapter":"CAD","question":"Format file yang paling umum untuk pertukaran model 3D antar software CAD adalah...","options":["STEP","TXT","JPG","MP4"],"answer":0,"explanation":"STEP menyimpan geometri solid dan data produk secara netral."},
+    {"id":"gm-q09","type":"short","chapter":"Roda gigi","question":"Roda gigi modul 2 dengan 30 gigi. Berapa diameter pitch-nya (mm)?","answerText":"60","accept":["60 mm"],"explanation":"$d = m \\times z = 2 \\times 30 = 60$ mm."},
+    {"id":"gm-q10","type":"mc","chapter":"Kelengkapan","question":"Daftar komponen pada gambar rakitan disebut...","options":["BOM (bill of materials)","title block","datum","balloon"],"answer":0,"explanation":"BOM mencantumkan nomor item, nama, jumlah, dan material komponen."}
+  ],
+  "formulas": [
+    {"id":"gm-f01","name":"Panjang pada gambar","latex":"L_{gambar} = \\frac{L_{benda}}{n}","description":"Skala 1:n berarti gambar diperkecil n kali.","units":"mm"},
+    {"id":"gm-f02","name":"Diameter pitch roda gigi","latex":"d = m z","description":"m modul, z jumlah gigi.","units":"mm"},
+    {"id":"gm-f03","name":"Diameter luar roda gigi standar","latex":"d_a = m (z + 2)","description":"Untuk gigi standar sudut tekanan 20°.","units":"mm"},
+    {"id":"gm-f04","name":"Ukuran maksimum & minimum","latex":"U_{max} = U_{nom} + es, \\quad U_{min} = U_{nom} + ei","description":"es penyimpangan atas, ei penyimpangan bawah.","units":"mm"},
+    {"id":"gm-f05","name":"Toleransi","latex":"T = U_{max} - U_{min} = es - ei","description":"Lebar daerah toleransi.","units":"mm"},
+    {"id":"gm-f06","name":"Luas kertas A-series","latex":"A_{n+1} = \\frac{1}{2} A_n","description":"A0 = 1 m²; A4 = 210 × 297 mm.","units":"mm²"}
+  ],
+  "units": [
+    {"quantity":"Panjang (gambar)","symbol":"-","unit":"mm","note":"satuan default ISO"},
+    {"quantity":"Sudut","symbol":"-","unit":"derajat","note":"format derajat-menit"},
+    {"quantity":"Kekasaran permukaan","symbol":"Ra","unit":"µm"},
+    {"quantity":"Toleransi","symbol":"T","unit":"mm"},
+    {"quantity":"Skala","symbol":"-","unit":"1:n atau n:1"},
+    {"quantity":"Ukuran kertas","symbol":"-","unit":"mm (ISO A-series)"},
+    {"quantity":"Modul gigi","symbol":"m","unit":"mm"}
+  ],
+  "feynman": [
+    {"id":"gm-fe01","concept":"Mengapa gambar teknik disebut bahasa universal insinyur?","reference":"Karena gambar teknik memakai aturan standar yang disepakati (ISO/ASME): jenis garis, tata letak pandangan, cara menulis dimensi, toleransi, dan simbol. Dengan aturan yang sama, seorang teknisi di Indonesia dapat membuat part dari gambar yang dibuat insinyur di Jerman tanpa perlu berbicara. Gambar teknik menghilangkan ambiguitas bahasa verbal: ukuran, bentuk, toleransi, dan persyaratan proses dinyatakan secara eksak sehingga part yang dihasilkan dapat dipertukarkan (interchangeable)."},
+    {"id":"gm-fe02","concept":"Jelaskan dengan kata sendiri mengapa toleransi terlalu ketat merugikan.","reference":"Toleransi ketat berarti rentang ukuran yang diizinkan sangat kecil, sehingga proses produksi harus lebih presisi: mesin lebih mahal, pahat lebih cepat aus, jumlah reject naik, inspeksi lebih lama, dan perlu proses tambahan seperti gerinda atau honing. Biaya naik sangat cepat, sementara manfaat fungsionalnya mungkin kecil. Karena itu toleransi dipilih berdasarkan fungsi (pasangan yang berputar, seal, atau hanya penutup), bukan sedapat mungkin ketat."}
+  ],
+  "workedProblems": [
+    {"id":"gm-w01","title":"Membaca toleransi dan suaian","problem":"Poros berdiameter nominal 20 mm dengan toleransi g6 (es = -7 µm, ei = -20 µm) dipasangkan ke lubang H7 (ei = 0, es = +21 µm). Hitung ukuran maksimum/minimum kedua bagian, celah maksimum, dan celah minimum.","steps":[
+      {"label":"Diketahui","text":"$d_{nom} = 20$ mm; lubang H7: ei = 0, es = +0,021 mm; poros g6: es = -0,007, ei = -0,020 mm."},
+      {"label":"Ditanya","text":"Ukuran batas dan celah suaian."},
+      {"label":"Rumus","text":"$U_{max} = U_{nom} + es$, $U_{min} = U_{nom} + ei$; celah = $D - d$."},
+      {"label":"Substitusi","text":"Lubang: 20,021 dan 20,000 mm. Poros: 19,993 dan 19,980 mm. Celah maksimum = 20,021 - 19,980 = 0,041 mm. Celah minimum = 20,000 - 19,993 = 0,007 mm."},
+      {"label":"Jawaban","text":"Suaian longgar (clearance) dengan celah 0,007-0,041 mm, selalu ada jarak sehingga poros mudah berputar."}],
+      "note":"Tabel toleransi ISO diambil dari standar; angka di soal ini disederhanakan agar mudah dihitung."}
+  ]
+}

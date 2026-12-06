@@ -1,0 +1,90 @@
+{
+  "id": "mekanika-fluida",
+  "name": "Mekanika Fluida",
+  "code": "FLU",
+  "description": "Hidrostatika, aliran pipa, Bernoulli, kehilangan tekanan, pompa, dan gaya fluida.",
+  "cards": [
+    {"id":"fl-c01","front":"Apa beda massa jenis dan berat jenis?","back":"Massa jenis $\\rho = m/V$ (kg/m³). Berat jenis $\\gamma = \\rho g$ (N/m³). Air: $\\rho \\approx 1000$ kg/m³, $\\gamma \\approx 9810$ N/m³. Specific gravity (SG) = $\\rho/\\rho_{air}$.","tags":["rumus"]},
+    {"id":"fl-c02","front":"Apa rumus tekanan hidrostatik?","back":"$p = \\rho g h$ (tekanan gauge pada kedalaman h). Tekanan total (absolut) $p_{abs} = p_{atm} + \\rho g h$.","tags":["rumus"]},
+    {"id":"fl-c03","front":"Apa beda tekanan absolut, gauge, dan vakum?","back":"Absolut diukur dari nol mutlak; gauge diukur dari tekanan atmosfer ($p_{gauge} = p_{abs} - p_{atm}$). Tekanan vakum adalah tekanan gauge negatif.","tags":["konsep"]},
+    {"id":"fl-c04","front":"Apa bunyi Hukum Pascal?","back":"Tekanan yang diberikan pada fluida tertutup diteruskan sama besar ke segala arah: $\\dfrac{F_1}{A_1} = \\dfrac{F_2}{A_2}$ (dasar dongkrak hidraulik).","tags":["konsep"]},
+    {"id":"fl-c05","front":"Apa bunyi prinsip Archimedes?","back":"Benda di dalam fluida mendapat gaya apung sebesar berat fluida yang dipindahkan: $F_b = \\rho_{fluida} g V_{terendam}$. Benda terapung bila $F_b$ = berat benda.","tags":["rumus"]},
+    {"id":"fl-c06","front":"Tuliskan persamaan kontinuitas untuk aliran tak mampu-mampat.","back":"$A_1 V_1 = A_2 V_2 = Q$, dengan $Q$ debit (m³/s). Penampang mengecil menyebabkan kecepatan naik.","tags":["rumus"]},
+    {"id":"fl-c07","front":"Tuliskan persamaan Bernoulli beserta asumsinya.","back":"$\\dfrac{p_1}{\\rho g} + \\dfrac{V_1^2}{2g} + z_1 = \\dfrac{p_2}{\\rho g} + \\dfrac{V_2^2}{2g} + z_2$. Asumsi: aliran tunak, tak mampu-mampat, tanpa gesekan (inviscid), sepanjang satu garis arus.","tags":["rumus"]},
+    {"id":"fl-c08","front":"Bagaimana Venturi meter mengukur debit?","back":"Menggunakan penurunan tekanan akibat penyempitan: $Q = A_2\\sqrt{\\dfrac{2(p_1-p_2)}{\\rho\\left[1-(A_2/A_1)^2\\right]}}$ (ideal, tanpa kehilangan).","tags":["rumus"]},
+    {"id":"fl-c09","front":"Apa beda viskositas dinamis dan kinematik?","back":"Dinamis $\\mu$ (Pa·s atau N·s/m²) menggambarkan kekentalan; kinematik $\\nu = \\mu/\\rho$ (m²/s). Air 20 °C: $\\mu \\approx 0{,}001$ Pa·s.","tags":["rumus"]},
+    {"id":"fl-c10","front":"Tuliskan bilangan Reynolds dan artinya.","back":"$Re = \\dfrac{\\rho V D}{\\mu} = \\dfrac{V D}{\\nu}$. Pada pipa: Re < 2300 laminar, 2300-4000 transisi, Re > 4000 turbulen.","tags":["rumus"]},
+    {"id":"fl-c11","front":"Apa ciri aliran laminar dan turbulen?","back":"Laminar: partikel bergerak teratur sejajar, profil kecepatan parabolik, kehilangan energi sebanding V. Turbulen: pusaran dan percampuran, profil lebih rata, kehilangan energi sebanding V² (hampir).","tags":["konsep"]},
+    {"id":"fl-c12","front":"Apa yang dimaksud lapisan batas (boundary layer)?","back":"Daerah dekat dinding tempat kecepatan fluida berubah dari nol (no-slip) hingga mencapai kecepatan aliran bebas. Di dalamnya tegangan geser dominan; di luar lapisan batas aliran dianggap inviscid.","tags":["konsep"]},
+    {"id":"fl-c13","front":"Tuliskan persamaan Darcy-Weisbach untuk kehilangan tekan pada pipa.","back":"$h_f = f \\dfrac{L}{D} \\dfrac{V^2}{2g}$ (meter kolom fluida), atau $\\Delta p = f \\dfrac{L}{D}\\dfrac{\\rho V^2}{2}$.","tags":["rumus"]},
+    {"id":"fl-c14","front":"Bagaimana menentukan faktor gesekan f pada aliran laminar?","back":"Untuk pipa laminar (Re < 2300): $f = \\dfrac{64}{Re}$ (tidak bergantung kekasaran). Untuk turbulen, f dibaca dari diagram Moody berdasarkan Re dan kekasaran relatif $\\varepsilon/D$.","tags":["rumus"]},
+    {"id":"fl-c15","front":"Apa itu kehilangan minor (minor loss)?","back":"Kehilangan tekanan pada sambungan, belokan, katup, dan perubahan penampang: $h_m = K\\dfrac{V^2}{2g}$, dengan K koefisien kehilangan (mis. belokan 90° K ≈ 0,9).","tags":["rumus"]},
+    {"id":"fl-c16","front":"Bagaimana menghitung daya pompa?","back":"$P_{hidraulik} = \\rho g Q H$ dan $P_{poros} = \\dfrac{\\rho g Q H}{\\eta_{pompa}}$, dengan H head total (m) dan Q debit (m³/s).","tags":["rumus"]},
+    {"id":"fl-c17","front":"Apa itu NPSH dan kaitannya dengan kavitasi?","back":"NPSH (Net Positive Suction Head) adalah tekanan absolut di sisi isap pompa. Bila NPSH tersedia < NPSH yang diperlukan, tekanan lokal turun di bawah tekanan uap cairan sehingga terbentuk gelembung (kavitasi) yang merusak impeler.","tags":["konsep"]},
+    {"id":"fl-c18","front":"Tuliskan hukum Hagen-Poiseuille untuk aliran laminar di pipa.","back":"$Q = \\dfrac{\\pi D^4 \\Delta p}{128 \\mu L}$. Debit sangat sensitif terhadap diameter (pangkat empat).","tags":["rumus"]},
+    {"id":"fl-c19","front":"Bagaimana menghitung gaya fluida pada pelat dari momentum?","back":"$F = \\dot{m}(V_{in} - V_{out}) = \\rho Q (V_1 - V_2)$. Untuk pelat tegak lurus: $F = \\rho Q V = \\rho A V^2$.","tags":["rumus"]},
+    {"id":"fl-c20","front":"Apa beda pipa seri dan pipa paralel?","back":"Seri: debit sama, kehilangan head dijumlahkan. Paralel: kehilangan head sama, debit dijumlahkan.","tags":["konsep"]},
+    {"id":"fl-c21","front":"Apa beda pompa sentrifugal dan pompa displacement?","back":"Sentrifugal menambah energi kinetik lalu mengubahnya menjadi tekanan, cocok untuk debit besar head sedang. Displacement (piston/gear) memindahkan volume tetap tiap langkah, cocok untuk tekanan tinggi debit kecil dan fluida kental.","tags":["konsep"]},
+    {"id":"fl-c22","front":"Apa itu titik operasi (operating point) pompa?","back":"Titik potong antara kurva pompa (head vs debit) dan kurva sistem (head yang dibutuhkan instalasi). Katup yang dicekik menggeser titik operasi ke debit lebih kecil.","tags":["konsep"]},
+    {"id":"fl-c23","front":"Sebutkan hukum kesebandingan pompa (affinity laws).","back":"$Q \\propto N$, $H \\propto N^2$, $P \\propto N^3$ (putaran diubah dengan geometri tetap). Menurunkan putaran 10% menurunkan daya ±27%.","tags":["rumus"]},
+    {"id":"fl-c24","front":"Apa hubungan head dengan tekanan?","back":"$p = \\rho g h$ sehingga $h = \\dfrac{p}{\\rho g}$ (meter kolom fluida). Untuk air, 1 bar ≈ 10,2 m kolom air.","tags":["rumus"]},
+    {"id":"fl-c25","front":"Apa itu tegangan permukaan dan kapilaritas?","back":"Gaya tarik-menarik molekul pada permukaan cairan. Pada pipa kapiler kecil, cairan naik setinggi $h = \\dfrac{2\\sigma\\cos\\theta}{\\rho g r}$, dengan σ tegangan permukaan (N/m).","tags":["konsep"]},
+    {"id":"fl-c26","front":"Tuliskan rumus Manning untuk aliran saluran terbuka.","back":"$V = \\dfrac{1}{n} R_h^{2/3} S^{1/2}$, dengan n koefisien Manning, $R_h = A/P$ jari-jari hidraulik, dan S kemiringan dasar.","tags":["rumus"]}
+  ],
+  "quizzes": [
+    {"id":"fl-q01","type":"short","chapter":"Hidrostatika","question":"Berapa tekanan hidrostatik pada kedalaman 5 m di air ($\\rho = 1000$ kg/m³, $g = 9{,}81$ m/s²) dalam kPa?","answerText":"49","accept":["49.05","49,05"],"explanation":"$p = \\rho g h = 1000 \\times 9{,}81 \\times 5 = 49\\,050$ Pa $\\approx 49$ kPa."},
+    {"id":"fl-q02","type":"mc","chapter":"Kontinuitas","question":"Pipa mengecil dari diameter 100 mm ke 50 mm. Kecepatan di bagian kecil menjadi...","options":["4 kali kecepatan awal","2 kali kecepatan awal","setengah kecepatan awal","sama saja"],"answer":0,"explanation":"Luas sebanding diameter kuadrat: A turun 4 kali, sehingga V naik 4 kali."},
+    {"id":"fl-q03","type":"mc","chapter":"Bernoulli","question":"Asumsi yang diperlukan untuk persamaan Bernoulli adalah...","options":["aliran tunak, tak mampu-mampat, tanpa gesekan","aliran turbulen dan bergesekan","fluida kompresibel","aliran tidak tunak"],"answer":0,"explanation":"Bernoulli diturunkan dari kesetimbangan energi untuk aliran tunak, inviscid, incompressible."},
+    {"id":"fl-q04","type":"short","chapter":"Reynolds","question":"Air ($\\rho=1000$, $\\mu=0{,}001$ Pa·s) mengalir 2 m/s dalam pipa diameter 50 mm. Berapa bilangan Reynolds-nya?","answerText":"100000","accept":["100.000","1e5","100000.0"],"explanation":"$Re = \\dfrac{\\rho V D}{\\mu} = \\dfrac{1000 \\times 2 \\times 0{,}05}{0{,}001} = 100\\,000$ (turbulen)."},
+    {"id":"fl-q05","type":"mc","chapter":"Reynolds","question":"Aliran dalam pipa disebut laminar bila...","options":["Re < 2300","Re > 4000","Re > 10000","Re = 0"],"answer":0,"explanation":"Batas praktis: laminar Re < 2300, transisi 2300-4000, turbulen di atas 4000."},
+    {"id":"fl-q06","type":"short","chapter":"Pompa","question":"Pompa air ($\\rho = 1000$) berdebit 0,01 m³/s dengan head 20 m dan efisiensi 0,7. Berapa daya poros yang dibutuhkan (kW)?","answerText":"2.8","accept":["2,8","2.80"],"explanation":"$P = \\dfrac{\\rho g Q H}{\\eta} = \\dfrac{1000 \\times 9{,}81 \\times 0{,}01 \\times 20}{0{,}7} \\approx 2{,}8$ kW."},
+    {"id":"fl-q07","type":"mc","chapter":"Kehilangan energi","question":"Kehilangan head akibat gesekan pada pipa dihitung dengan...","options":["$h_f = f\\frac{L}{D}\\frac{V^2}{2g}$","$h_f = \\frac{p}{\\rho g}$","$h_f = K\\frac{V^2}{2g}$","$h_f = \\rho g h$"],"answer":0,"explanation":"Persamaan Darcy-Weisbach; $K V^2/2g$ untuk kehilangan minor."},
+    {"id":"fl-q08","type":"mc","chapter":"Hidrostatika","question":"Gaya apung yang bekerja pada benda terendam sama dengan...","options":["berat fluida yang dipindahkan","berat benda","tekanan dikali volume benda","massa benda dikali g"],"answer":0,"explanation":"Prinsip Archimedes: $F_b = \\rho_{fluida} g V_{terendam}$."},
+    {"id":"fl-q09","type":"short","chapter":"Kontinuitas","question":"Pipa 100 mm mengalirkan air 1 m/s lalu menyempit menjadi 50 mm. Berapa kecepatan di bagian sempit (m/s)?","answerText":"4","accept":["4 m/s"],"explanation":"$A_1V_1 = A_2V_2$; karena $A_2 = A_1/4$ maka $V_2 = 4$ m/s."},
+    {"id":"fl-q10","type":"mc","chapter":"Pompa","question":"Kavitasi pada pompa terjadi karena...","options":["tekanan lokal turun di bawah tekanan uap cairan","debit terlalu kecil","putaran pompa terlalu rendah","viskositas terlalu tinggi"],"answer":0,"explanation":"Gelembung uap terbentuk lalu pecah dan merusak impeler; dicegah dengan NPSH yang cukup."}
+  ],
+  "formulas": [
+    {"id":"fl-f01","name":"Tekanan hidrostatik","latex":"p = \\rho g h","description":"Tekanan gauge pada kedalaman h.","units":"Pa"},
+    {"id":"fl-f02","name":"Kontinuitas","latex":"A_1 V_1 = A_2 V_2 = Q","description":"Aliran tak mampu-mampat.","units":"m^3/s"},
+    {"id":"fl-f03","name":"Persamaan Bernoulli","latex":"\\frac{p_1}{\\rho g} + \\frac{V_1^2}{2g} + z_1 = \\frac{p_2}{\\rho g} + \\frac{V_2^2}{2g} + z_2","description":"Tunak, inviscid, incompressible, sepanjang garis arus.","units":"m (head)"},
+    {"id":"fl-f04","name":"Bilangan Reynolds","latex":"Re = \\frac{\\rho V D}{\\mu} = \\frac{V D}{\\nu}","description":"Menentukan laminar/turbulen.","units":"-"},
+    {"id":"fl-f05","name":"Darcy-Weisbach","latex":"h_f = f \\frac{L}{D} \\frac{V^2}{2g}","description":"Kehilangan head mayor pada pipa.","units":"m"},
+    {"id":"fl-f06","name":"Faktor gesekan laminar","latex":"f = \\frac{64}{Re}","description":"Berlaku untuk Re < 2300.","units":"-"},
+    {"id":"fl-f07","name":"Hagen-Poiseuille","latex":"Q = \\frac{\\pi D^4 \\Delta p}{128 \\mu L}","description":"Debit aliran laminar pipa horizontal.","units":"m^3/s"},
+    {"id":"fl-f08","name":"Kehilangan minor","latex":"h_m = K \\frac{V^2}{2g}","description":"Belokan, katup, sambungan.","units":"m"},
+    {"id":"fl-f09","name":"Daya pompa","latex":"P = \\frac{\\rho g Q H}{\\eta}","description":"Daya poros yang dibutuhkan pompa.","units":"W"},
+    {"id":"fl-f10","name":"Gaya dari momentum","latex":"F = \\rho Q (V_1 - V_2)","description":"Gaya fluida pada pelat atau belokan.","units":"N"},
+    {"id":"fl-f11","name":"Gaya apung","latex":"F_b = \\rho_{fluida} g V_{terendam}","description":"Prinsip Archimedes.","units":"N"}
+  ],
+  "units": [
+    {"quantity":"Massa jenis","symbol":"ρ","unit":"kg/m^3","note":"air ±1000"},
+    {"quantity":"Tekanan","symbol":"p","unit":"Pa","note":"1 bar = 100 kPa"},
+    {"quantity":"Debit","symbol":"Q","unit":"m^3/s","note":"1 L/s = 0,001 m³/s"},
+    {"quantity":"Kecepatan aliran","symbol":"V","unit":"m/s"},
+    {"quantity":"Viskositas dinamis","symbol":"μ","unit":"Pa·s","note":"air 20 °C ≈ 0,001"},
+    {"quantity":"Viskositas kinematik","symbol":"ν","unit":"m^2/s"},
+    {"quantity":"Head","symbol":"H, h","unit":"m kolom fluida"},
+    {"quantity":"Kekasaran pipa","symbol":"ε","unit":"mm","note":"baja komersial ±0,045 mm"},
+    {"quantity":"Tegangan permukaan","symbol":"σ","unit":"N/m","note":"air ±0,0728 N/m"}
+  ],
+  "feynman": [
+    {"id":"fl-fe01","concept":"Mengapa tekanan fluida bertambah dengan kedalaman tetapi tidak bergantung bentuk wadah?","reference":"Tekanan hidrostatik berasal dari berat kolom fluida di atas titik tinjau: $p = \\rho g h$. Lapisan fluida yang lebih dalam harus menopang berat lapisan di atasnya, sehingga tekanan bertambah secara linear terhadap kedalaman. Bentuk wadah tidak berpengaruh karena fluida diam tidak dapat menahan tegangan geser; tekanan bekerja sama besar ke segala arah dan hanya bergantung pada kedalaman (paradoks hidrostatik)."},
+    {"id":"fl-fe02","concept":"Jelaskan dengan kata sendiri mengapa kecepatan fluida meningkat saat pipa menyempit.","reference":"Karena massa tidak dapat hilang atau muncul: jumlah fluida yang masuk per detik harus sama dengan yang keluar. Debit $Q = A V$ konstan, sehingga bila luas penampang A mengecil, kecepatan V harus membesar. Kenaikan kecepatan ini dibayar oleh penurunan tekanan, sesuai Bernoulli, karena energi total per satuan volume tetap (bila tidak ada gesekan atau perubahan ketinggian)."}
+  ],
+  "workedProblems": [
+    {"id":"fl-w01","title":"Kehilangan head pada pipa","problem":"Air mengalir 0,005 m³/s melalui pipa diameter 50 mm, panjang 100 m, faktor gesekan f = 0,02. Hitung kecepatan aliran dan kehilangan head akibat gesekan.","steps":[
+      {"label":"Diketahui","text":"$Q = 0{,}005$ m³/s, $D = 0{,}05$ m, $L = 100$ m, $f = 0{,}02$, $g = 9{,}81$ m/s²."},
+      {"label":"Ditanya","text":"Kecepatan $V$ dan kehilangan head $h_f$."},
+      {"label":"Rumus","text":"$V = \\dfrac{Q}{A}$ dengan $A = \\dfrac{\\pi D^2}{4}$; $h_f = f\\dfrac{L}{D}\\dfrac{V^2}{2g}$."},
+      {"label":"Substitusi","text":"$A = 1{,}963 \\times 10^{-3}$ m², sehingga $V = 2{,}55$ m/s. $h_f = 0{,}02 \\times \\dfrac{100}{0{,}05} \\times \\dfrac{2{,}55^2}{19{,}62} = 40 \\times 0{,}331 = 13{,}2$ m."},
+      {"label":"Jawaban","text":"$V \\approx 2{,}55$ m/s dan $h_f \\approx 13{,}2$ m kolom air ($\\Delta p \\approx 130$ kPa)."}],
+      "note":"Kehilangan head sebanding $V^2$; menurunkan debit sedikit saja sangat mengurangi kerugian tekanan."},
+    {"id":"fl-w02","title":"Benda terapung (Archimedes)","problem":"Balok kayu berukuran 0,5 m × 0,5 m × 2 m dengan massa jenis 600 kg/m³ mengapung di air. Berapa massa balok dan berapa bagian volume yang terendam?","steps":[
+      {"label":"Diketahui","text":"$V_{kayu} = 0{,}5 \\times 0{,}5 \\times 2 = 0{,}5$ m³; $\\rho_{kayu} = 600$ kg/m³; $\\rho_{air} = 1000$ kg/m³."},
+      {"label":"Ditanya","text":"Massa balok dan volume terendam."},
+      {"label":"Rumus","text":"$m = \\rho_{kayu} V_{kayu}$; saat terapung $m g = \\rho_{air} g V_{terendam}$, jadi $V_{terendam} = \\dfrac{m}{\\rho_{air}}$."},
+      {"label":"Substitusi","text":"$m = 600 \\times 0{,}5 = 300$ kg; $V_{terendam} = \\dfrac{300}{1000} = 0{,}3$ m³."},
+      {"label":"Jawaban","text":"Massa balok 300 kg dan 0,3 m³ (60% volume) berada di bawah permukaan air."}],
+      "note":"Perbandingan volume terendam sama dengan perbandingan massa jenis: 600/1000 = 0,6."}
+  ]
+}

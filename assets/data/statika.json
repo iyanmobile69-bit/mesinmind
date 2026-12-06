@@ -1,0 +1,87 @@
+{
+  "id": "statika",
+  "name": "Statika",
+  "code": "STAT",
+  "description": "Kesetimbangan benda, reaksi tumpuan, rangka batang, gesekan, dan sifat luas.",
+  "cards": [
+    {"id":"st-c01","front":"Apa definisi gaya dan apa satuan SI-nya?","back":"Gaya adalah aksi (dorongan/tarikan) yang dapat mengubah keadaan gerak atau bentuk benda. Gaya termasuk besaran vektor (punya besar, arah, titik tangkap). Satuan SI: newton (N), dengan $1\\ \\text{N} = 1\\ \\text{kg}\\cdot\\text{m/s}^2$.","tags":["konsep"]},
+    {"id":"st-c02","front":"Bagaimana mencari resultan dua gaya yang membentuk sudut $\\theta$?","back":"$R = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\theta}$ (aturan jajar genjang). Jika $\\theta = 90^\\circ$ menjadi $R=\\sqrt{F_1^2+F_2^2}$.","tags":["rumus"]},
+    {"id":"st-c03","front":"Bagaimana menguraikan gaya menjadi komponen sumbu x dan y?","back":"$F_x = F\\cos\\theta$ dan $F_y = F\\sin\\theta$, dengan $\\theta$ diukur dari sumbu x positif. Kebalikannya: $F=\\sqrt{F_x^2+F_y^2}$ dan $\\tan\\theta = F_y/F_x$.","tags":["rumus"]},
+    {"id":"st-c04","front":"Apa rumus momen gaya terhadap sebuah titik dan satuannya?","back":"$M = F \\cdot d$, dengan $d$ = jarak tegak lurus dari titik ke garis kerja gaya. Satuan N·m. Arah putaran: berlawanan jarum jam biasanya positif.","tags":["rumus"]},
+    {"id":"st-c05","front":"Apa isi teorema Varignon?","back":"Momen sebuah gaya terhadap suatu titik sama dengan jumlah momen komponen-komponennya terhadap titik itu: $M_R = \\sum M = \\sum (F_x d_y + F_y d_x)$. Berguna saat lengan gaya sulit dihitung langsung.","tags":["konsep"]},
+    {"id":"st-c06","front":"Apa itu kopel (couple) dan berapa momennya?","back":"Dua gaya sama besar, sejajar, berlawanan arah, berjarak $d$. Resultan gaya = 0, tetapi menimbulkan momen murni $M = F \\cdot d$ yang sama terhadap titik mana pun.","tags":["konsep"]},
+    {"id":"st-c07","front":"Apa syarat kesetimbangan partikel (titik) pada bidang 2D?","back":"$\\sum F_x = 0$ dan $\\sum F_y = 0$. Karena partikel dianggap tidak punya dimensi, momen tidak ditinjau.","tags":["konsep"]},
+    {"id":"st-c08","front":"Apa syarat kesetimbangan benda kaku 2D?","back":"$\\sum F_x = 0$, $\\sum F_y = 0$, dan $\\sum M = 0$ (terhadap titik sembarang). Tiga persamaan ini memberi maksimum tiga reaksi tak diketahui.","tags":["konsep"]},
+    {"id":"st-c09","front":"Berapa reaksi yang timbul pada tumpuan rol (roller)?","back":"Satu reaksi, tegak lurus bidang tumpuan (tidak menahan gaya sejajar bidang dan tidak menahan momen).","tags":["tumpuan"]},
+    {"id":"st-c10","front":"Berapa reaksi pada tumpuan engsel (pin) 2D?","back":"Dua reaksi: horizontal $H$ dan vertikal $V$ (tidak menahan momen).","tags":["tumpuan"]},
+    {"id":"st-c11","front":"Berapa reaksi pada tumpuan jepit (fixed) 2D?","back":"Tiga reaksi: $H$, $V$, dan momen tahanan $M$ (struktur menjadi statis tak tentu bila ada tumpuan lain).","tags":["tumpuan"]},
+    {"id":"st-c12","front":"Balok sederhana panjang $L$ dibebani gaya titik $P$ di tengah: berapa reaksi dan momen maksimumnya?","back":"$R_A = R_B = P/2$; momen maksimum di tengah $M_{max} = PL/4$.","tags":["rumus"]},
+    {"id":"st-c13","front":"Balok sederhana dibebani beban terbagi rata $w$ (N/m): berapa reaksi dan momen maksimum?","back":"Total beban $W = wL$; $R_A = R_B = wL/2$; $M_{max} = wL^2/8$ di tengah bentang.","tags":["rumus"]},
+    {"id":"st-c14","front":"Bagaimana hubungan beban terbagi, gaya lintang, dan momen lentur?","back":"$\\dfrac{dV}{dx} = -w(x)$ dan $\\dfrac{dM}{dx} = V(x)$. Momen maksimum/minimum terjadi pada posisi $V = 0$.","tags":["rumus"]},
+    {"id":"st-c15","front":"Apa saja asumsi analisis rangka batang (truss) ideal?","back":"Sambungan berupa engsel tanpa gesekan, beban hanya di titik simpul, batang lurus dan ringan, sehingga setiap batang hanya memikul gaya aksial (tarik atau tekan).","tags":["konsep"]},
+    {"id":"st-c16","front":"Bagaimana cara metode titik simpul (method of joints)?","back":"Tinjau satu titik simpul dengan maksimal dua gaya tak diketahui, terapkan $\\sum F_x=0$ dan $\\sum F_y=0$, lalu pindah ke titik berikutnya. Gaya menjauhi titik = tarik (+), menuju titik = tekan (−).","tags":["metode"]},
+    {"id":"st-c17","front":"Kapan metode potongan (Ritter) lebih cepat daripada metode titik simpul?","back":"Saat hanya perlu gaya pada satu atau dua batang tertentu. Potong maksimal tiga batang, ambil bagian kiri atau kanan, lalu gunakan tiga persamaan kesetimbangan.","tags":["metode"]},
+    {"id":"st-c18","front":"Apa ciri batang tanpa gaya (zero-force member)?","back":"Pada titik simpul dengan dua batang tak segaris dan tanpa beban luar: keduanya batang nol. Jika tiga batang dan dua di antaranya segaris, batang ketiga bernilai nol.","tags":["trik"]},
+    {"id":"st-c19","front":"Apa rumus gaya gesek statis maksimum?","back":"$f_{s,max} = \\mu_s N$. Selama gaya dorong $F \\le f_{s,max}$ benda tetap diam; benda mulai bergeser saat $F$ melebihi nilai itu.","tags":["rumus"]},
+    {"id":"st-c20","front":"Apa beda gesekan statis dan kinetis?","back":"Statis: $f_s \\le \\mu_s N$ (menyesuaikan gaya luar). Kinetis: $f_k = \\mu_k N$ (konstan saat bergerak). Umumnya $\\mu_k < \\mu_s$, sehingga lebih mudah menjaga benda bergerak daripada memulainya.","tags":["konsep"]},
+    {"id":"st-c21","front":"Apa itu sudut gesek?","back":"$\\theta_s = \\arctan(\\mu_s)$. Sudut kemiringan bidang maksimum agar benda tetap diam adalah $\\theta_s$ (bidang miring tanpa gaya lain).","tags":["rumus"]},
+    {"id":"st-c22","front":"Bagaimana menentukan titik berat (centroid) bidang komposit?","back":"$\\bar{x} = \\dfrac{\\sum A_i x_i}{\\sum A_i}$ dan $\\bar{y} = \\dfrac{\\sum A_i y_i}{\\sum A_i}$, dengan lubang dihitung sebagai luas negatif.","tags":["rumus"]},
+    {"id":"st-c23","front":"Apa rumus teorema sumbu sejajar (Steiner) untuk momen inersia luas?","back":"$I = I_c + A d^2$, dengan $I_c$ momen inersia terhadap sumbu pusat yang sejajar dan $d$ jarak antar sumbu.","tags":["rumus"]},
+    {"id":"st-c24","front":"Berapa momen inersia persegi terhadap sumbu pusatnya?","back":"$I_x = \\dfrac{b h^3}{12}$ (sumbu sejajar sisi $b$) dan $I_y = \\dfrac{h b^3}{12}$.","tags":["rumus"]},
+    {"id":"st-c25","front":"Apa itu jari-jari girasi (radius of gyration)?","back":"$k = \\sqrt{I/A}$, yaitu jarak dari sumbu tempat seluruh luas seolah terkumpul agar momen inersianya sama.","tags":["rumus"]},
+    {"id":"st-c26","front":"Berapa momen inersia segitiga terhadap sumbu alasnya?","back":"$I_{alas} = \\dfrac{b h^3}{12}$ dan terhadap sumbu pusat sejajar alas $I_c = \\dfrac{b h^3}{36}$.","tags":["rumus"]}
+  ],
+  "quizzes": [
+    {"id":"st-q01","type":"mc","chapter":"Tumpuan","question":"Berapa jumlah komponen reaksi pada tumpuan rol (roller) di bidang 2D?","options":["1 reaksi tegak lurus bidang","2 reaksi (H dan V)","3 reaksi (H, V, M)","Tidak ada reaksi"],"answer":0,"explanation":"Rol hanya menahan gaya tegak lurus bidang tumpuan, sehingga hanya 1 reaksi."},
+    {"id":"st-q02","type":"mc","chapter":"Tumpuan","question":"Tumpuan jepit (fixed support) 2D menimbulkan reaksi sebanyak...","options":["1","2","3","4"],"answer":2,"explanation":"Jepit menahan gaya horizontal, gaya vertikal, dan momen, jadi 3 reaksi."},
+    {"id":"st-q03","type":"short","chapter":"Balok","question":"Balok sederhana panjang 4 m dengan beban titik 8 kN tepat di tengah. Berapa momen lentur maksimum (kN·m)?","answerText":"8","accept":["8 kNm","8 kN.m","8 kN m"],"explanation":"$M_{max} = PL/4 = 8 \\times 4 / 4 = 8$ kN·m di tengah bentang."},
+    {"id":"st-q04","type":"mc","chapter":"Balok","question":"Momen lentur maksimum balok sederhana dengan beban terbagi rata w sepanjang L adalah...","options":["$wL^2/4$","$wL^2/8$","$wL/8$","$wL^2/2$"],"answer":1,"explanation":"$M_{max} = wL^2/8$ terletak di tengah bentang."},
+    {"id":"st-q05","type":"short","chapter":"Gesekan","question":"Koefisien gesek statis 0,3 dan gaya normal 200 N. Berapa gaya gesek statis maksimum (N)?","answerText":"60","accept":["60 N"],"explanation":"$f_{s,max} = \\mu_s N = 0{,}3 \\times 200 = 60$ N."},
+    {"id":"st-q06","type":"mc","chapter":"Gaya dalam","question":"Momen lentur mencapai nilai maksimum pada posisi di mana...","options":["gaya lintang V = 0","gaya lintang maksimum","beban terbesar","selalu di tumpuan"],"answer":0,"explanation":"Karena $dM/dx = V$, momen ekstrem terjadi saat gaya lintang nol."},
+    {"id":"st-q07","type":"mc","chapter":"Momen","question":"Teorema Varignon menyatakan bahwa...","options":["momen sebuah gaya sama dengan jumlah momen komponennya","jumlah gaya selalu nol","momen kopel bergantung titik acuan","gaya berbanding terbalik dengan lengan"],"answer":0,"explanation":"Momen gaya terhadap satu titik = jumlah momen komponen-komponennya terhadap titik tersebut."},
+    {"id":"st-q08","type":"short","chapter":"Resultan","question":"Dua gaya 3 N dan 4 N saling tegak lurus. Berapa resultannya (N)?","answerText":"5","accept":["5 N"],"explanation":"Untuk sudut 90 derajat: $R = \\sqrt{3^2+4^2} = 5$ N."},
+    {"id":"st-q09","type":"mc","chapter":"Rangka batang","question":"Pada titik simpul dengan dua batang tak segaris dan tanpa beban luar, gaya kedua batang adalah...","options":["nol","sama besar dan tarik","sama besar dan tekan","tidak dapat ditentukan"],"answer":0,"explanation":"Keduanya batang tanpa gaya (zero-force member) karena tidak ada komponen gaya yang harus diimbangi."},
+    {"id":"st-q10","type":"mc","chapter":"Sifat luas","question":"Jari-jari girasi didefinisikan sebagai...","options":["$k = \\sqrt{I/A}$","$k = I/A$","$k = A/I$","$k = I \\cdot A$"],"answer":0,"explanation":"$k = \\sqrt{I/A}$; satuannya panjang dan dipakai pada rumus tekuk Euler."}
+  ],
+  "formulas": [
+    {"id":"st-f01","name":"Kesetimbangan benda kaku 2D","latex":"\\sum F_x = 0, \\quad \\sum F_y = 0, \\quad \\sum M_O = 0","description":"Tiga persamaan kesetimbangan; memberi maksimum tiga reaksi tak diketahui.","units":"N, N·m"},
+    {"id":"st-f02","name":"Reaksi balok beban titik di tengah","latex":"R_A = R_B = \\frac{P}{2}","description":"Balok sederhana bentang L, beban titik P di tengah.","units":"N"},
+    {"id":"st-f03","name":"Momen maksimum beban titik di tengah","latex":"M_{max} = \\frac{P L}{4}","description":"Terjadi tepat di bawah beban.","units":"N·m"},
+    {"id":"st-f04","name":"Momen maksimum beban terbagi rata","latex":"M_{max} = \\frac{w L^2}{8}","description":"w dalam N/m; resultan beban wL bekerja di tengah.","units":"N·m"},
+    {"id":"st-f05","name":"Gaya gesek statis maksimum","latex":"f_{s,max} = \\mu_s N","description":"Benda mulai bergeser bila gaya dorong melampaui nilai ini.","units":"N"},
+    {"id":"st-f06","name":"Titik berat bidang komposit","latex":"\\bar{x} = \\frac{\\sum A_i x_i}{\\sum A_i}, \\quad \\bar{y} = \\frac{\\sum A_i y_i}{\\sum A_i}","description":"Lubang dihitung dengan luas negatif.","units":"m"},
+    {"id":"st-f07","name":"Momen inersia persegi","latex":"I_x = \\frac{b h^3}{12}, \\quad I_y = \\frac{h b^3}{12}","description":"Terhadap sumbu pusat sejajar sisi b dan h.","units":"m^4"},
+    {"id":"st-f08","name":"Teorema sumbu sejajar (Steiner)","latex":"I = I_c + A d^2","description":"Memindahkan momen inersia dari sumbu pusat ke sumbu sejajar.","units":"m^4"},
+    {"id":"st-f09","name":"Jari-jari girasi","latex":"k = \\sqrt{\\frac{I}{A}}","description":"Dipakai pada rumus tekuk Euler dan stabilitas kolom.","units":"m"}
+  ],
+  "units": [
+    {"quantity":"Gaya","symbol":"F","unit":"N (newton)","note":"1 N = 1 kg·m/s²"},
+    {"quantity":"Momen / kopel","symbol":"M","unit":"N·m","note":"bukan joule"},
+    {"quantity":"Beban terbagi","symbol":"w","unit":"N/m","note":"q atau w sama saja"},
+    {"quantity":"Panjang","symbol":"L","unit":"m"},
+    {"quantity":"Massa","symbol":"m","unit":"kg"},
+    {"quantity":"Momen inersia luas","symbol":"I","unit":"m^4"},
+    {"quantity":"Sudut","symbol":"θ","unit":"rad (atau derajat)","note":"1 rad = 57,3°"},
+    {"quantity":"Koefisien gesek","symbol":"μ","unit":"tanpa satuan"}
+  ],
+  "feynman": [
+    {"id":"st-fe01","concept":"Mengapa momen lentur maksimum terjadi pada posisi gaya lintang nol?","reference":"Gaya lintang V adalah kemiringan diagram momen ($dM/dx = V$). Selama V positif, momen bertambah; setelah V berubah tanda menjadi negatif, momen berkurang. Puncak (maksimum atau minimum) terjadi tepat di titik V melewati nol. Contoh balok sederhana dengan beban titik di tengah: V turun dari +P/2 ke −P/2 tepat di bawah beban, dan di situlah momen mencapai PL/4."},
+    {"id":"st-fe02","concept":"Jelaskan perbedaan tumpuan rol, engsel, dan jepit dengan kata sendiri.","reference":"Rol: hanya menahan gaya tegak lurus bidang, benda masih bisa bergeser sejajar bidang dan berputar. Engsel: menahan gaya pada dua arah (H dan V), tetapi benda masih bisa berputar. Jepit: menahan dua arah gaya sekaligus momen, sehingga ujung batang tidak bisa bergeser maupun berputar. Jumlah reaksi inilah yang menentukan apakah struktur statis tertentu (3 reaksi) atau statis tak tentu."}
+  ],
+  "workedProblems": [
+    {"id":"st-w01","title":"Reaksi & momen balok dengan beban titik","problem":"Balok sederhana AB panjang 6 m ditumpu engsel di A dan rol di B. Beban titik P = 12 kN bekerja 2 m dari A. Hitung reaksi di A dan B serta momen lentur maksimum.","steps":[
+      {"label":"Diketahui","text":"$L = 6$ m, $P = 12$ kN di $x = 2$ m dari A. Tumpuan A = engsel, B = rol."},
+      {"label":"Ditanya","text":"$R_A$, $R_B$, dan $M_{max}$."},
+      {"label":"Rumus","text":"$\\sum M_A = 0$ dan $\\sum M_B = 0$ untuk reaksi; $M(x) = R_A x$ antara A dan titik beban."},
+      {"label":"Substitusi","text":"$\\sum M_A = 0$: $P \\times 2 - R_B \\times 6 = 0 \\Rightarrow R_B = \\dfrac{12 \\times 2}{6} = 4$ kN. $\\sum F_y = 0$: $R_A = 12 - 4 = 8$ kN."},
+      {"label":"Jawaban","text":"$R_A = 8$ kN, $R_B = 4$ kN, $M_{max} = R_A \\times 2 = 16$ kN·m tepat di bawah beban."}],
+      "note":"Periksa: $R_A + R_B = 12$ kN (sama dengan total beban). Momen maksimum selalu di titik gaya lintang berubah tanda."},
+    {"id":"st-w02","title":"Balok dengan beban terbagi rata","problem":"Balok sederhana panjang 5 m memikul beban terbagi rata w = 4 kN/m di seluruh bentang. Hitung reaksi tumpuan dan momen maksimum.","steps":[
+      {"label":"Diketahui","text":"$L = 5$ m, $w = 4$ kN/m merata."},
+      {"label":"Ditanya","text":"Reaksi tumpuan dan $M_{max}$."},
+      {"label":"Rumus","text":"Resultan beban $W = wL$ bekerja di $L/2$; $R_A = R_B = W/2$; $M_{max} = wL^2/8$."},
+      {"label":"Substitusi","text":"$W = 4 \\times 5 = 20$ kN, jadi $R_A = R_B = 10$ kN. $M_{max} = \\dfrac{4 \\times 5^2}{8} = 12{,}5$ kN·m."},
+      {"label":"Jawaban","text":"$R_A = R_B = 10$ kN dan $M_{max} = 12{,}5$ kN·m di tengah bentang."}],
+      "note":"Satuan harus konsisten: kN/m dan m menghasilkan kN dan kN·m."}
+  ]
+}

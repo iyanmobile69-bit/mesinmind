@@ -1,0 +1,92 @@
+{
+  "id": "perpindahan-panas",
+  "name": "Perpindahan Panas",
+  "code": "PP",
+  "description": "Konduksi, konveksi, radiasi, penukar kalor, insulasi, dan bilangan tak berdimensi.",
+  "cards": [
+    {"id":"pp-c01","front":"Sebutkan tiga mekanisme perpindahan panas.","back":"Konduksi (lewat zat padat/fluida diam, tanpa aliran massa), konveksi (konduksi + aliran fluida), radiasi (gelombang elektromagnetik, tidak butuh medium).","tags":["konsep"]},
+    {"id":"pp-c02","front":"Tuliskan Hukum Fourier untuk konduksi satu dimensi.","back":"$q = -k A \\dfrac{dT}{dx}$ (W), dengan k konduktivitas termal (W/m·K). Tanda minus menunjukkan panas mengalir ke suhu rendah.","tags":["rumus"]},
+    {"id":"pp-c03","front":"Bagaimana menghitung tahanan termal dinding datar?","back":"$q = \\dfrac{\\Delta T}{R_{th}}$ dengan $R_{th} = \\dfrac{L}{kA}$ (°C/W). Dinding berlapis: tahanan dijumlahkan seperti hambatan listrik seri.","tags":["rumus"]},
+    {"id":"pp-c04","front":"Berapa tahanan termal dinding silinder (pipa)?","back":"$R_{th} = \\dfrac{\\ln(r_2/r_1)}{2\\pi k L}$, dengan L panjang pipa.","tags":["rumus"]},
+    {"id":"pp-c05","front":"Tuliskan Hukum Newton pendinginan untuk konveksi.","back":"$q = h A (T_s - T_\\infty)$, dengan h koefisien konveksi (W/m²·K), $T_s$ suhu permukaan, $T_\\infty$ suhu fluida jauh.","tags":["rumus"]},
+    {"id":"pp-c06","front":"Apa itu bilangan Nusselt dan hubungannya dengan h?","back":"$Nu = \\dfrac{h L}{k_{fluida}}$; Nu tanpa dimensi yang menyatakan peningkatan perpindahan panas konveksi dibanding konduksi murni. h dihitung setelah Nu diketahui dari korelasi.","tags":["rumus"]},
+    {"id":"pp-c07","front":"Tuliskan Hukum Stefan-Boltzmann untuk radiasi.","back":"$q = \\varepsilon \\sigma A T^4$ untuk benda, dengan $\\sigma = 5{,}67\\times10^{-8}$ W/(m²·K⁴) dan $\\varepsilon$ emisivitas (0-1). Benda hitam: $\\varepsilon = 1$.","tags":["rumus"]},
+    {"id":"pp-c08","front":"Berapa panas neto yang dipancarkan dua permukaan kecil?","back":"$q = \\varepsilon \\sigma A (T_1^4 - T_2^4)$ bila permukaan kecil berada dalam ruang besar bersuhu $T_2$. Suhu harus dalam kelvin.","tags":["rumus"]},
+    {"id":"pp-c09","front":"Apa bunyi Hukum Wien?","back":"Panjang gelombang radiasi maksimum $\\lambda_{max} = \\dfrac{2898}{T}$ (µm bila T dalam K). Benda lebih panas memancarkan gelombang lebih pendek.","tags":["rumus"]},
+    {"id":"pp-c10","front":"Bagaimana menyusun jaringan tahanan termal untuk dinding berlapis dengan konveksi kedua sisi?","back":"$q = \\dfrac{T_{\\infty,1} - T_{\\infty,2}}{\\dfrac{1}{h_1A} + \\sum\\dfrac{L_i}{k_iA} + \\dfrac{1}{h_2A}}$, semua tahanan dijumlahkan seri.","tags":["rumus"]},
+    {"id":"pp-c11","front":"Tuliskan koefisien perpindahan panas menyeluruh U.","back":"$\\dfrac{1}{U} = \\dfrac{1}{h_i} + \\dfrac{L}{k} + \\dfrac{1}{h_o}$ (per satuan luas). Laju panas $q = U A \\Delta T_{menyeluruh}$.","tags":["rumus"]},
+    {"id":"pp-c12","front":"Apa itu efisiensi sirip (fin efficiency)?","back":"$\\eta_{fin} = \\dfrac{q_{aktual}}{q_{maksimum}}$ bila seluruh sirip bersuhu sama dengan pangkal. Nilai tipikal 0,5-0,95; sirip panjang dan tipis lebih efisien per luas.","tags":["konsep"]},
+    {"id":"pp-c13","front":"Apa arti bilangan Prandtl?","back":"$Pr = \\dfrac{\\mu c_p}{k}$, perbandingan difusivitas momentum dan panas. Air ±7, udara ±0,71, oli 100-10000.","tags":["rumus"]},
+    {"id":"pp-c14","front":"Tuliskan korelasi Dittus-Boelter untuk aliran turbulen dalam pipa.","back":"$Nu = 0{,}023\\,Re^{0{,}8}Pr^{n}$ dengan n = 0,4 untuk pemanasan dan 0,3 untuk pendinginan. Berlaku Re > 10.000 dan $L/D > 10$.","tags":["rumus"]},
+    {"id":"pp-c15","front":"Bagaimana konveksi alamiah dianalisis?","back":"Memakai bilangan Grashof $Gr = \\dfrac{g\\beta \\Delta T L^3}{\\nu^2}$ dan Rayleigh $Ra = Gr\\,Pr$. Konveksi alamiah lemah (h ±5-25 W/m²K untuk udara).","tags":["rumus"]},
+    {"id":"pp-c16","front":"Kapan lapisan batas pada pelat datar menjadi turbulen?","back":"Saat $Re_x = \\dfrac{\\rho V x}{\\mu} \\approx 5\\times10^5$. Sebelum itu lapisan batas laminar.","tags":["rumus"]},
+    {"id":"pp-c17","front":"Apa rumus LMTD (beda suhu rata-rata logaritmik)?","back":"$\\Delta T_{lm} = \\dfrac{\\Delta T_1 - \\Delta T_2}{\\ln(\\Delta T_1/\\Delta T_2)}$ dan $q = U A F \\Delta T_{lm}$. Penukar kalor berlawanan arah (counterflow) memberi LMTD lebih besar.","tags":["rumus"]},
+    {"id":"pp-c18","front":"Mengapa penukar kalor counterflow lebih efektif daripada parallel flow?","back":"Pada counterflow, kedua fluida bergerak berlawanan sehingga beda suhu di sepanjang alat lebih merata dan LMTD lebih besar. Pada parallel flow, beda suhu mengecil di ujung keluar sehingga membatasi perpindahan panas.","tags":["konsep"]},
+    {"id":"pp-c19","front":"Apa itu metode NTU-effectiveness?","back":"$NTU = \\dfrac{U A}{C_{min}}$ dan efektivitas $\\varepsilon = \\dfrac{q}{q_{maks}}$ dengan $q_{maks} = C_{min}(T_{h,in} - T_{c,in})$. Dipakai bila suhu keluar belum diketahui.","tags":["rumus"]},
+    {"id":"pp-c20","front":"Apa itu difusivitas termal dan bedanya dengan konduktivitas?","back":"$\\alpha = \\dfrac{k}{\\rho c_p}$ (m²/s) mengukur seberapa cepat perubahan suhu menyebar; k hanya menyatakan kemampuan menghantar panas. Logam: α besar.","tags":["rumus"]},
+    {"id":"pp-c21","front":"Berapa konduktivitas termal beberapa bahan (perkiraan)?","back":"Tembaga ±400, aluminium ±237, baja ±50, stainless ±15, air ±0,6, udara ±0,026 W/(m·K), insulasi glasswool ±0,04.","tags":["data"]},
+    {"id":"pp-c22","front":"Apa beda kondensasi film dan dropwise?","back":"Film: kondensat membentuk lapisan cair menerus, koefisien h lebih rendah. Dropwise: kondensat berbentuk titik-titik, h 5-10 kali lebih tinggi, tetapi sulit dipertahankan karena permukaan cepat basah.","tags":["konsep"]},
+    {"id":"pp-c23","front":"Apa itu critical heat flux pada pendidihan?","back":"Batas di mana gelembung uap bergabung menutupi permukaan sehingga h turun drastis dan suhu dinding melonjak (bisa merusak). Disebut juga titik DNB (departure from nucleate boiling).","tags":["konsep"]},
+    {"id":"pp-c24","front":"Apa itu radius kritis insulasi?","back":"$r_{cr} = \\dfrac{k_{insulasi}}{h_{luar}}$. Menambah tebal insulasi pada pipa kecil dapat menaikkan kehilangan panas sampai radius mencapai $r_{cr}$, setelah itu baru menurun.","tags":["konsep"]},
+    {"id":"pp-c25","front":"Apa itu faktor fouling pada penukar kalor?","back":"Tahanan termal tambahan akibat kerak/kotoran: $R_f$ (m²·K/W). Ditambahkan pada tahanan total sehingga U menurun dan perlu pembersihan berkala.","tags":["konsep"]},
+    {"id":"pp-c26","front":"Bagaimana menuliskan neraca energi pada permukaan yang mengalami konveksi dan radiasi?","back":"$q''_{total} = h(T_s - T_\\infty) + \\varepsilon \\sigma (T_s^4 - T_{sekit}^4)$ per satuan luas, atau digabung sebagai koefisien radiasi $h_{rad} = \\varepsilon \\sigma (T_s^2+T_{sekit}^2)(T_s+T_{sekit})$.","tags":["rumus"]}
+  ],
+  "quizzes": [
+    {"id":"pp-q01","type":"short","chapter":"Konduksi","question":"Dinding dengan k = 0,8 W/m·K, tebal 0,2 m, luas 10 m², beda suhu 20 K. Berapa laju panas yang lewat (W)?","answerText":"800","accept":["800 W"],"explanation":"$q = \\dfrac{kA\\Delta T}{L} = \\dfrac{0{,}8 \\times 10 \\times 20}{0{,}2} = 800$ W."},
+    {"id":"pp-q02","type":"mc","chapter":"Konduksi","question":"Hukum Fourier menyatakan laju konduksi panas sebanding dengan...","options":["gradien suhu dan luas, sebanding konduktivitas","kuadrat suhu","volume benda","tebal dinding saja"],"answer":0,"explanation":"$q = -kA\\,dT/dx$: bergantung k, A, dan gradien suhu."},
+    {"id":"pp-q03","type":"mc","chapter":"Konveksi","question":"Rumus konveksi menurut Newton adalah...","options":["$q = hA(T_s - T_\\infty)$","$q = kA\\Delta T/L$","$q = \\varepsilon\\sigma A T^4$","$q = mc\\Delta T$"],"answer":0,"explanation":"Koefisien konveksi h bergantung sifat fluida dan kecepatan aliran."},
+    {"id":"pp-q04","type":"short","chapter":"Radiasi","question":"Permukaan hitam ($\\varepsilon = 1$) luas 1 m² bersuhu 500 K. Berapa daya pancar totalnya (kW)? ($\\sigma=5{,}67\\times10^{-8}$)","answerText":"3.54","accept":["3,54","3540","3.5"],"explanation":"$q = \\sigma A T^4 = 5{,}67\\times10^{-8} \\times 1 \\times 500^4 = 3544$ W $\\approx 3{,}54$ kW."},
+    {"id":"pp-q05","type":"mc","chapter":"Radiasi","question":"Suhu pada rumus Stefan-Boltzmann harus dinyatakan dalam...","options":["kelvin","celsius","fahrenheit","rankine"],"answer":0,"explanation":"Radiasi sebanding pangkat empat suhu absolut, jadi wajib kelvin."},
+    {"id":"pp-q06","type":"short","chapter":"Tahanan termal","question":"Dua lapisan dinding masing-masing 0,05 °C/W dan 0,10 °C/W dipasang seri. Berapa tahanan totalnya (°C/W)?","answerText":"0.15","accept":["0,15"],"explanation":"Tahanan seri dijumlahkan: 0,05 + 0,10 = 0,15 °C/W (analogi hambatan listrik)."},
+    {"id":"pp-q07","type":"mc","chapter":"Konveksi","question":"Bilangan Nusselt didefinisikan sebagai...","options":["$Nu = hL/k$","$Nu = \\rho VL/\\mu$","$Nu = \\mu c_p/k$","$Nu = g\\beta\\Delta T L^3/\\nu^2$"],"answer":0,"explanation":"Nu menyatakan rasio perpindahan panas konveksi terhadap konduksi fluida diam."},
+    {"id":"pp-q08","type":"mc","chapter":"Penukar kalor","question":"Susunan penukar kalor yang memberi perpindahan panas terbesar untuk luas sama adalah...","options":["counterflow","parallel flow","cross flow satu laluan","semua sama"],"answer":0,"explanation":"Counterflow memiliki LMTD lebih besar karena beda suhu lebih merata."},
+    {"id":"pp-q09","type":"short","chapter":"Konduksi","question":"Berapa tahanan termal dinding 0,1 m dengan k = 0,5 W/m·K dan luas 2 m² (°C/W)?","answerText":"0.1","accept":["0,1"],"explanation":"$R = \\dfrac{L}{kA} = \\dfrac{0{,}1}{0{,}5 \\times 2} = 0{,}1$ °C/W."},
+    {"id":"pp-q10","type":"mc","chapter":"Radiasi","question":"Emisivitas suatu bahan menyatakan...","options":["kemampuan memancarkan radiasi dibanding benda hitam","kemampuan menyerap air","konduktivitas termal","kekasaran permukaan"],"answer":0,"explanation":"Emisivitas 0-1; benda hitam sempurna memiliki ε = 1."}
+  ],
+  "formulas": [
+    {"id":"pp-f01","name":"Hukum Fourier (konduksi)","latex":"q = -k A \\frac{dT}{dx}","description":"Tanda minus: panas mengalir ke suhu lebih rendah.","units":"W"},
+    {"id":"pp-f02","name":"Tahanan termal dinding datar","latex":"R_{th} = \\frac{L}{k A}, \\quad q = \\frac{\\Delta T}{R_{th}}","description":"Lapisan seri: tahanan dijumlahkan.","units":"°C/W"},
+    {"id":"pp-f03","name":"Tahanan termal silinder","latex":"R_{th} = \\frac{\\ln(r_2/r_1)}{2\\pi k L}","description":"Untuk pipa/isolasi silindris.","units":"°C/W"},
+    {"id":"pp-f04","name":"Konveksi Newton","latex":"q = h A (T_s - T_\\infty)","description":"h dari korelasi bilangan tak berdimensi.","units":"W"},
+    {"id":"pp-f05","name":"Radiasi Stefan-Boltzmann","latex":"q = \\varepsilon \\sigma A T^4","description":"T dalam kelvin; σ = 5,67×10⁻⁸ W/(m²·K⁴).","units":"W"},
+    {"id":"pp-f06","name":"Radiasi neto dua permukaan","latex":"q = \\varepsilon \\sigma A (T_1^4 - T_2^4)","description":"Permukaan kecil dalam ruang besar.","units":"W"},
+    {"id":"pp-f07","name":"Koefisien menyeluruh","latex":"\\frac{1}{U} = \\frac{1}{h_i} + \\frac{L}{k} + \\frac{1}{h_o}","description":"Konveksi dalam + konduksi + konveksi luar.","units":"W/(m²·K)"},
+    {"id":"pp-f08","name":"LMTD","latex":"\\Delta T_{lm} = \\frac{\\Delta T_1 - \\Delta T_2}{\\ln(\\Delta T_1/\\Delta T_2)}, \\quad q = U A \\Delta T_{lm}","description":"Beda suhu rata-rata logaritmik penukar kalor.","units":"K"},
+    {"id":"pp-f09","name":"Nusselt & Prandtl","latex":"Nu = \\frac{h L}{k}, \\quad Pr = \\frac{\\mu c_p}{k}","description":"Bilangan tak berdimensi untuk korelasi konveksi.","units":"-"},
+    {"id":"pp-f10","name":"Dittus-Boelter","latex":"Nu = 0{,}023\\,Re^{0{,}8}Pr^{n}","description":"n = 0,4 pemanasan; n = 0,3 pendinginan.","units":"-"},
+    {"id":"pp-f11","name":"Difusivitas termal","latex":"\\alpha = \\frac{k}{\\rho c_p}","description":"Kecepatan penyebaran perubahan suhu.","units":"m^2/s"},
+    {"id":"pp-f12","name":"Radius kritis insulasi","latex":"r_{cr} = \\frac{k_{insulasi}}{h_{luar}}","description":"Insulasi pipa kecil bisa menaikkan kehilangan panas.","units":"m"}
+  ],
+  "units": [
+    {"quantity":"Laju perpindahan panas","symbol":"q","unit":"W (J/s)"},
+    {"quantity":"Fluks panas","symbol":"q''","unit":"W/m^2"},
+    {"quantity":"Konduktivitas termal","symbol":"k","unit":"W/(m·K)","note":"baja ±50, tembaga ±400"},
+    {"quantity":"Koefisien konveksi","symbol":"h","unit":"W/(m²·K)","note":"udara 5-25, air 100-10000"},
+    {"quantity":"Tahanan termal","symbol":"R_th","unit":"°C/W atau K/W"},
+    {"quantity":"Koefisien menyeluruh","symbol":"U","unit":"W/(m²·K)"},
+    {"quantity":"Emisivitas","symbol":"ε","unit":"tanpa satuan","note":"0 sampai 1"},
+    {"quantity":"Konstanta Stefan-Boltzmann","symbol":"σ","unit":"5,67×10⁻⁸ W/(m²·K⁴)"},
+    {"quantity":"Kalor jenis","symbol":"c_p","unit":"J/(kg·K)","note":"air ±4180"},
+    {"quantity":"Difusivitas termal","symbol":"α","unit":"m^2/s"}
+  ],
+  "feynman": [
+    {"id":"pp-fe01","concept":"Mengapa logam terasa lebih dingin daripada kayu pada suhu ruang padahal suhunya sama?","reference":"Suhu keduanya sama dengan suhu ruang, tetapi konduktivitas termal logam jauh lebih besar (tembaga ±400 W/m·K dibanding kayu ±0,15 W/m·K). Saat kulit menyentuh logam, panas dari kulit mengalir cepat ke logam sehingga suhu permukaan kulit turun dan kita merasakan dingin. Pada kayu, panas mengalir lambat sehingga kulit tetap hangat. Jadi yang kita rasakan adalah laju perpindahan panas, bukan suhunya."},
+    {"id":"pp-fe02","concept":"Jelaskan analogi tahanan termal dengan rangkaian listrik.","reference":"Laju perpindahan panas berbanding lurus dengan beda suhu dan berbanding terbalik dengan tahanan, sama seperti arus listrik: $q = \\Delta T/R_{th}$ berkaitan dengan $I = V/R$. Beda suhu berperan sebagai tegangan dan laju panas sebagai arus. Lapisan yang tersusun seri (dinding berlapis) dijumlahkan tahanannya seperti hambatan seri, sedangkan jalur paralel (misalnya melalui bingkai jendela dan kaca) menjumlahkan laju panasnya seperti arus paralel."}
+  ],
+  "workedProblems": [
+    {"id":"pp-w01","title":"Konduksi melalui dinding","problem":"Dinding beton tebal 0,2 m dengan k = 0,8 W/m·K dan luas 10 m² memisahkan udara 30 °C dan 10 °C. Hitung laju panas yang melewati dinding dan fluks panasnya.","steps":[
+      {"label":"Diketahui","text":"$L = 0{,}2$ m, $k = 0{,}8$ W/m·K, $A = 10$ m², $\\Delta T = 20$ K."},
+      {"label":"Ditanya","text":"Laju panas $q$ dan fluks $q''$."},
+      {"label":"Rumus","text":"$q = \\dfrac{k A \\Delta T}{L}$ dan $q'' = \\dfrac{q}{A}$."},
+      {"label":"Substitusi","text":"$q = \\dfrac{0{,}8 \\times 10 \\times 20}{0{,}2} = 800$ W; $q'' = \\dfrac{800}{10} = 80$ W/m²."},
+      {"label":"Jawaban","text":"$q = 800$ W (0,8 kW) dan fluks panas 80 W/m²."}],
+      "note":"Bila ditambah insulasi k = 0,04 W/m·K setebal 0,05 m, tahanannya jauh lebih besar sehingga laju panas turun drastis."},
+    {"id":"pp-w02","title":"Radiasi dari permukaan panas","problem":"Permukaan 1 m² bersuhu 500 K dengan emisivitas 0,8 memancarkan panas ke lingkungan 300 K. Hitung panas neto yang dipancarkan.","steps":[
+      {"label":"Diketahui","text":"$A = 1$ m², $\\varepsilon = 0{,}8$, $T_1 = 500$ K, $T_2 = 300$ K, $\\sigma = 5{,}67\\times10^{-8}$ W/(m²·K⁴)."},
+      {"label":"Ditanya","text":"Panas neto $q$."},
+      {"label":"Rumus","text":"$q = \\varepsilon \\sigma A (T_1^4 - T_2^4)$."},
+      {"label":"Substitusi","text":"$T_1^4 = 6{,}25\\times10^{10}$; $T_2^4 = 8{,}1\\times10^{9}$; selisih $= 5{,}44\\times10^{10}$. $q = 0{,}8 \\times 5{,}67\\times10^{-8} \\times 1 \\times 5{,}44\\times10^{10}$."},
+      {"label":"Jawaban","text":"$q \\approx 2468$ W $\\approx 2{,}47$ kW."}],
+      "note":"Suhu harus dalam kelvin; jika ditulis 500 °C hasilnya akan salah total."}
+  ]
+}

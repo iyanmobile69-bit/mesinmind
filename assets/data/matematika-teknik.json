@@ -1,0 +1,80 @@
+{
+  "id": "matematika-teknik",
+  "name": "Matematika Teknik",
+  "code": "MAT",
+  "description": "Kalkulus, aljabar linear, persamaan diferensial, transformasi, dan metode numerik.",
+  "cards": [
+    {"id":"mt-c01","front":"Tuliskan aturan rantai (chain rule) untuk turunan.","back":"$\\dfrac{d}{dx}f(g(x)) = f'(g(x)) \\cdot g'(x)$. Contoh: $\\dfrac{d}{dx}\\sin(3x^2) = 6x\\cos(3x^2)$.","tags":["rumus"]},
+    {"id":"mt-c02","front":"Tuliskan aturan hasil kali dan hasil bagi pada turunan.","back":"$\\dfrac{d}{dx}(uv) = u'v + uv'$ dan $\\dfrac{d}{dx}\\left(\\dfrac{u}{v}\\right) = \\dfrac{u'v - uv'}{v^2}$.","tags":["rumus"]},
+    {"id":"mt-c03","front":"Apa bunyi teorema fundamental kalkulus?","back":"$\\int_a^b f(x)\\,dx = F(b) - F(a)$ dengan $F' = f$. Turunan dan integral adalah operasi balikan.","tags":["rumus"]},
+    {"id":"mt-c04","front":"Kapan integrasi parsial dipakai dan apa rumusnya?","back":"$\\int u\\,dv = uv - \\int v\\,du$. Dipakai untuk hasil kali fungsi berbeda jenis, mis. $\\int x e^x dx$ atau $\\int x\\sin x\\,dx$.","tags":["rumus"]},
+    {"id":"mt-c05","front":"Berapa turunan $\\ln x$ dan $e^x$?","back":"$\\dfrac{d}{dx}e^x = e^x$ dan $\\dfrac{d}{dx}\\ln x = \\dfrac{1}{x}$ (x > 0). Untuk basis a: $\\dfrac{d}{dx}a^x = a^x \\ln a$.","tags":["rumus"]},
+    {"id":"mt-c06","front":"Kapan aturan L'Hôpital dipakai?","back":"Untuk limit bentuk tak tentu $\\dfrac{0}{0}$ atau $\\dfrac{\\infty}{\\infty}$: $\\lim\\dfrac{f(x)}{g(x)} = \\lim\\dfrac{f'(x)}{g'(x)}$ bila limit kanan ada.","tags":["rumus"]},
+    {"id":"mt-c07","front":"Tuliskan deret Taylor di sekitar titik a.","back":"$f(x) = f(a) + f'(a)(x-a) + \\dfrac{f''(a)}{2!}(x-a)^2 + \\dots$. Untuk a = 0 disebut deret Maclaurin, mis. $e^x = 1 + x + x^2/2! + \\dots$","tags":["rumus"]},
+    {"id":"mt-c08","front":"Bagaimana syarat dua matriks dapat dikalikan?","back":"Jumlah kolom matriks pertama harus sama dengan jumlah baris matriks kedua: $(m \\times n)(n \\times p) = m \\times p$. Perkalian matriks tidak komutatif.","tags":["konsep"]},
+    {"id":"mt-c09","front":"Kapan matriks punya invers dan bagaimana rumusnya untuk 2×2?","back":"Bila determinannya tidak nol. Untuk $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, $A^{-1} = \\dfrac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$.","tags":["rumus"]},
+    {"id":"mt-c10","front":"Bagaimana menyelesaikan sistem persamaan linear Ax = b?","back":"Eliminasi Gauss (atau Gauss-Jordan) dengan operasi baris elementer. Aturan Cramer hanya praktis untuk sistem kecil. Sistem punya solusi tunggal bila $\\det A \\ne 0$.","tags":["metode"]},
+    {"id":"mt-c11","front":"Apa arti eigenvalue dan eigenvector?","back":"Vektor tak nol $\\mathbf{v}$ yang memenuhi $A\\mathbf{v} = \\lambda \\mathbf{v}$; arah vektor tidak berubah, hanya diskalakan oleh $\\lambda$. Dicari dari $\\det(A - \\lambda I) = 0$.","tags":["konsep"]},
+    {"id":"mt-c12","front":"Apa beda dot product dan cross product vektor?","back":"Dot (skalar): $\\mathbf{a}\\cdot\\mathbf{b} = ab\\cos\\theta$; dipakai untuk proyeksi dan uji tegak lurus (hasil 0). Cross (vektor): $|\\mathbf{a}\\times\\mathbf{b}| = ab\\sin\\theta$, arah tegak lurus bidang; dipakai untuk momen dan uji sejajar.","tags":["rumus"]},
+    {"id":"mt-c13","front":"Apa arti gradien, divergensi, dan curl?","back":"Gradien (skalar → vektor): $\\nabla f$ menunjuk arah kenaikan tercepat. Divergensi (vektor → skalar): $\\nabla\\cdot\\mathbf{F}$ mengukur sumber/sink. Curl: $\\nabla\\times\\mathbf{F}$ mengukur rotasi lokal.","tags":["konsep"]},
+    {"id":"mt-c14","front":"Bagaimana menyelesaikan PD orde satu yang dapat dipisahkan?","back":"Pisahkan variabel: $\\dfrac{dy}{dx} = f(x)g(y) \\Rightarrow \\dfrac{dy}{g(y)} = f(x)dx$, lalu integrasikan kedua sisi dan tentukan konstanta dari kondisi awal.","tags":["metode"]},
+    {"id":"mt-c15","front":"Bagaimana menyelesaikan PD linear orde satu?","back":"$\\dfrac{dy}{dx} + P(x)y = Q(x)$ dengan faktor integrasi $\\mu = e^{\\int P dx}$, sehingga $y = \\dfrac{1}{\\mu}\\int \\mu Q\\,dx$.","tags":["rumus"]},
+    {"id":"mt-c16","front":"Bagaimana menyelesaikan PD homogen orde dua dengan koefisien konstan?","back":"$ay'' + by' + cy = 0$ → persamaan karakteristik $ar^2 + br + c = 0$. Akar real berbeda: $y = C_1e^{r_1x} + C_2e^{r_2x}$; akar sama: $y = (C_1 + C_2x)e^{rx}$; akar kompleks $\\alpha \\pm j\\beta$: $y = e^{\\alpha x}(C_1\\cos\\beta x + C_2\\sin\\beta x)$.","tags":["rumus"]},
+    {"id":"mt-c17","front":"Bagaimana menangani PD orde dua tak homogen?","back":"Solusi = solusi homogen + solusi partikular: $y = y_h + y_p$. Untuk RHS polinomial/eksponensial/sinus, pakai metode koefisien tak tentu; untuk RHS umum, gunakan variasi parameter.","tags":["metode"]},
+    {"id":"mt-c18","front":"Apa pasangan transformasi Laplace dasar yang sering dipakai?","back":"$L\\{1\\} = 1/s$; $L\\{e^{at}\\} = \\dfrac{1}{s-a}$; $L\\{\\sin\\omega t\\} = \\dfrac{\\omega}{s^2+\\omega^2}$; $L\\{\\cos\\omega t\\} = \\dfrac{s}{s^2+\\omega^2}$; $L\\{t\\} = 1/s^2$.","tags":["rumus"]},
+    {"id":"mt-c19","front":"Bagaimana mencari invers transformasi Laplace dengan pecahan parsial?","back":"Uraikan $F(s)$ menjadi pecahan sederhana, lalu pakai tabel. Contoh: $\\dfrac{1}{s(s+2)} = \\dfrac{1/2}{s} - \\dfrac{1/2}{s+2}$ sehingga $f(t) = 0{,}5(1 - e^{-2t})$.","tags":["metode"]},
+    {"id":"mt-c20","front":"Apa sifat penting transformasi Laplace untuk turunan?","back":"$L\\{y'\\} = sY(s) - y(0)$ dan $L\\{y''\\} = s^2Y(s) - s\\,y(0) - y'(0)$, sehingga PD berubah menjadi persamaan aljabar.","tags":["rumus"]},
+    {"id":"mt-c21","front":"Apa kegunaan deret Fourier dalam teknik?","back":"Menguraikan fungsi periodik menjadi jumlah sinus dan kosinus, dipakai menganalisis getaran, sinyal, dan beban periodik. Koefisiennya menandakan amplitudo tiap harmonik.","tags":["konsep"]},
+    {"id":"mt-c22","front":"Apa rumus metode Newton-Raphson untuk mencari akar?","back":"$x_{n+1} = x_n - \\dfrac{f(x_n)}{f'(x_n)}$. Konvergen cepat (kuadratik) bila tebakan awal dekat akar dan $f' \\ne 0$.","tags":["metode"]},
+    {"id":"mt-c23","front":"Apa rumus integrasi numerik trapesium dan Simpson 1/3?","back":"Trapesium: $I \\approx \\dfrac{h}{2}\\left[f_0 + 2(f_1+\\dots+f_{n-1}) + f_n\\right]$. Simpson 1/3 (n genap): $I \\approx \\dfrac{h}{3}\\left[f_0 + 4f_{ganjil} + 2f_{genap} + f_n\\right]$.","tags":["rumus"]},
+    {"id":"mt-c24","front":"Bagaimana regresi linear least squares dihitung?","back":"Untuk $y = a + bx$: $b = \\dfrac{n\\sum xy - \\sum x\\sum y}{n\\sum x^2 - (\\sum x)^2}$ dan $a = \\bar{y} - b\\bar{x}$. Mengubah data menjadi garis terbaik meminimalkan jumlah kuadrat simpangan.","tags":["rumus"]},
+    {"id":"mt-c25","front":"Bagaimana interpolasi Lagrange ditulis?","back":"$P(x) = \\sum_{i=0}^{n} y_i \\prod_{j \\ne i}\\dfrac{x - x_j}{x_i - x_j}$. Polinomial derajat n melalui n+1 titik data secara tepat.","tags":["rumus"]},
+    {"id":"mt-c26","front":"Apa syarat titik ekstrem fungsi dua variabel?","back":"Gradien nol: $f_x = 0$ dan $f_y = 0$. Jenisnya ditentukan determinan Hessian: $f_{xx}f_{yy} - f_{xy}^2 > 0$ dan $f_{xx} > 0$ → minimum; $f_{xx} < 0$ → maksimum; bila negatif → titik pelana.","tags":["metode"]}
+  ],
+  "quizzes": [
+    {"id":"mt-q01","type":"short","chapter":"Turunan","question":"Berapa turunan dari $f(x) = 3x^2 + 2x$ pada x = 2?","answerText":"14","accept":["14.0"],"explanation":"$f'(x) = 6x + 2$, sehingga $f'(2) = 14$."},
+    {"id":"mt-q02","type":"mc","chapter":"Integral","question":"Nilai $\\int_0^2 3x^2\\,dx$ adalah...","options":["8","6","12","4"],"answer":0,"explanation":"$\\left[x^3\\right]_0^2 = 8 - 0 = 8$."},
+    {"id":"mt-q03","type":"mc","chapter":"Matriks","question":"Determinan matriks $\\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix}$ adalah...","options":["5","8","11","2"],"answer":0,"explanation":"$ad - bc = 2(4) - 3(1) = 5$."},
+    {"id":"mt-q04","type":"short","chapter":"Vektor","question":"Berapa besar hasil cross product dua vektor satuan yang saling tegak lurus?","answerText":"1","accept":["1.0"],"explanation":"$|a \\times b| = ab\\sin 90^\\circ = 1 \\times 1 \\times 1 = 1$."},
+    {"id":"mt-q05","type":"mc","chapter":"PD","question":"Akar karakteristik PD $y'' + 4y = 0$ adalah...","options":["$\\pm 2j$ (kompleks)","$\\pm 2$ (real)","0 dan -4","1 dan 4"],"answer":0,"explanation":"$r^2 + 4 = 0 \\Rightarrow r = \\pm 2j$, solusi osilasi: $y = C_1\\cos 2x + C_2\\sin 2x$."},
+    {"id":"mt-q06","type":"short","chapter":"Laplace","question":"Berapa $L\\{e^{3t}\\}$ dievaluasi pada s = 5?","answerText":"0.5","accept":["0,5"],"explanation":"$L\\{e^{3t}\\} = \\dfrac{1}{s-3}$, pada s = 5 hasilnya $1/2 = 0{,}5$."},
+    {"id":"mt-q07","type":"mc","chapter":"Numerik","question":"Metode Newton-Raphson memakai rumus iterasi...","options":["$x_{n+1} = x_n - f(x_n)/f'(x_n)$","$x_{n+1} = x_n + f(x_n)$","$x_{n+1} = (x_n + a/x_n)$","$x_{n+1} = x_n^2$"],"answer":0,"explanation":"Metode ini memakai garis singgung untuk mendekati akar."},
+    {"id":"mt-q08","type":"mc","chapter":"Kalkulus","question":"Gradien fungsi f menunjuk arah...","options":["kenaikan tercepat","penurunan tercepat","tegak lurus permukaan","rotasi lokal"],"answer":0,"explanation":"$\\nabla f$ menunjuk arah kenaikan tercepat dengan besar laju perubahan maksimum."},
+    {"id":"mt-q09","type":"short","chapter":"Turunan","question":"Berapa turunan dari $\\sin(2x)$ pada x = 0?","answerText":"2","accept":["2.0"],"explanation":"$\\dfrac{d}{dx}\\sin 2x = 2\\cos 2x$, pada x = 0 hasilnya 2."},
+    {"id":"mt-q10","type":"mc","chapter":"Aljabar","question":"Sistem persamaan linear memiliki solusi tunggal bila...","options":["determinan matriks koefisien tidak nol","determinan nol","jumlah baris lebih dari kolom","semua elemen positif"],"answer":0,"explanation":"det A ≠ 0 berarti kolom-kolomnya bebas linear sehingga A dapat dibalik."}
+  ],
+  "formulas": [
+    {"id":"mt-f01","name":"Aturan rantai","latex":"\\frac{d}{dx}f(g(x)) = f'(g(x))\\,g'(x)","description":"Dasar penurunan fungsi komposit.","units":"-"},
+    {"id":"mt-f02","name":"Integrasi parsial","latex":"\\int u\\,dv = uv - \\int v\\,du","description":"Untuk hasil kali fungsi berbeda jenis.","units":"-"},
+    {"id":"mt-f03","name":"Deret Taylor","latex":"f(x) = \\sum_{n=0}^{\\infty} \\frac{f^{(n)}(a)}{n!}(x-a)^n","description":"Maclaurin bila a = 0.","units":"-"},
+    {"id":"mt-f04","name":"Invers matriks 2×2","latex":"A^{-1} = \\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}","description":"Berlaku bila determinan ≠ 0.","units":"-"},
+    {"id":"mt-f05","name":"Eigenvalue","latex":"\\det(A - \\lambda I) = 0","description":"Persamaan karakteristik.","units":"-"},
+    {"id":"mt-f06","name":"Dot & cross product","latex":"a \\cdot b = ab\\cos\\theta, \\quad |a \\times b| = ab\\sin\\theta","description":"Skalar vs vektor.","units":"-"},
+    {"id":"mt-f07","name":"Faktor integrasi PD orde 1","latex":"\\mu = e^{\\int P\\,dx}, \\quad y = \\frac{1}{\\mu}\\int \\mu Q\\,dx","description":"Untuk y' + P y = Q.","units":"-"},
+    {"id":"mt-f08","name":"PD orde 2 homogen","latex":"ar^2 + br + c = 0","description":"Persamaan karakteristik; akar menentukan bentuk solusi.","units":"-"},
+    {"id":"mt-f09","name":"Transformasi Laplace turunan","latex":"L\\{y''\\} = s^2Y - sy(0) - y'(0)","description":"Mengubah PD menjadi aljabar.","units":"-"},
+    {"id":"mt-f10","name":"Newton-Raphson","latex":"x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}","description":"Konvergensi kuadratik.","units":"-"},
+    {"id":"mt-f11","name":"Trapesium","latex":"I \\approx \\frac{h}{2}\\left[f_0 + 2\\sum f_i + f_n\\right]","description":"Integrasi numerik orde 2.","units":"-"},
+    {"id":"mt-f12","name":"Regresi linear","latex":"b = \\frac{n\\sum xy - \\sum x \\sum y}{n\\sum x^2 - (\\sum x)^2}","description":"a = ȳ - b x̄.","units":"-"}
+  ],
+  "units": [
+    {"quantity":"Sudut","symbol":"θ","unit":"rad","note":"1 rad = 57,3°"},
+    {"quantity":"Fungsi trigonometri","symbol":"sin, cos","unit":"input radian pada kalkulator mode rad"},
+    {"quantity":"Frekuensi sudut","symbol":"ω","unit":"rad/s"},
+    {"quantity":"Konstanta gas","symbol":"R","unit":"8,314 J/(mol·K)"},
+    {"quantity":"Basis logaritma natural","symbol":"e","unit":"2,71828","note":"ln = log basis e"}
+  ],
+  "feynman": [
+    {"id":"mt-fe01","concept":"Mengapa turunan dan integral dianggap saling membalik?","reference":"Turunan mengukur laju perubahan (kemiringan), sedangkan integral menjumlahkan perubahan kecil menjadi total (luas). Jika kamu menjumlahkan seluruh perubahan kecil suatu besaran sepanjang interval, hasilnya adalah selisih nilai besaran itu di ujung interval. Itulah teorema fundamental kalkulus: $\\int_a^b f' = f(b) - f(a)$. Contoh fisik: integral percepatan (laju perubahan kecepatan) menghasilkan perubahan kecepatan, dan turunan posisi menghasilkan kecepatan."},
+    {"id":"mt-fe02","concept":"Jelaskan dengan kata sendiri arti eigenvalue pada masalah getaran.","reference":"Pada sistem getaran, persamaan gerak dapat ditulis sebagai masalah eigenvalue $K\\phi = \\omega^2 M \\phi$. Nilai eigenvalue ($\\omega^2$) adalah kuadrat frekuensi natural, sedangkan eigenvector ($\\phi$) adalah mode shape, yaitu bentuk deformasi khas pada frekuensi tersebut. Artinya eigenvalue memberi tahu pada frekuensi berapa sistem 'senang' bergetar, dan eigenvector memberi tahu bagaimana bentuk getarnya. Karena itu analisis eigen penting untuk menghindari resonansi."}
+  ],
+  "workedProblems": [
+    {"id":"mt-w01","title":"Menyelesaikan PD orde dua homogen","problem":"Selesaikan $y'' + 5y' + 6y = 0$ dengan kondisi awal $y(0) = 2$ dan $y'(0) = -5$.","steps":[
+      {"label":"Diketahui","text":"PD linear homogen orde dua dengan koefisien konstan: $y'' + 5y' + 6y = 0$; $y(0)=2$, $y'(0)=-5$."},
+      {"label":"Ditanya","text":"Solusi khusus $y(x)$."},
+      {"label":"Rumus","text":"Persamaan karakteristik $r^2 + 5r + 6 = 0$; solusi $y = C_1e^{r_1x} + C_2e^{r_2x}$."},
+      {"label":"Substitusi","text":"$(r+2)(r+3) = 0 \\Rightarrow r_1 = -2$, $r_2 = -3$. Jadi $y = C_1e^{-2x} + C_2e^{-3x}$. Dari $y(0)=2$: $C_1 + C_2 = 2$. Turunan: $y' = -2C_1e^{-2x} - 3C_2e^{-3x}$, sehingga $-2C_1 - 3C_2 = -5$."},
+      {"label":"Jawaban","text":"Dari kedua persamaan: $C_1 = 1$ dan $C_2 = 1$, sehingga $y = e^{-2x} + e^{-3x}$."}],
+      "note":"Periksa: $y(0) = 2$ dan $y'(0) = -2 - 3 = -5$ sesuai kondisi awal."}
+  ]
+}

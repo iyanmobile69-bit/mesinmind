@@ -1,0 +1,90 @@
+{
+  "id": "elemen-mesin",
+  "name": "Elemen Mesin",
+  "code": "EM",
+  "description": "Baut, pasak, roda gigi, sabuk, rantai, bantalan, poros, pegas, rem, dan kelelahan.",
+  "cards": [
+    {"id":"em-c01","front":"Mengapa baut perlu gaya pramuat (preload)?","back":"Pramuat membuat sambungan tetap rapat, mencegah baut lepas akibat getaran, dan menahan beban berubah melalui sambungan sehingga baut tidak lelah. Tipikal pramuat 60-75% beban luluh baut.","tags":["konsep"]},
+    {"id":"em-c02","front":"Berapa luas inti baut (tensile stress area)?","back":"$A_t \\approx \\dfrac{\\pi}{4}\\left(d - \\dfrac{0{,}9743}{n}\\right)^2$ dengan d diameter nominal dan n jumlah ulir per inci; dalam satuan metrik sering didekati $A_t \\approx 0{,}78 \\dfrac{\\pi d^2}{4}$.","tags":["rumus"]},
+    {"id":"em-c03","front":"Bagaimana tegangan pada pasak (key) dihitung?","back":"Geser: $\\tau = \\dfrac{2T}{d w L}$; tekan (bearing): $\\sigma_c = \\dfrac{4T}{d h L}$ dengan w lebar, h tinggi pasak, L panjang.","tags":["rumus"]},
+    {"id":"em-c04","front":"Apa fungsi spline dibanding pasak?","back":"Spline memindahkan torsi lebih besar dengan beberapa gigi terintegrasi pada poros, sehingga beban terbagi rata, lebih tahan beban bolak-balik, dan memungkinkan geseran aksial (mis. kopling geser).","tags":["konsep"]},
+    {"id":"em-c05","front":"Apa rumus rasio transmisi roda gigi?","back":"$i = \\dfrac{n_1}{n_2} = \\dfrac{d_2}{d_1} = \\dfrac{z_2}{z_1}$, dengan z jumlah gigi. Untuk reduksi, roda gigi besar menjadi output.","tags":["rumus"]},
+    {"id":"em-c06","front":"Apa itu modul roda gigi?","back":"$m = \\dfrac{d}{z}$ (mm), dengan d diameter pitch. Dua gigi hanya bisa berkait bila modul (atau diametral pitch) sama.","tags":["rumus"]},
+    {"id":"em-c07","front":"Berapa gaya tangensial pada roda gigi?","back":"$F_t = \\dfrac{2T}{d}$ (N), dengan T torsi dan d diameter pitch. Gaya radial $F_r = F_t \\tan\\phi$ dengan $\\phi$ sudut tekanan (umumnya 20°).","tags":["rumus"]},
+    {"id":"em-c08","front":"Berapa panjang sabuk terbuka (open belt)?","back":"$L \\approx 2C + \\dfrac{\\pi}{2}(D_1 + D_2) + \\dfrac{(D_2 - D_1)^2}{4C}$, dengan C jarak pusat kedua puli.","tags":["rumus"]},
+    {"id":"em-c09","front":"Bagaimana rasio kecepatan pada transmisi sabuk?","back":"$\\dfrac{n_1}{n_2} = \\dfrac{D_2}{D_1}$ (kebalikan diameter). Slip menurunkan rasio nyata sekitar 1-2%.","tags":["rumus"]},
+    {"id":"em-c10","front":"Apa kelebihan sabuk dibanding rantai dan roda gigi?","back":"Sabuk murah, halus, meredam getaran dan kejutan, tidak perlu pelumasan, serta slip melindungi mesin dari beban lebih. Kekurangannya: rasio tidak tepat, umur lebih pendek, butuh ruang lebih besar.","tags":["konsep"]},
+    {"id":"em-c11","front":"Tuliskan rumus umur bantalan L10.","back":"$L_{10} = \\left(\\dfrac{C}{P}\\right)^p \\times 10^6$ putaran, dengan C kapasitas dinamis, P beban ekivalen, p = 3 (bola) atau 10/3 (rol).","tags":["rumus"]},
+    {"id":"em-c12","front":"Berapa beban ekivalen dinamis bantalan?","back":"$P = X F_r + Y F_a$, dengan X, Y faktor dari katalog bergantung rasio $F_a/F_r$ dan jenis bantalan.","tags":["rumus"]},
+    {"id":"em-c13","front":"Bagaimana poros didesain terhadap torsi dan momen lentur gabungan?","back":"Teori tegangan geser maksimum: $\\tau_{max} = \\dfrac{16}{\\pi d^3}\\sqrt{M^2 + T^2}$, sehingga $d = \\sqrt[3]{\\dfrac{16\\sqrt{M^2+T^2}}{\\pi \\tau_{izin}}}$.","tags":["rumus"]},
+    {"id":"em-c14","front":"Berapa konstanta pegas helical (compression spring)?","back":"$k = \\dfrac{G d^4}{8 D^3 n}$ (N/mm), dengan d diameter kawat, D diameter rata-rata lilitan, n jumlah lilitan aktif.","tags":["rumus"]},
+    {"id":"em-c15","front":"Berapa tegangan geser pada kawat pegas?","back":"$\\tau = K_w \\dfrac{8 F D}{\\pi d^3}$, dengan $K_w$ faktor Wahl yang memperhitungkan efek lengkungan (1,1-1,4).","tags":["rumus"]},
+    {"id":"em-c16","front":"Apa rumus torsi rem blok dan rem cakram?","back":"Blok: $T = \\mu N r$. Cakram: $T = \\mu F r_{efektif}$ dengan $r_{efektif}$ jari-jari efektif lapisan gesek (biasanya $r_{rata}$).","tags":["rumus"]},
+    {"id":"em-c17","front":"Kapan ulir bersifat self-locking?","back":"Bila $\\mu \\ge \\tan\\lambda$, dengan $\\lambda$ sudut helix ulir. Sebagian besar ulir standar bersifat self-locking sehingga tidak lepas sendiri.","tags":["konsep"]},
+    {"id":"em-c18","front":"Apa hubungan daya, torsi, dan putaran?","back":"$P = T\\omega = \\dfrac{2\\pi n T}{60}$ (W bila T dalam N·m dan n dalam rpm). Sebaliknya $T = \\dfrac{9550 P}{n}$ untuk P dalam kW.","tags":["rumus"]},
+    {"id":"em-c19","front":"Apa itu batas ketahanan (endurance limit) pada kelelahan?","back":"Tegangan amplitudo di bawahnya komponen sanggup menahan putaran tak terhingga (untuk baja $S_e \\approx 0{,}5 S_u$ untuk bending, dikoreksi faktor permukaan, ukuran, dan keandalan).","tags":["konsep"]},
+    {"id":"em-c20","front":"Bagaimana kurva S-N dipakai?","back":"Sumbu y tegangan amplitudo, sumbu x jumlah siklus (log). Di bawah 10³ siklus = kuasi-statis, 10³-10⁶ = umur terbatas, di atas 10⁶ (baja) = daerah tak terbatas.","tags":["konsep"]},
+    {"id":"em-c21","front":"Apa pengaruh konsentrasi tegangan pada kelelahan?","back":"Menurunkan batas ketahanan: $S_e' = \\dfrac{S_e}{K_f}$, dengan $K_f$ faktor konsentrasi tegangan lelah (lebih kecil dari $K_t$ teoritis karena kepekaan takik bahan).","tags":["rumus"]},
+    {"id":"em-c22","front":"Berapa jumlah gigi minimum untuk menghindari undercut pada roda gigi?","back":"Sekitar 17 gigi untuk sudut tekanan 20° dengan gigi standar (full depth). Lebih sedikit gigi perlu koreksi profil atau profil stub.","tags":["data"]},
+    {"id":"em-c23","front":"Apa fungsi kopling dan apa jenisnya?","back":"Menghubungkan dua poros untuk meneruskan torsi. Jenis: kopling kaku (rigid), fleksibel (elastomer, gear, chain), dan kopling lepas (clutch) yang bisa diputus saat beroperasi.","tags":["konsep"]},
+    {"id":"em-c24","front":"Bagaimana memilih bantalan bola vs bantalan rol?","back":"Bola: untuk beban radial/aksial sedang, putaran tinggi, gesekan rendah. Rol (silinder/taper): kapasitas beban lebih besar, kaku, cocok untuk beban berat atau kejut; tapered roller menahan kombinasi radial dan aksial.","tags":["konsep"]},
+    {"id":"em-c25","front":"Apa itu faktor keamanan pada poros dan bagaimana tipikalnya?","back":"$SF = \\dfrac{S_y}{\\sigma_{ekivalen}}$ atau berbasis tegangan geser. Tipikal 2-3 untuk poros mesin dengan beban ringan, 4-6 bila beban kejut atau getaran.","tags":["konsep"]},
+    {"id":"em-c26","front":"Apa itu torsi pengencangan baut (tightening torque)?","back":"$T = K F_i d$, dengan $F_i$ gaya pramuat, d diameter nominal, K koefisien torsi (±0,2 untuk baja kering, 0,15-0,18 untuk dilumasi).","tags":["rumus"]}
+  ],
+  "quizzes": [
+    {"id":"em-q01","type":"short","chapter":"Daya & torsi","question":"Motor 15 kW berputar 1450 rpm. Berapa torsi keluarannya (N·m)?","answerText":"98.8","accept":["98,8","99","95.5"],"explanation":"$T = \\dfrac{9550 P}{n} = \\dfrac{9550 \\times 15}{1450} = 98{,}8$ N·m."},
+    {"id":"em-q02","type":"mc","chapter":"Roda gigi","question":"Rasio transmisi pasangan roda gigi dengan z1 = 20 dan z2 = 60 adalah...","options":["3 : 1 (reduksi)","1 : 3 (percepatan)","2 : 1","1 : 1"],"answer":0,"explanation":"$i = z_2/z_1 = 3$, putaran keluar menjadi 1/3 putaran masuk."},
+    {"id":"em-q03","type":"mc","chapter":"Roda gigi","question":"Dua roda gigi dapat berkait dengan benar bila...","options":["modulnya sama","jumlah giginya sama","diameternya sama","lebar giginya berbeda"],"answer":0,"explanation":"Modul m = d/z harus sama agar jarak bagi gigi sesuai."},
+    {"id":"em-q04","type":"short","chapter":"Bantalan","question":"Bantalan dengan C = 30 kN dan beban ekivalen 5 kN (bantalan bola, p = 3). Berapa umur L10 dalam juta putaran?","answerText":"216","accept":["216 juta","216e6"],"explanation":"$L_{10} = (C/P)^3 \\times 10^6 = 6^3 \\times 10^6 = 216 \\times 10^6$ putaran."},
+    {"id":"em-q05","type":"mc","chapter":"Bantalan","question":"Beban ekivalen dinamis bantalan dihitung dengan...","options":["$P = X F_r + Y F_a$","$P = F_r + F_a$","$P = F_r F_a$","$P = \\sqrt{F_r F_a}$"],"answer":0,"explanation":"X dan Y diambil dari katalog sesuai rasio beban aksial terhadap radial."},
+    {"id":"em-q06","type":"short","chapter":"Poros","question":"Poros pejal diameter 30 mm menerima torsi 98,8 N·m. Berapa tegangan geser maksimumnya (MPa)?","answerText":"18.6","accept":["18,6","19"],"explanation":"$\\tau = \\dfrac{16T}{\\pi d^3} = \\dfrac{16 \\times 98{,}8 \\times 10^3}{\\pi \\times 30^3} \\approx 18{,}6$ MPa."},
+    {"id":"em-q07","type":"mc","chapter":"Pasak","question":"Tegangan geser pada pasak dihitung dengan...","options":["$\\tau = 2T/(d w L)$","$\\tau = T/(d w L)$","$\\tau = 4T/(d h L)$","$\\tau = T/J$"],"answer":0,"explanation":"Gaya tangensial $F = 2T/d$ bekerja pada luas geser $wL$."},
+    {"id":"em-q08","type":"mc","chapter":"Sabuk","question":"Kelebihan transmisi sabuk dibanding roda gigi adalah...","options":["meredam kejutan dan melindungi beban lebih","rasio putaran sangat tepat","daya besar pada poros berdekatan","tidak ada slip"],"answer":0,"explanation":"Slip dan elastisitas sabuk meredam kejutan, tetapi rasio putaran tidak persis."},
+    {"id":"em-q09","type":"short","chapter":"Pegas","question":"Pegas helical dengan G = 79.000 MPa, d = 2 mm, D = 20 mm, n = 10 lilitan. Berapa konstanta pegasnya (N/mm)?","answerText":"1.58","accept":["1,58","1.6"],"explanation":"$k = \\dfrac{Gd^4}{8D^3n} = \\dfrac{79\\,000 \\times 16}{8 \\times 8000 \\times 10} = 1{,}58$ N/mm."},
+    {"id":"em-q10","type":"mc","chapter":"Kelelahan","question":"Batas ketahanan (endurance limit) adalah tegangan amplitudo di mana...","options":["komponen tahan terhadap jumlah siklus tak terhingga","komponen langsung patah","terjadi deformasi plastis","tegangan sama dengan kekuatan tarik"],"answer":0,"explanation":"Untuk baja, kurva S-N mendatar setelah ±10⁶ siklus."}
+  ],
+  "formulas": [
+    {"id":"em-f01","name":"Daya, torsi, putaran","latex":"P = T\\omega = \\frac{2\\pi n T}{60}","description":"T dalam N·m, n dalam rpm. T = 9550 P/n untuk P dalam kW.","units":"W"},
+    {"id":"em-f02","name":"Rasio roda gigi","latex":"i = \\frac{n_1}{n_2} = \\frac{z_2}{z_1} = \\frac{d_2}{d_1}","description":"Modul kedua gigi harus sama.","units":"-"},
+    {"id":"em-f03","name":"Modul roda gigi","latex":"m = \\frac{d}{z}","description":"diameter pitch dibagi jumlah gigi.","units":"mm"},
+    {"id":"em-f04","name":"Gaya tangensial gigi","latex":"F_t = \\frac{2T}{d}","description":"Gaya radial Fr = Ft tan φ.","units":"N"},
+    {"id":"em-f05","name":"Umur bantalan L10","latex":"L_{10} = \\left(\\frac{C}{P}\\right)^p \\times 10^6","description":"p = 3 (bola), 10/3 (rol).","units":"putaran"},
+    {"id":"em-f06","name":"Beban ekivalen bantalan","latex":"P = X F_r + Y F_a","description":"X, Y dari katalog bantalan.","units":"N"},
+    {"id":"em-f07","name":"Poros: torsi + lentur","latex":"\\tau_{max} = \\frac{16}{\\pi d^3}\\sqrt{M^2 + T^2}","description":"Teori tegangan geser maksimum.","units":"Pa"},
+    {"id":"em-f08","name":"Konstanta pegas helical","latex":"k = \\frac{G d^4}{8 D^3 n}","description":"d kawat, D diameter lilitan rata-rata.","units":"N/mm"},
+    {"id":"em-f09","name":"Tegangan geser pegas","latex":"\\tau = K_w \\frac{8 F D}{\\pi d^3}","description":"Kw faktor Wahl.","units":"Pa"},
+    {"id":"em-f10","name":"Torsi pengencangan baut","latex":"T = K F_i d","description":"K ±0,2 baja kering.","units":"N·m"},
+    {"id":"em-f11","name":"Panjang sabuk terbuka","latex":"L \\approx 2C + \\frac{\\pi}{2}(D_1 + D_2) + \\frac{(D_2 - D_1)^2}{4C}","description":"C jarak pusat puli.","units":"mm"}
+  ],
+  "units": [
+    {"quantity":"Torsi","symbol":"T","unit":"N·m"},
+    {"quantity":"Daya","symbol":"P","unit":"W atau kW"},
+    {"quantity":"Putaran","symbol":"n","unit":"rpm","note":"1 rpm = 0,1047 rad/s"},
+    {"quantity":"Tegangan","symbol":"σ, τ","unit":"MPa"},
+    {"quantity":"Beban bantalan","symbol":"C, P","unit":"N atau kN"},
+    {"quantity":"Umur bantalan","symbol":"L10","unit":"juta putaran"},
+    {"quantity":"Modul gigi","symbol":"m","unit":"mm"},
+    {"quantity":"Konstanta pegas","symbol":"k","unit":"N/mm"},
+    {"quantity":"Koefisien gesek","symbol":"μ","unit":"tanpa satuan"}
+  ],
+  "feynman": [
+    {"id":"em-fe01","concept":"Mengapa umur bantalan sangat sensitif terhadap kenaikan beban?","reference":"Rumus umur $L_{10} = (C/P)^p \\times 10^6$ memakai pangkat 3 untuk bantalan bola dan 10/3 untuk bantalan rol. Artinya beban dua kali lipat menurunkan umur menjadi 1/8 (bola). Penyebabnya adalah tegangan kontak Hertz yang sebanding dengan akar beban; tegangan kontak sedikit lebih tinggi mempercepat kelelahan permukaan (spalling) secara sangat cepat. Karena itu sedikit kelebihan beban, kesalahan pemasangan, atau beban kejut bisa sangat memendekkan umur bantalan."},
+    {"id":"em-fe02","concept":"Jelaskan dengan kata sendiri mengapa baut pada sambungan yang bergetar bisa lepas sendiri.","reference":"Getaran menyebabkan gerak relatif mikroskopis antara ulir baut dan mur, sehingga gesekan penahan berkurang dan baut berputar sedikit demi sedikit ke arah longgar. Selain itu, beban bolak-balik membuat pramuat berkurang (relaksasi) sehingga sambungan kehilangan tekanan. Pencegahannya: pramuat yang cukup, mur pengunci (nylon insert), ring pegas, thread-locking, atau baut dengan ulir halus yang lebih tahan getaran."}
+  ],
+  "workedProblems": [
+    {"id":"em-w01","title":"Torsi dan tegangan poros","problem":"Motor listrik 15 kW berputar 1450 rpm dihubungkan ke poros pejal diameter 30 mm. Hitung torsi yang diteruskan dan tegangan geser maksimum pada poros.","steps":[
+      {"label":"Diketahui","text":"$P = 15$ kW, $n = 1450$ rpm, $d = 30$ mm."},
+      {"label":"Ditanya","text":"$T$ dan $\\tau_{max}$."},
+      {"label":"Rumus","text":"$T = \\dfrac{9550 P}{n}$; $\\tau_{max} = \\dfrac{16 T}{\\pi d^3}$."},
+      {"label":"Substitusi","text":"$T = \\dfrac{9550 \\times 15}{1450} = 98{,}8$ N·m. $\\tau = \\dfrac{16 \\times 98\\,800}{\\pi \\times 30^3} = \\dfrac{1\\,580\\,800}{84\\,823}$."},
+      {"label":"Jawaban","text":"$T \\approx 98{,}8$ N·m dan $\\tau_{max} \\approx 18{,}6$ MPa."}],
+      "note":"Bila bahan poros S45C dengan $\\tau_{izin} \\approx 60$ MPa, poros aman dengan faktor keamanan ±3."},
+    {"id":"em-w02","title":"Umur bantalan","problem":"Bantalan bola memiliki kapasitas dinamis C = 30 kN dan memikul beban ekivalen 5 kN pada 1000 rpm. Hitung umur L10 dalam juta putaran dan dalam jam kerja.","steps":[
+      {"label":"Diketahui","text":"$C = 30$ kN, $P = 5$ kN, $p = 3$, $n = 1000$ rpm."},
+      {"label":"Ditanya","text":"$L_{10}$ (juta putaran) dan umur dalam jam."},
+      {"label":"Rumus","text":"$L_{10} = \\left(\\dfrac{C}{P}\\right)^p \\times 10^6$ putaran; jam kerja $= \\dfrac{L_{10}}{60 n}$."},
+      {"label":"Substitusi","text":"$L_{10} = (6)^3 \\times 10^6 = 216 \\times 10^6$ putaran. Jam $= \\dfrac{216 \\times 10^6}{60 \\times 1000} = 3600$ jam."},
+      {"label":"Jawaban","text":"Umur nominal 216 juta putaran atau ±3600 jam operasi pada 1000 rpm."}],
+      "note":"L10 berarti 10% bantalan dalam kelompok yang sama diperkirakan gagal pada umur tersebut."}
+  ]
+}

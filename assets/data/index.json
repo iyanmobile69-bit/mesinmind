@@ -1,0 +1,19 @@
+{
+  "_keterangan": "Daftar file materi. Untuk menambah mata kuliah: buat file JSON baru di folder ini, lalu tambahkan nama filenya di array 'subjects' di bawah.",
+  "version": 1,
+  "subjects": [
+    { "file": "statika.json" },
+    { "file": "dinamika.json" },
+    { "file": "mekanika-bahan.json" },
+    { "file": "termodinamika.json" },
+    { "file": "mekanika-fluida.json" },
+    { "file": "perpindahan-panas.json" },
+    { "file": "elemen-mesin.json" },
+    { "file": "ilmu-bahan.json" },
+    { "file": "manufaktur.json" },
+    { "file": "getaran.json" },
+    { "file": "kontrol.json" },
+    { "file": "gambar-teknik.json" },
+    { "file": "matematika-teknik.json" }
+  ]
+}

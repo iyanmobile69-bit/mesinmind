@@ -1,0 +1,89 @@
+{
+  "id": "getaran",
+  "name": "Getaran Mekanik",
+  "code": "GET",
+  "description": "Getaran bebas dan paksa, redaman, resonansi, isolasi getaran, dan kecepatan kritis poros.",
+  "cards": [
+    {"id":"gt-c01","front":"Apa yang dimaksud derajat kebebasan (DOF)?","back":"Jumlah koordinat bebas yang diperlukan untuk menentukan posisi sistem. SDOF = satu massa bergerak satu arah; sistem kontinu (balok, poros) punya tak hingga DOF sehingga didekati dengan mode.","tags":["konsep"]},
+    {"id":"gt-c02","front":"Tuliskan bentuk umum gerak harmonik.","back":"$x(t) = X \\sin(\\omega t + \\phi)$, dengan X amplitudo, $\\omega = 2\\pi f$ frekuensi sudut (rad/s), dan $\\phi$ fase. Periode $T = 1/f = 2\\pi/\\omega$.","tags":["rumus"]},
+    {"id":"gt-c03","front":"Berapa frekuensi natural sistem SDOF tanpa redaman?","back":"$\\omega_n = \\sqrt{\\dfrac{k}{m}}$ (rad/s) atau $f_n = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}$ (Hz).","tags":["rumus"]},
+    {"id":"gt-c04","front":"Bagaimana konstanta pegas gabungan pada susunan seri dan paralel?","back":"Paralel (dua pegas menopang beban yang sama): $k_{eq} = k_1 + k_2$. Seri: $\\dfrac{1}{k_{eq}} = \\dfrac{1}{k_1} + \\dfrac{1}{k_2}$.","tags":["rumus"]},
+    {"id":"gt-c05","front":"Apa itu rasio redaman?","back":"$\\zeta = \\dfrac{c}{c_c}$ dengan $c_c = 2\\sqrt{k m} = 2 m \\omega_n$ (redaman kritis). Menentukan seberapa cepat getaran meredam.","tags":["rumus"]},
+    {"id":"gt-c06","front":"Sebutkan tiga kasus redaman pada sistem SDOF.","back":"$\\zeta < 1$ underdamped (berosilasi lalu meredam), $\\zeta = 1$ kritis (kembali tercepat tanpa osilasi), $\\zeta > 1$ overdamped (kembali lambat tanpa osilasi).","tags":["konsep"]},
+    {"id":"gt-c07","front":"Berapa frekuensi getaran teredam?","back":"$\\omega_d = \\omega_n\\sqrt{1 - \\zeta^2}$ (rad/s). Untuk $\\zeta$ kecil, $\\omega_d \\approx \\omega_n$.","tags":["rumus"]},
+    {"id":"gt-c08","front":"Apa itu logarithmic decrement?","back":"$\\delta = \\ln\\dfrac{x_1}{x_{n+1}} = \\dfrac{2\\pi \\zeta}{\\sqrt{1-\\zeta^2}}$. Untuk $\\zeta$ kecil: $\\zeta \\approx \\dfrac{\\delta}{2\\pi}$. Dipakai menaksir redaman dari rekaman getaran.","tags":["rumus"]},
+    {"id":"gt-c09","front":"Berapa amplitudo getaran paksa harmonik SDOF?","back":"$X = \\dfrac{F_0/k}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}$, dengan $r = \\dfrac{\\omega}{\\omega_n}$ rasio frekuensi dan $F_0$ amplitudo gaya.","tags":["rumus"]},
+    {"id":"gt-c10","front":"Kapan resonansi terjadi dan mengapa berbahaya?","back":"Saat $r = \\omega/\\omega_n \\approx 1$; amplitudo mencapai maksimum (dibatasi redaman). Pada $\\zeta$ kecil, amplitudo bisa sangat besar hingga merusak struktur. Hindari dengan mengubah massa/kekakuan atau menambah redaman.","tags":["konsep"]},
+    {"id":"gt-c11","front":"Apa itu transmissibility pada isolasi getaran?","back":"$TR = \\dfrac{\\sqrt{1 + (2\\zeta r)^2}}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}$, yaitu rasio gaya/gerak yang diteruskan ke fondasi. Isolasi efektif bila $r > \\sqrt{2}$.","tags":["rumus"]},
+    {"id":"gt-c12","front":"Bagaimana getaran akibat massa tak seimbang (rotating unbalance)?","back":"$X = \\dfrac{\\dfrac{m e}{M} r^2}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}$, dengan m massa tak seimbang, e eksentrisitas, M massa total. Pada putaran tinggi amplitudo cenderung tetap $\\approx me/M$.","tags":["rumus"]},
+    {"id":"gt-c13","front":"Berapa kecepatan kritis poros?","back":"Putaran di mana poros beresonansi: $N_{cr} = \\dfrac{60 \\omega_n}{2\\pi} = \\dfrac{60}{2\\pi}\\sqrt{\\dfrac{k}{m}}$ (rpm). Poros harus dioperasikan jauh di bawah atau jauh di atas (melewati cepat).","tags":["rumus"]},
+    {"id":"gt-c14","front":"Apa jenis-jenis redaman yang biasa dimodelkan?","back":"Viskos (gaya sebanding kecepatan, c), Coulomb/dry friction (gaya konstan), dan hysteretic/structural (sebanding amplitudo, dinyatakan dengan loss factor).","tags":["konsep"]},
+    {"id":"gt-c15","front":"Bagaimana redaman mempengaruhi amplitudo pada resonansi?","back":"Pada $r = 1$, $X = \\dfrac{F_0/k}{2\\zeta}$, sehingga amplitudo berbanding terbalik dengan $\\zeta$. Menggandakan redaman menjadi dua kali lipat memotong amplitudo resonansi menjadi separuh.","tags":["rumus"]},
+    {"id":"gt-c16","front":"Apa perbedaan pengukuran getaran dengan accelerometer dan displacement probe?","back":"Accelerometer mengukur percepatan (baik untuk frekuensi tinggi), velocity probe mengukur kecepatan (baik untuk rentang menengah, terkait energi), displacement probe (proximity) untuk perpindahan poros pada mesin besar.","tags":["konsep"]},
+    {"id":"gt-c17","front":"Apa itu analisis spektrum FFT pada getaran?","back":"Mengubah sinyal getaran domain waktu menjadi spektrum frekuensi, sehingga sumber getaran (frekuensi putaran, kelipatan gigi, bantalan) dapat diidentifikasi untuk diagnosis mesin.","tags":["konsep"]},
+    {"id":"gt-c18","front":"Apa beda balancing statis dan dinamis?","back":"Statis: satu bidang koreksi, untuk rotor pipih dengan unbalance utama. Dinamis: dua bidang koreksi, untuk rotor panjang (efek momen, getaran berbeda pada dua bantalan, mis. poros turbin).","tags":["konsep"]},
+    {"id":"gt-c19","front":"Apa itu mode shape pada sistem multi-derajat kebebasan?","back":"Bentuk deformasi khas pada setiap frekuensi natural; semua titik bergerak harmonik dengan frekuensi sama tetapi amplitudo berbeda (mungkin berlawanan tanda). Mode pertama biasanya bentuk paling sederhana.","tags":["konsep"]},
+    {"id":"gt-c20","front":"Berapa frekuensi natural getaran torsional?","back":"$\\omega_n = \\sqrt{\\dfrac{k_t}{J}}$, dengan $k_t$ kekakuan puntir poros (N·m/rad) dan J momen inersia massa rotor.","tags":["rumus"]},
+    {"id":"gt-c21","front":"Apa prinsip metode Rayleigh untuk frekuensi natural?","back":"Menyamakan energi maksimum potensial dan kinetik menggunakan bentuk defleksi perkiraan (biasanya statis): $\\omega_n^2 \\approx \\dfrac{\\sum k_i x_i^2}{\\sum m_i x_i^2}$. Hasil selalu lebih tinggi atau sama dengan frekuensi sebenarnya.","tags":["rumus"]},
+    {"id":"gt-c22","front":"Apa itu fenomena beat pada getaran?","back":"Dua getaran harmonik dengan frekuensi berdekatan menghasilkan amplitudo yang membesar-mengecil dengan frekuensi selisihnya. Terjadi misalnya pada dua mesin dengan putaran hampir sama.","tags":["konsep"]},
+    {"id":"gt-c23","front":"Mengapa isolasi getaran memakai bantalan karet atau pegas?","back":"Menurunkan frekuensi natural sistem terisolasi ($\\omega_n$ kecil karena k kecil) sehingga rasio $r = \\omega/\\omega_n > \\sqrt{2}$ dan transmissibility < 1. Penambahan redaman membantu di daerah transisi tetapi dapat mengurangi efektivitas isolasi pada r tinggi.","tags":["konsep"]},
+    {"id":"gt-c24","front":"Apa hubungan getaran dengan kegagalan lelah?","back":"Getaran menghasilkan tegangan bolak-balik dengan jumlah siklus besar, sehingga komponen dapat patah lelah di bawah kekuatan statisnya. Pencegahan: menurunkan amplitudo tegangan (desain kaku, redaman), hindari resonansi, dan perhatikan konsentrasi tegangan.","tags":["konsep"]},
+    {"id":"gt-c25","front":"Berapa frekuensi natural balok sederhana (massa terpusat di tengah)?","back":"$\\omega_n = \\sqrt{\\dfrac{k_{balok}}{m}}$ dengan $k_{balok} = \\dfrac{48 E I}{L^3}$. Untuk massa balok sendiri, frekuensi turun dan dihitung dengan massa ekivalen ±0,486 m.","tags":["rumus"]},
+    {"id":"gt-c26","front":"Apa itu kriteria amplitudo getaran yang aman (ISO 10816)?","back":"Standar menilai getaran mesin berdasarkan kecepatan RMS (mm/s) pada rentang 10-1000 Hz: zona A (baru), B (boleh operasi), C (peringatan), D (bahaya). Batas bergantung jenis dan ukuran mesin.","tags":["data"]}
+  ],
+  "quizzes": [
+    {"id":"gt-q01","type":"short","chapter":"Getaran bebas","question":"Sistem SDOF dengan massa 2 kg dan pegas 800 N/m. Berapa frekuensi natural sudutnya (rad/s)?","answerText":"20","accept":["20 rad/s"],"explanation":"$\\omega_n = \\sqrt{k/m} = \\sqrt{800/2} = 20$ rad/s (≈3,18 Hz)."},
+    {"id":"gt-q02","type":"mc","chapter":"Getaran bebas","question":"Rasio redaman kritis didefinisikan sebagai...","options":["$c_c = 2\\sqrt{km}$","$c_c = k/m$","$c_c = 2m/k$","$c_c = \\sqrt{k/m}$"],"answer":0,"explanation":"Redaman kritis $c_c = 2m\\omega_n = 2\\sqrt{km}$."},
+    {"id":"gt-q03","type":"mc","chapter":"Getaran teredam","question":"Sistem dengan ζ = 0,3 termasuk...","options":["underdamped","overdamped","kritis","tanpa redaman"],"answer":0,"explanation":"ζ < 1 berarti underdamped: masih berosilasi tetapi meredam."},
+    {"id":"gt-q04","type":"short","chapter":"Resonansi","question":"Berapa rasio frekuensi r saat resonansi terjadi?","answerText":"1","accept":["1.0","r = 1"],"explanation":"Resonansi terjadi ketika frekuensi gaya sama dengan frekuensi natural ($r = \\omega/\\omega_n = 1$)."},
+    {"id":"gt-q05","type":"mc","chapter":"Isolasi","question":"Isolasi getaran efektif bila...","options":["$r > \\sqrt{2}$","$r < 0{,}5$","$r = 1$","r selalu positif"],"answer":0,"explanation":"Transmissibility kurang dari 1 hanya bila rasio frekuensi melebihi √2."},
+    {"id":"gt-q06","type":"short","chapter":"Getaran teredam","question":"Berapa frekuensi teredam (rad/s) bila ωn = 20 rad/s dan ζ = 0,6?","answerText":"16","accept":["16 rad/s"],"explanation":"$\\omega_d = \\omega_n\\sqrt{1-\\zeta^2} = 20\\sqrt{1-0{,}36} = 20 \\times 0{,}8 = 16$ rad/s."},
+    {"id":"gt-q07","type":"mc","chapter":"Balok","question":"Kekakuan ekivalen balok sederhana bermassa terpusat di tengah adalah...","options":["$48EI/L^3$","$3EI/L^3$","$k = AE/L$","$12EI/L^2$"],"answer":0,"explanation":"$\\delta = PL^3/48EI$ sehingga $k = 48EI/L^3$."},
+    {"id":"gt-q08","type":"mc","chapter":"Kecepatan kritis","question":"Poros dengan frekuensi natural 25 Hz akan mengalami resonansi pada putaran...","options":["1500 rpm","25 rpm","250 rpm","25 rad/s"],"answer":0,"explanation":"$N_{cr} = 60 f_n = 60 \\times 25 = 1500$ rpm."},
+    {"id":"gt-q09","type":"short","chapter":"Redaman","question":"Logarithmic decrement δ = 0,314. Berapa perkiraan rasio redamannya?","answerText":"0.05","accept":["0,05"],"explanation":"Untuk redaman kecil $\\zeta \\approx \\dfrac{\\delta}{2\\pi} = \\dfrac{0{,}314}{6{,}28} = 0{,}05$."},
+    {"id":"gt-q10","type":"mc","chapter":"Pengukuran","question":"Alat yang paling tepat mengukur getaran pada frekuensi tinggi adalah...","options":["accelerometer","proximity probe","dial indikator","termokopel"],"answer":0,"explanation":"Accelerometer memiliki rentang frekuensi lebar dan banyak dipakai untuk analisis spektrum."}
+  ],
+  "formulas": [
+    {"id":"gt-f01","name":"Frekuensi natural SDOF","latex":"\\omega_n = \\sqrt{\\frac{k}{m}}, \\quad f_n = \\frac{\\omega_n}{2\\pi}","description":"Tanpa redaman.","units":"rad/s, Hz"},
+    {"id":"gt-f02","name":"Rasio & redaman kritis","latex":"\\zeta = \\frac{c}{2\\sqrt{km}}, \\quad c_c = 2\\sqrt{km}","description":"ζ < 1 underdamped.","units":"-"},
+    {"id":"gt-f03","name":"Frekuensi teredam","latex":"\\omega_d = \\omega_n\\sqrt{1-\\zeta^2}","description":"Selalu lebih kecil dari ωn.","units":"rad/s"},
+    {"id":"gt-f04","name":"Logarithmic decrement","latex":"\\delta = \\frac{2\\pi\\zeta}{\\sqrt{1-\\zeta^2}} \\approx 2\\pi\\zeta","description":"Menaksir redaman dari amplitudo berturutan.","units":"-"},
+    {"id":"gt-f05","name":"Amplitudo getaran paksa","latex":"X = \\frac{F_0/k}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}","description":"r = ω/ωn.","units":"m"},
+    {"id":"gt-f06","name":"Transmissibility","latex":"TR = \\frac{\\sqrt{1 + (2\\zeta r)^2}}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}","description":"TR < 1 bila r > √2 (isolasi bekerja).","units":"-"},
+    {"id":"gt-f07","name":"Getaran massa tak seimbang","latex":"X = \\frac{(m e/M) r^2}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}","description":"e = eksentrisitas massa tak seimbang.","units":"m"},
+    {"id":"gt-f08","name":"Kecepatan kritis poros","latex":"N_{cr} = \\frac{60\\,\\omega_n}{2\\pi}","description":"Putaran resonansi poros.","units":"rpm"},
+    {"id":"gt-f09","name":"Kekakuan balok (beban tengah)","latex":"k = \\frac{48 E I}{L^3}","description":"Untuk balok sederhana dengan massa terpusat.","units":"N/m"},
+    {"id":"gt-f10","name":"Getaran torsional","latex":"\\omega_n = \\sqrt{\\frac{k_t}{J}}","description":"kt kekakuan puntir, J momen inersia massa.","units":"rad/s"},
+    {"id":"gt-f11","name":"Metode Rayleigh","latex":"\\omega_n^2 \\approx \\frac{\\sum k_i x_i^2}{\\sum m_i x_i^2}","description":"Hasil selalu ≥ nilai sebenarnya.","units":"rad²/s²"}
+  ],
+  "units": [
+    {"quantity":"Simpangan","symbol":"x, X","unit":"m atau mm"},
+    {"quantity":"Frekuensi","symbol":"f","unit":"Hz","note":"1 Hz = 2π rad/s"},
+    {"quantity":"Frekuensi sudut","symbol":"ω","unit":"rad/s"},
+    {"quantity":"Kekakuan","symbol":"k","unit":"N/m"},
+    {"quantity":"Koefisien redaman","symbol":"c","unit":"N·s/m"},
+    {"quantity":"Rasio redaman","symbol":"ζ","unit":"tanpa satuan"},
+    {"quantity":"Percepatan getaran","symbol":"a","unit":"m/s² atau g","note":"1 g = 9,81 m/s²"},
+    {"quantity":"Kecepatan getaran RMS","symbol":"v_rms","unit":"mm/s","note":"ISO 10816"}
+  ],
+  "feynman": [
+    {"id":"gt-fe01","concept":"Mengapa resonansi berbahaya dan bagaimana cara menghindarinya?","reference":"Resonansi terjadi ketika frekuensi gaya sama dengan frekuensi natural, sehingga energi yang masuk setiap siklus menumpuk dan amplitudo tumbuh sampai dibatasi redaman. Pada sistem dengan redaman kecil, amplitudo dapat mencapai puluhan kali simpangan statis sehingga tegangan melampaui batas bahan dan terjadi kerusakan atau patah lelah. Cara menghindarinya: mengubah frekuensi natural (menambah kekakuan atau massa), mengubah frekuensi eksitasi (putaran), menambah redaman, atau memakai isolator sehingga rasio frekuensi melewati √2."},
+    {"id":"gt-fe02","concept":"Jelaskan dengan kata sendiri arti rasio redaman ζ pada kehidupan sehari-hari.","reference":"Rasio redaman menyatakan seberapa cepat getaran hilang dibanding redaman kritis. Pada ζ mendekati nol (misalnya garpu tala), getaran bertahan lama. Pada ζ = 1 (pintu dengan door closer hidrolik yang baik), pintu kembali ke posisi tanpa membanting. Pada ζ > 1 (pintu dengan peredam sangat kental), pintu kembali sangat lambat. Untuk suspensi kendaraan dipilih ζ sekitar 0,2-0,4 agar tidak terlalu memantul namun tetap meredam kejutan jalan."}
+  ],
+  "workedProblems": [
+    {"id":"gt-w01","title":"Frekuensi natural dan kecepatan kritis","problem":"Massa 2 kg digantung pada pegas dengan k = 800 N/m. Hitung frekuensi natural, periode getaran, dan kecepatan kritis (rpm) bila sistem ini berputar.","steps":[
+      {"label":"Diketahui","text":"$m = 2$ kg, $k = 800$ N/m."},
+      {"label":"Ditanya","text":"$\\omega_n$, $f_n$, $T$, dan $N_{cr}$."},
+      {"label":"Rumus","text":"$\\omega_n = \\sqrt{k/m}$; $f_n = \\omega_n/(2\\pi)$; $T = 1/f_n$; $N_{cr} = 60 f_n$."},
+      {"label":"Substitusi","text":"$\\omega_n = \\sqrt{400} = 20$ rad/s; $f_n = 20/6{,}283 = 3{,}18$ Hz; $T = 0{,}314$ s; $N_{cr} = 60 \\times 3{,}18 = 191$ rpm."},
+      {"label":"Jawaban","text":"$\\omega_n = 20$ rad/s, $f_n \\approx 3{,}18$ Hz, $T \\approx 0{,}314$ s, kecepatan kritis ≈191 rpm."}],
+      "note":"Operasikan mesin minimal 25% di bawah atau 30% di atas kecepatan kritis agar aman."},
+    {"id":"gt-w02","title":"Respons getaran teredam","problem":"Sistem dengan massa 5 kg, k = 5000 N/m, dan rasio redaman 0,1 mendapat gaya harmonik 50 N pada frekuensi 12 rad/s. Hitung amplitudo responsnya.","steps":[
+      {"label":"Diketahui","text":"$m = 5$ kg, $k = 5000$ N/m, $\\zeta = 0{,}1$, $F_0 = 50$ N, $\\omega = 12$ rad/s."},
+      {"label":"Ditanya","text":"Amplitudo $X$."},
+      {"label":"Rumus","text":"$\\omega_n = \\sqrt{k/m}$; $r = \\omega/\\omega_n$; $X = \\dfrac{F_0/k}{\\sqrt{(1-r^2)^2 + (2\\zeta r)^2}}$."},
+      {"label":"Substitusi","text":"$\\omega_n = 31{,}6$ rad/s, $r = 0{,}38$, $r^2 = 0{,}144$. $1-r^2 = 0{,}856$; $2\\zeta r = 0{,}076$. Penyebut $= \\sqrt{0{,}733 + 0{,}006} = 0{,}859$. $F_0/k = 0{,}01$ m."},
+      {"label":"Jawaban","text":"$X \\approx 0{,}0116$ m $\\approx 11{,}6$ mm."}],
+      "note":"Pada r jauh di bawah 1, respons mendekati simpangan statis $F_0/k$ = 10 mm (hanya sedikit diperbesar)."}
+  ]
+}

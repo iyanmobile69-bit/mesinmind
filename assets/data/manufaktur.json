@@ -1,0 +1,80 @@
+{
+  "id": "manufaktur",
+  "name": "Proses Manufaktur",
+  "code": "MAN",
+  "description": "Pengecoran, pembentukan, pemesinan, pengelasan, aditif, CNC, dan metrologi.",
+  "cards": [
+    {"id":"mf-c01","front":"Sebutkan lima kelompok proses manufaktur.","back":"Pengecoran (casting), pembentukan (forming: rolling, forging, extrusion), pemesinan (machining), penyambungan (joining: welding, brazing, adhesive), dan penambahan lapisan (additive manufacturing/3D printing).","tags":["konsep"]},
+    {"id":"mf-c02","front":"Sebutkan urutan utama pengecoran pasir (sand casting).","back":"Pembuatan pola dan cetakan pasir, pembuatan rongga (cavity) dan sistem saluran, peleburan logam, penuangan, pendinginan/pembekuan, pembongkaran cetakan (shakeout), pembersihan, dan pemesinan akhir.","tags":["konsep"]},
+    {"id":"mf-c03","front":"Sebutkan cacat umum hasil pengecoran.","back":"Shrinkage cavity (penyusutan), porosity (gelembung gas), misrun (logam membeku sebelum memenuhi cetakan), cold shut, hot tearing, inklusi pasir.","tags":["konsep"]},
+    {"id":"mf-c04","front":"Apa beda die casting dan sand casting?","back":"Die casting memakai cetakan logam permanen (produksi massal, dimensi presisi, siklus cepat, tipis) sedangkan sand casting memakai cetakan pasir sekali pakai (fleksibel, ukuran besar, biaya cetakan murah).","tags":["konsep"]},
+    {"id":"mf-c05","front":"Apa kelebihan investment casting (lost wax)?","back":"Pola lilin dilapisi keramik lalu lilin dilelehkan; hasil sangat presisi, permukaan halus, cocok untuk bentuk rumit dan logam sulit (turbin blade, komponen implan).","tags":["konsep"]},
+    {"id":"mf-c06","front":"Apa beda rolling panas dan rolling dingin?","back":"Panas: di atas suhu rekristalisasi, deformasi besar, gaya kecil, permukaan bersisik, toleransi lebar. Dingin: di bawah rekristalisasi, permukaan halus, toleransi ketat, kekuatan naik (work hardening) tetapi butuh gaya lebih besar dan perlu annealing.","tags":["konsep"]},
+    {"id":"mf-c07","front":"Apa beda forging dan ekstrusi?","back":"Forging menekan logam dengan pukulan/tekanan (panas atau dingin) menghasilkan butir padat dan serat mengikuti bentuk, sangat kuat. Ekstrusi mendorong bilet melewati die menghasilkan profil memanjang (batang, pipa, profil aluminium).","tags":["konsep"]},
+    {"id":"mf-c08","front":"Jelaskan blanking, piercing, dan deep drawing.","back":"Blanking: memotong bagian luar (hasil potongan = produk). Piercing: melubangi (lubang = sisa, bahan utama = produk). Deep drawing: membentuk lembaran menjadi cekung/mangkuk tanpa merobek (mis. kaleng).","tags":["konsep"]},
+    {"id":"mf-c09","front":"Apa itu springback pada pembentukan lembaran?","back":"Kecenderungan lembaran kembali sedikit ke bentuk semula setelah gaya bending dilepas, akibat pemulihan elastis. Dikompensasi dengan overbending atau benturan bawah (coining).","tags":["konsep"]},
+    {"id":"mf-c10","front":"Apa rumus kecepatan potong bubut dan apa artinya?","back":"$v = \\dfrac{\\pi d n}{1000}$ (m/min) dengan d diameter benda kerja dalam mm dan n putaran per menit. Kecepatan potong tergantung bahan alat potong dan bahan benda kerja.","tags":["rumus"]},
+    {"id":"mf-c11","front":"Apa rumus laju pembuangan material (MRR) pada bubut?","back":"$MRR = v \\cdot f \\cdot d_{p}$ (mm³/min) dengan f gerak makan (mm/rev) dan $d_p$ kedalaman potong (mm).","tags":["rumus"]},
+    {"id":"mf-c12","front":"Bagaimana MRR pada proses frais (milling)?","back":"$MRR = w \\cdot d_p \\cdot f_z \\cdot z \\cdot n$ (mm³/min) dengan w lebar potong, $f_z$ gerak makan per gigi, z jumlah gigi, n putaran.","tags":["rumus"]},
+    {"id":"mf-c13","front":"Bagaimana MRR pada pengeboran (drilling)?","back":"$MRR = \\dfrac{\\pi d^2}{4} \\cdot f \\cdot n$ (mm³/min) dengan d diameter bor dan f gerak makan (mm/rev).","tags":["rumus"]},
+    {"id":"mf-c14","front":"Tuliskan persamaan umur pahat Taylor.","back":"$V T^{n} = C$, dengan V kecepatan potong, T umur pahat (menit), C konstanta (kecepatan untuk umur 1 menit), dan n eksponen (0,1-0,15 HSS; 0,2-0,3 karbida).","tags":["rumus"]},
+    {"id":"mf-c15","front":"Sebutkan bahan alat potong dari yang paling murah ke paling keras.","back":"High carbon steel, HSS (kecepatan ±30-50 m/min pada baja), carbide (100-200), coated carbide, ceramic, CBN, dan diamond (untuk non-ferro).","tags":["data"]},
+    {"id":"mf-c16","front":"Apa fungsi cairan pendingin (cutting fluid)?","back":"Mendinginkan pahat dan benda kerja, mengurangi gesekan, membuang geram, mencegah korosi, dan memperpanjang umur pahat. Pada kecepatan sangat tinggi efek pendinginan lebih penting daripada pelumasan.","tags":["konsep"]},
+    {"id":"mf-c17","front":"Apa itu kekasaran permukaan Ra?","back":"Rata-rata penyimpangan profil dari garis tengah (µm). Semakin kecil feed dan semakin besar radius pahat, semakin halus permukaan: $Ra \\approx \\dfrac{f^2}{32 r}$ (pendekatan geometris).","tags":["rumus"]},
+    {"id":"mf-c18","front":"Sebutkan proses pengelasan umum dan singkatannya.","back":"SMAW (elektroda terbungkus), GMAW/MIG (kawat + gas pelindung), GTAW/TIG (elektroda tungsten, presisi), SAW (busur terbenam, plat tebal), resistance spot welding (lembaran tipis otomotif).","tags":["data"]},
+    {"id":"mf-c19","front":"Sebutkan cacat las yang umum.","back":"Porosity (gelembung gas), slag inclusion (terak terjebak), undercut (terkikis di kaki las), lack of fusion/penetration, crack (retak panas/dingin), dan spatter berlebih.","tags":["konsep"]},
+    {"id":"mf-c20","front":"Apa beda las, brazing, dan soldering?","back":"Las: logam induk ikut melebur. Brazing: logam pengisi melebur di atas 450 °C tanpa meleburkan induk. Soldering: sama seperti brazing tetapi di bawah 450 °C.","tags":["konsep"]},
+    {"id":"mf-c21","front":"Sebutkan teknologi additive manufacturing utama.","back":"FDM (filamen termoplastik), SLA/DLP (resin fotopolimer), SLS (serbuk polimer), SLM/DMLS (serbuk logam), EBM, dan binder jetting. Kelebihan: bentuk kompleks tanpa cetakan.","tags":["data"]},
+    {"id":"mf-c22","front":"Apa arti G00, G01, G02, dan G03 pada G-code?","back":"G00 gerak cepat tanpa pemotongan, G01 interpolasi linear (pemotongan lurus), G02 interpolasi melingkar searah jarum jam, G03 berlawanan jarum jam.","tags":["data"]},
+    {"id":"mf-c23","front":"Apa beda pemrograman absolut dan inkremental?","back":"Absolut (G90): koordinat dihitung dari titik nol benda kerja. Inkremental (G91): koordinat dihitung dari posisi terakhir.","tags":["konsep"]},
+    {"id":"mf-c24","front":"Apa arti toleransi dan suaian (fit) H7/g6?","back":"H7 adalah lubang dengan penyimpangan bawah nol (basis lubang), g6 poros dengan penyimpangan atas negatif; menghasilkan suaian longgar (clearance fit) yang dapat berputar/bergeser.","tags":["konsep"]},
+    {"id":"mf-c25","front":"Sebutkan alat ukur presisi dan kegunaannya.","back":"Jangka sorong (0,02 mm), mikrometer (0,001-0,01 mm), dial indikator (kerataan/runout), height gauge, dan CMM (koordinat 3D, akurasi µm).","tags":["konsep"]},
+    {"id":"mf-c26","front":"Apa itu GD&T dan mengapa dipakai?","back":"Geometric Dimensioning and Tolerancing: bahasa toleransi bentuk, orientasi, lokasi, dan runout (mis. flatness, position, perpendicularity). Dipakai agar fungsi komponen (perakitan) terjamin tanpa toleransi berlebihan sehingga biaya turun.","tags":["konsep"]}
+  ],
+  "quizzes": [
+    {"id":"mf-q01","type":"short","chapter":"Bubut","question":"Benda kerja diameter 50 mm diputar 600 rpm. Berapa kecepatan potongnya (m/min)?","answerText":"94.2","accept":["94,2","94"],"explanation":"$v = \\dfrac{\\pi d n}{1000} = \\dfrac{\\pi \\times 50 \\times 600}{1000} \\approx 94{,}2$ m/min."},
+    {"id":"mf-q02","type":"mc","chapter":"Bubut","question":"Laju pembuangan material pada proses bubut dihitung dengan...","options":["$MRR = v f d_p$","$MRR = \\pi d^2 f n/4$","$MRR = w d_p f_z z n$","$MRR = v/T$"],"answer":0,"explanation":"v kecepatan potong (mm/min jika v dalam mm/min), f gerak makan, dp kedalaman potong."},
+    {"id":"mf-q03","type":"mc","chapter":"Umur pahat","question":"Persamaan umur pahat Taylor adalah...","options":["$VT^n = C$","$V = TC$","$V/T = C$","$T = CV^2$"],"answer":0,"explanation":"Semakin tinggi kecepatan potong, umur pahat turun mengikuti pangkat n."},
+    {"id":"mf-q04","type":"short","chapter":"Frais","question":"Frais dengan lebar potong 40 mm, kedalaman 2 mm, feed per gigi 0,1 mm, 4 gigi, 500 rpm. Berapa MRR (cm³/min)?","answerText":"16","accept":["16 cm3","16.0"],"explanation":"$MRR = 40 \\times 2 \\times 0{,}1 \\times 4 \\times 500 = 16\\,000$ mm³/min = 16 cm³/min."},
+    {"id":"mf-q05","type":"mc","chapter":"Pengecoran","question":"Cacat pengecoran akibat logam membeku sebelum memenuhi cetakan disebut...","options":["misrun","porosity","shrinkage","cold shut"],"answer":0,"explanation":"Misrun terjadi karena fluiditas rendah atau suhu tuang kurang."},
+    {"id":"mf-q06","type":"mc","chapter":"Pembentukan","question":"Proses pemotongan lembaran di mana bagian yang terpotong adalah produknya disebut...","options":["blanking","piercing","bending","deep drawing"],"answer":0,"explanation":"Pada piercing, lubang adalah sisanya; pada blanking, potongan luar yang dipakai."},
+    {"id":"mf-q07","type":"short","chapter":"Bor","question":"Bor diameter 10 mm dipakai pada 800 rpm dengan feed 0,1 mm/rev. Berapa MRR (cm³/min)?","answerText":"6.3","accept":["6,3","6.28"],"explanation":"$MRR = \\dfrac{\\pi \\times 10^2}{4} \\times 0{,}1 \\times 800 = 6283$ mm³/min $\\approx 6{,}3$ cm³/min."},
+    {"id":"mf-q08","type":"mc","chapter":"Pengelasan","question":"Proses las yang memakai elektroda tungsten dengan gas pelindung argon adalah...","options":["GTAW (TIG)","SMAW","GMAW (MIG)","SAW"],"answer":0,"explanation":"GTAW/TIG: elektroda tungsten tidak terumpan, busur stabil, hasil rapi, cocok untuk plat tipis."},
+    {"id":"mf-q09","type":"mc","chapter":"Additive","question":"Proses 3D printing logam yang memakai laser untuk meleburkan serbuk adalah...","options":["SLM/DMLS","FDM","SLA","binder jetting"],"answer":0,"explanation":"Selective Laser Melting meleburkan serbuk logam lapis demi lapis."},
+    {"id":"mf-q10","type":"mc","chapter":"Metrologi","question":"Suaian H7/g6 pada poros dan lubang menghasilkan...","options":["suaian longgar (clearance)","suaian paksa (interference)","suaian transisi","tidak ada suaian"],"answer":0,"explanation":"H7 lubang basis dengan g6 poros yang lebih kecil menghasilkan celah."}
+  ],
+  "formulas": [
+    {"id":"mf-f01","name":"Kecepatan potong","latex":"v = \\frac{\\pi d n}{1000}","description":"d dalam mm, n dalam rpm, hasil m/min.","units":"m/min"},
+    {"id":"mf-f02","name":"MRR bubut","latex":"MRR = v \\cdot f \\cdot d_p","description":"f gerak makan, dp kedalaman potong.","units":"mm^3/min"},
+    {"id":"mf-f03","name":"MRR frais","latex":"MRR = w \\cdot d_p \\cdot f_z \\cdot z \\cdot n","description":"w lebar potong, z jumlah gigi.","units":"mm^3/min"},
+    {"id":"mf-f04","name":"MRR bor","latex":"MRR = \\frac{\\pi d^2}{4} \\cdot f \\cdot n","description":"Lubang tembus bertambah panjang tiap waktu.","units":"mm^3/min"},
+    {"id":"mf-f05","name":"Umur pahat Taylor","latex":"V T^n = C","description":"n ±0,1-0,3; T dalam menit.","units":"m/min"},
+    {"id":"mf-f06","name":"Kekasaran teoretis","latex":"Ra \\approx \\frac{f^2}{32 r}","description":"r radius hidung pahat (mm).","units":"mm"},
+    {"id":"mf-f07","name":"Waktu potong bubut","latex":"t = \\frac{L}{f \\cdot n}","description":"L panjang pemotongan (mm).","units":"min"},
+    {"id":"mf-f08","name":"Gaya potong","latex":"F_c = k_c \\cdot A_c = k_c \\cdot f \\cdot d_p","description":"kc tekanan potong spesifik bahan.","units":"N"}
+  ],
+  "units": [
+    {"quantity":"Kecepatan potong","symbol":"v","unit":"m/min"},
+    {"quantity":"Gerak makan","symbol":"f","unit":"mm/rev","note":"untuk frais: mm/gigi"},
+    {"quantity":"Kedalaman potong","symbol":"d_p","unit":"mm"},
+    {"quantity":"Putaran spindel","symbol":"n","unit":"rpm"},
+    {"quantity":"Laju buang material","symbol":"MRR","unit":"mm^3/min atau cm^3/min"},
+    {"quantity":"Kekasaran permukaan","symbol":"Ra","unit":"µm"},
+    {"quantity":"Umur pahat","symbol":"T","unit":"menit"},
+    {"quantity":"Toleransi","symbol":"-","unit":"mm","note":"contoh H7 = +0,021 untuk Ø20"},
+    {"quantity":"Sudut kampuh las","symbol":"-","unit":"derajat"}
+  ],
+  "feynman": [
+    {"id":"mf-fe01","concept":"Mengapa kecepatan potong terlalu tinggi memperpendek umur pahat?","reference":"Kecepatan potong tinggi menaikkan laju regangan dan suhu pada kontak pahat-geram. Suhu tinggi melunakkan pahat (terutama HSS), mempercepat difusi dan oksidasi, serta menyebabkan aus kawah dan aus tepi. Persamaan Taylor $VT^n = C$ merangkumnya: naikkan V dua kali, umur pahat turun jauh lebih dari separuh. Karena itu pemilihan v mempertimbangkan bahan pahat, bahan benda kerja, dan biaya penggantian pahat, bukan hanya kecepatan produksi."},
+    {"id":"mf-fe02","concept":"Jelaskan dengan kata sendiri mengapa pengecoran memerlukan sistem saluran (riser/gating) yang baik.","reference":"Sistem saluran mengatur aliran logam cair agar masuk cetakan dengan tenang dan cepat, mencegah turbulensi yang menjebak gas (porosity) dan erosi pasir. Riser (penambah) berfungsi sebagai cadangan logam cair yang mengisi penyusutan saat pembekuan; riser harus membeku terakhir, sehingga ditempatkan dekat bagian tebal dan didesain lebih besar. Prinsipnya: arahkan pembekuan dari bagian tipis ke riser (directional solidification) agar cacat penyusutan terkumpul di riser yang kemudian dipotong."}
+  ],
+  "workedProblems": [
+    {"id":"mf-w01","title":"Parameter pemesinan bubut","problem":"Benda kerja baja lunak diameter 60 mm dibubut dengan kecepatan potong 120 m/min, gerak makan 0,25 mm/rev, dan kedalaman potong 2 mm. Hitung putaran spindel yang dipakai, MRR, dan waktu potong untuk panjang 300 mm.","steps":[
+      {"label":"Diketahui","text":"$d = 60$ mm, $v = 120$ m/min, $f = 0{,}25$ mm/rev, $d_p = 2$ mm, $L = 300$ mm."},
+      {"label":"Ditanya","text":"$n$, MRR, dan waktu potong $t$."},
+      {"label":"Rumus","text":"$n = \\dfrac{1000 v}{\\pi d}$; $MRR = v_{mm} \\cdot f \\cdot d_p$ dengan $v_{mm} = 1000 v$; $t = \\dfrac{L}{f n}$."},
+      {"label":"Substitusi","text":"$n = \\dfrac{1000 \\times 120}{\\pi \\times 60} = 637$ rpm. $MRR = 120\\,000 \\times 0{,}25 \\times 2 = 60\\,000$ mm³/min (60 cm³/min). $t = \\dfrac{300}{0{,}25 \\times 637} = 1{,}88$ min."},
+      {"label":"Jawaban","text":"Putaran ±637 rpm, MRR 60 cm³/min, waktu potong ±1,9 menit per pass."}],
+      "note":"Sebuah pass menghasilkan satu permukaan; bila perlu beberapa pass, kalikan waktu dengan jumlah pass."}
+  ]
+}
